@@ -34,7 +34,7 @@ MAX_STEPS = 6
 TOP_K = 6
 # Abstain when the best reranked passage has a cross-encoder logit below this.
 # Calibrated on the dev half of the eval set (see reports/eval.md).
-DEFAULT_ABSTAIN_LOGIT = -4.0
+DEFAULT_ABSTAIN_LOGIT = -0.37
 
 Event = dict
 EventCallback = Callable[[Event], None] | None

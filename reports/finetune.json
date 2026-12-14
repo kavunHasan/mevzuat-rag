@@ -1,0 +1,114 @@
+{
+ "heldout_pairs": 297,
+ "heldout_laws": [
+  "kvkk",
+  "kvkk-imha",
+  "mesafeli"
+ ],
+ "models": {
+  "base": {
+   "heldout": {
+    "recall@1": 0.4882,
+    "recall@3": 0.6027,
+    "recall@5": 0.6902,
+    "recall@10": 0.7879,
+    "mrr": 0.5696
+   },
+   "train_sample": {
+    "recall@1": 0.6465,
+    "recall@3": 0.7811,
+    "recall@5": 0.8249,
+    "recall@10": 0.8754,
+    "mrr": 0.7236
+   },
+   "heldout_by_source": {
+    "cloze": {
+     "recall@1": 0.4961,
+     "recall@3": 0.6299,
+     "recall@5": 0.7402,
+     "recall@10": 0.8504,
+     "mrr": 0.5919
+    },
+    "definition": {
+     "recall@1": 0.0833,
+     "recall@3": 0.1667,
+     "recall@5": 0.25,
+     "recall@10": 0.4028,
+     "mrr": 0.1565
+    },
+    "title": {
+     "recall@1": 0.7755,
+     "recall@3": 0.8878,
+     "recall@5": 0.949,
+     "recall@10": 0.9898,
+     "mrr": 0.8443
+    }
+   }
+  },
+  "finetuned": {
+   "heldout": {
+    "recall@1": 0.569,
+    "recall@3": 0.7239,
+    "recall@5": 0.7845,
+    "recall@10": 0.8721,
+    "mrr": 0.6663
+   },
+   "train_sample": {
+    "recall@1": 0.8013,
+    "recall@3": 0.9057,
+    "recall@5": 0.9192,
+    "recall@10": 0.9394,
+    "mrr": 0.8547
+   },
+   "heldout_by_source": {
+    "cloze": {
+     "recall@1": 0.6299,
+     "recall@3": 0.8189,
+     "recall@5": 0.874,
+     "recall@10": 0.9213,
+     "mrr": 0.7371
+    },
+    "definition": {
+     "recall@1": 0.0972,
+     "recall@3": 0.2361,
+     "recall@5": 0.375,
+     "recall@10": 0.6111,
+     "mrr": 0.2214
+    },
+    "title": {
+     "recall@1": 0.8367,
+     "recall@3": 0.9592,
+     "recall@5": 0.9694,
+     "recall@10": 1.0,
+     "mrr": 0.9015
+    }
+   }
+  }
+ },
+ "training": {
+  "base_model": "intfloat/multilingual-e5-small",
+  "train_pairs": 2966,
+  "train_laws": [
+   "tbk",
+   "is",
+   "tkhk",
+   "garanti",
+   "yillik-izin"
+  ],
+  "heldout_laws": [
+   "kvkk",
+   "kvkk-imha",
+   "mesafeli"
+  ],
+  "epochs": 1,
+  "batch_size": 32,
+  "lr": 3e-05,
+  "temperature": 0.05,
+  "max_len": 192,
+  "seed": 13,
+  "train_seconds": 1454.0,
+  "torch": "2.15.0+cpu",
+  "loss_first10": 2.66047,
+  "loss_last10": 0.73353
+ }
+}

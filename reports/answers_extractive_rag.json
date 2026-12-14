@@ -1,0 +1,2375 @@
+{
+ "summary": {
+  "provider": "extractive",
+  "mode": "rag",
+  "questions": 101,
+  "answered": 87,
+  "citation_precision": 0.578544061302682,
+  "citation_recall": 0.867816091954023,
+  "fact_recall": 0.7701149425287356,
+  "faithfulness": 0.9962121212121212,
+  "answerable_abstained": 2,
+  "abstention": {
+   "precision": 0.8461538461538461,
+   "recall": 0.9166666666666666,
+   "tp": 11,
+   "fp": 2,
+   "fn": 1
+  },
+  "mean_tool_calls": 0.0,
+  "mean_latency_s": 2.286069306930693,
+  "abstain_threshold": -0.37
+ },
+ "rows": [
+  {
+   "id": "q001",
+   "type": "definition",
+   "question": "KVKK'ya göre açık rıza ne demektir?",
+   "gold": [
+    "kvkk/m3"
+   ],
+   "answer": "Bu Kanunun uygulanmasında … Açık rıza: Belirli bir konuya ilişkin, bilgilendirilmeye dayanan ve özgür iradeyle açıklanan rızayı [kvkk/m3/f1]. Veri sorumluları ve veri işleyenler, yeterlilik kararının bulunmaması ve dördüncü fıkrada öngörülen uygun güvencelerden herhangi birinin sağlanamaması durumunda, arızi olmak kaydıyla sadece aşağıdaki hallerden birinin varlığı halinde yurt dışına kişisel veri aktarabilir … İlgili kişinin, muhtemel riskler hakkında bilgilendirilmesi kaydıyla, aktarıma açık rıza vermesi [kvkk/m9/f6]. Özel nitelikli kişisel verilerin işlenmesi yasaktır [kvkk/m6/f3]. Ancak bu verilerin işlenmesi … İlgili kişinin açık rızasının olması [kvkk/m6/f3].",
+   "raw_answer": "Bu Kanunun uygulanmasında … Açık rıza: Belirli bir konuya ilişkin, bilgilendirilmeye dayanan ve özgür iradeyle açıklanan rızayı [kvkk/m3/f1]. Veri sorumluları ve veri işleyenler, yeterlilik kararının bulunmaması ve dördüncü fıkrada öngörülen uygun güvencelerden herhangi birinin sağlanamaması durumunda, arızi olmak kaydıyla sadece aşağıdaki hallerden birinin varlığı halinde yurt dışına kişisel veri aktarabilir … İlgili kişinin, muhtemel riskler hakkında bilgilendirilmesi kaydıyla, aktarıma açık rıza vermesi [kvkk/m9/f6]. Özel nitelikli kişisel verilerin işlenmesi yasaktır [kvkk/m6/f3]. Ancak bu verilerin işlenmesi … İlgili kişinin açık rızasının olması [kvkk/m6/f3].",
+   "citations": [
+    "kvkk/m3/f1",
+    "kvkk/m9/f6",
+    "kvkk/m6/f3"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 1.8,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 0.3333333333333333,
+   "citation_recall": 1.0,
+   "facts": 1.0
+  },
+  {
+   "id": "q002",
+   "type": "definition",
+   "question": "Kişisel veri kavramı kanunda nasıl tanımlanıyor?",
+   "gold": [
+    "kvkk/m3"
+   ],
+   "answer": "Bu Kanunun uygulanmasında … Kişisel veri: Kimliği belirli veya belirlenebilir gerçek kişiye ilişkin her türlü bilgiyi [kvkk/m3/f1]. Bu Kanunun uygulanmasında … Kişisel verilerin işlenmesi: Kişisel verilerin tamamen veya kısmen otomatik olan ya da herhangi bir veri kayıt sisteminin parçası olmak kaydıyla otomatik olmayan yollarla elde edilmesi, kaydedilmesi, depolanması, muhafaza edilmesi, değiştirilmesi, yeniden düzenlenmesi, açıklanması, aktarılması, devralınması, elde edilebilir hâle getirilmesi, sınıflandırılması ya da kullanılmasının engellenmesi gibi veriler üzerinde gerçekleştirilen her türlü işlemi [kvkk/m3/f1]. Bu Kanunun uygulanmasında … Veri işleyen: Veri sorumlusunun verdiği yetkiye dayanarak onun adına kişisel verileri işleyen gerçek veya tüzel kişiyi [kvkk/m3/f1].",
+   "raw_answer": "Bu Kanunun uygulanmasında … Kişisel veri: Kimliği belirli veya belirlenebilir gerçek kişiye ilişkin her türlü bilgiyi [kvkk/m3/f1]. Bu Kanunun uygulanmasında … Kişisel verilerin işlenmesi: Kişisel verilerin tamamen veya kısmen otomatik olan ya da herhangi bir veri kayıt sisteminin parçası olmak kaydıyla otomatik olmayan yollarla elde edilmesi, kaydedilmesi, depolanması, muhafaza edilmesi, değiştirilmesi, yeniden düzenlenmesi, açıklanması, aktarılması, devralınması, elde edilebilir hâle getirilmesi, sınıflandırılması ya da kullanılmasının engellenmesi gibi veriler üzerinde gerçekleştirilen her türlü işlemi [kvkk/m3/f1]. Bu Kanunun uygulanmasında … Veri işleyen: Veri sorumlusunun verdiği yetkiye dayanarak onun adına kişisel verileri işleyen gerçek veya tüzel kişiyi [kvkk/m3/f1].",
+   "citations": [
+    "kvkk/m3/f1"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 2.525,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 1.0,
+   "citation_recall": 1.0,
+   "facts": 1.0
+  },
+  {
+   "id": "q003",
+   "type": "definition",
+   "question": "Veri sorumlusu kime denir?",
+   "gold": [
+    "kvkk/m3",
+    "kvkk-imha/m4"
+   ],
+   "answer": "Kişisel verilerin elde edilmesi sırasında veri sorumlusu veya yetkilendirdiği kişi, ilgili kişilere [kvkk/m10/f1]. Veri sorumlusu [kvkk/m12/f1]. Veri sorumlusu … Kişisel verilerin hukuka aykırı olarak işlenmesini önlemek [kvkk/m12/f1].",
+   "raw_answer": "Kişisel verilerin elde edilmesi sırasında veri sorumlusu veya yetkilendirdiği kişi, ilgili kişilere [kvkk/m10/f1]. Veri sorumlusu [kvkk/m12/f1]. Veri sorumlusu … Kişisel verilerin hukuka aykırı olarak işlenmesini önlemek [kvkk/m12/f1].",
+   "citations": [
+    "kvkk/m10/f1",
+    "kvkk/m12/f1"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 2.542,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 0.0,
+   "citation_recall": 0.0,
+   "facts": 0.0
+  },
+  {
+   "id": "q004",
+   "type": "direct",
+   "question": "Kişisel veriler hangi hallerde ilgili kişinin açık rızası olmadan işlenebilir?",
+   "gold": [
+    "kvkk/m5"
+   ],
+   "answer": "Kişisel veriler ilgili kişinin açık rızası olmaksızın işlenemez [kvkk/m5/f1]. Aşağıdaki şartlardan birinin varlığı hâlinde, ilgili kişinin açık rızası aranmaksızın kişisel verilerinin işlenmesi mümkündür [kvkk/m5/f2]. Özel nitelikli kişisel verilerin işlenmesi yasaktır [kvkk/m6/f3]. Ancak bu verilerin işlenmesi … İlgili kişinin açık rızasının olması [kvkk/m6/f3].",
+   "raw_answer": "Kişisel veriler ilgili kişinin açık rızası olmaksızın işlenemez [kvkk/m5/f1]. Aşağıdaki şartlardan birinin varlığı hâlinde, ilgili kişinin açık rızası aranmaksızın kişisel verilerinin işlenmesi mümkündür [kvkk/m5/f2]. Özel nitelikli kişisel verilerin işlenmesi yasaktır [kvkk/m6/f3]. Ancak bu verilerin işlenmesi … İlgili kişinin açık rızasının olması [kvkk/m6/f3].",
+   "citations": [
+    "kvkk/m5/f1",
+    "kvkk/m5/f2",
+    "kvkk/m6/f3"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 2.498,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 0.5,
+   "citation_recall": 1.0,
+   "facts": 0.0
+  },
+  {
+   "id": "q005",
+   "type": "direct",
+   "question": "Sağlık verisi özel nitelikli kişisel veri sayılır mı?",
+   "gold": [
+    "kvkk/m6"
+   ],
+   "answer": "Kişilerin ırkı, etnik kökeni, siyasi düşüncesi, felsefi inancı, dini, mezhebi veya diğer inançları, kılık ve kıyafeti, dernek, vakıf ya da sendika üyeliği, sağlığı, cinsel hayatı, ceza mahkûmiyeti ve güvenlik tedbirleriyle ilgili verileri ile biyometrik ve genetik verileri özel nitelikli kişisel veridir [kvkk/m6/f1]. Özel nitelikli kişisel verilerin işlenmesi yasaktır [kvkk/m6/f3]. Ancak bu verilerin işlenmesi … Sır saklama yükümlülüğü altında bulunan kişiler veya yetkili kurum ve kuruluşlarca, kamu sağlığının korunması, koruyucu hekimlik, tıbbi teşhis, tedavi ve bakım hizmetlerinin yürütülmesi ile sağlık hizmetlerinin planlanması, yönetimi ve finansmanı amacıyla gerekli olması [kvkk/m6/f3]. Kişisel veriler, yeterlilik kararının bulunmaması durumunda, 5 inci ve 6 ncı maddelerde belirtilen şartlardan birinin varlığı, ilgili kişinin aktarımın yapılacağı ülkede de haklarını kullanma ve etkili kanun yollarına başvurma imkânının bulunması kaydıyla, aşağıda belirtilen uygun güvencelerden birinin taraflarca sağlanması halinde veri sorumluları ve veri işleyenler tarafından yurt dışına aktarılabilir … Kurul tarafından ilan edilen, veri kategorileri, veri aktarımının amaçları, alıcı ve alıcı grupları, veri alıcısı tarafından alınacak teknik ve idari tedbirler, özel nitelikli kişisel veriler için alınan ek önlemler gibi hususları ihtiva eden standart sözleşmenin varlığı [kvkk/m9/f4].",
+   "raw_answer": "Kişilerin ırkı, etnik kökeni, siyasi düşüncesi, felsefi inancı, dini, mezhebi veya diğer inançları, kılık ve kıyafeti, dernek, vakıf ya da sendika üyeliği, sağlığı, cinsel hayatı, ceza mahkûmiyeti ve güvenlik tedbirleriyle ilgili verileri ile biyometrik ve genetik verileri özel nitelikli kişisel veridir [kvkk/m6/f1]. Özel nitelikli kişisel verilerin işlenmesi yasaktır [kvkk/m6/f3]. Ancak bu verilerin işlenmesi … Sır saklama yükümlülüğü altında bulunan kişiler veya yetkili kurum ve kuruluşlarca, kamu sağlığının korunması, koruyucu hekimlik, tıbbi teşhis, tedavi ve bakım hizmetlerinin yürütülmesi ile sağlık hizmetlerinin planlanması, yönetimi ve finansmanı amacıyla gerekli olması [kvkk/m6/f3]. Kişisel veriler, yeterlilik kararının bulunmaması durumunda, 5 inci ve 6 ncı maddelerde belirtilen şartlardan birinin varlığı, ilgili kişinin aktarımın yapılacağı ülkede de haklarını kullanma ve etkili kanun yollarına başvurma imkânının bulunması kaydıyla, aşağıda belirtilen uygun güvencelerden birinin taraflarca sağlanması halinde veri sorumluları ve veri işleyenler tarafından yurt dışına aktarılabilir … Kurul tarafından ilan edilen, veri kategorileri, veri aktarımının amaçları, alıcı ve alıcı grupları, veri alıcısı tarafından alınacak teknik ve idari tedbirler, özel nitelikli kişisel veriler için alınan ek önlemler gibi hususları ihtiva eden standart sözleşmenin varlığı [kvkk/m9/f4].",
+   "citations": [
+    "kvkk/m6/f1",
+    "kvkk/m6/f3",
+    "kvkk/m9/f4"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 2.601,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 0.5,
+   "citation_recall": 1.0,
+   "facts": 1.0
+  },
+  {
+   "id": "q006",
+   "type": "direct",
+   "question": "Veri sorumlusu, kişisel verileri elde ederken ilgili kişiye hangi konularda bilgi vermek zorundadır?",
+   "gold": [
+    "kvkk/m10"
+   ],
+   "answer": "Kişisel verilerin elde edilmesi sırasında veri sorumlusu veya yetkilendirdiği kişi, ilgili kişilere [kvkk/m10/f1]. Herkes, veri sorumlusuna başvurarak kendisiyle ilgili … Kişisel verileri işlenmişse buna ilişkin bilgi talep etme [kvkk/m11/f1]. İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir [kvkk/m12/f5].",
+   "raw_answer": "Kişisel verilerin elde edilmesi sırasında veri sorumlusu veya yetkilendirdiği kişi, ilgili kişilere [kvkk/m10/f1]. Herkes, veri sorumlusuna başvurarak kendisiyle ilgili … Kişisel verileri işlenmişse buna ilişkin bilgi talep etme [kvkk/m11/f1]. İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir [kvkk/m12/f5].",
+   "citations": [
+    "kvkk/m10/f1",
+    "kvkk/m11/f1",
+    "kvkk/m12/f5"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 2.639,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 0.3333333333333333,
+   "citation_recall": 1.0,
+   "facts": 0.0
+  },
+  {
+   "id": "q007",
+   "type": "direct",
+   "question": "Kişisel verileri işlenen biri, veri sorumlusundan hangi haklarını talep edebilir?",
+   "gold": [
+    "kvkk/m11"
+   ],
+   "answer": "Bu Kanunun amacına ve temel ilkelerine uygun ve orantılı olmak kaydıyla veri sorumlusunun aydınlatma yükümlülüğünü düzenleyen 10 uncu, zararın giderilmesini talep etme hakkı hariç, ilgili kişinin haklarını düzenleyen 11 inci ve Veri Sorumluları Siciline kayıt yükümlülüğünü düzenleyen 16 ncı maddeleri aşağıdaki hâllerde uygulanmaz … İlgili kişinin kendisi tarafından alenileştirilmiş kişisel verilerin işlenmesi [kvkk/m28/f2]. Herkes, veri sorumlusuna başvurarak kendisiyle ilgili … Kişisel verileri işlenmişse buna ilişkin bilgi talep etme [kvkk/m11/f1]. Herkes, veri sorumlusuna başvurarak kendisiyle ilgili … Kişisel verilerin kanuna aykırı olarak işlenmesi sebebiyle zarara uğraması hâlinde zararın giderilmesini talep etme [kvkk/m11/f1].",
+   "raw_answer": "Bu Kanunun amacına ve temel ilkelerine uygun ve orantılı olmak kaydıyla veri sorumlusunun aydınlatma yükümlülüğünü düzenleyen 10 uncu, zararın giderilmesini talep etme hakkı hariç, ilgili kişinin haklarını düzenleyen 11 inci ve Veri Sorumluları Siciline kayıt yükümlülüğünü düzenleyen 16 ncı maddeleri aşağıdaki hâllerde uygulanmaz … İlgili kişinin kendisi tarafından alenileştirilmiş kişisel verilerin işlenmesi [kvkk/m28/f2]. Herkes, veri sorumlusuna başvurarak kendisiyle ilgili … Kişisel verileri işlenmişse buna ilişkin bilgi talep etme [kvkk/m11/f1]. Herkes, veri sorumlusuna başvurarak kendisiyle ilgili … Kişisel verilerin kanuna aykırı olarak işlenmesi sebebiyle zarara uğraması hâlinde zararın giderilmesini talep etme [kvkk/m11/f1].",
+   "citations": [
+    "kvkk/m28/f2",
+    "kvkk/m11/f1"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 2.552,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 0.5,
+   "citation_recall": 1.0,
+   "facts": 0.0
+  },
+  {
+   "id": "q008",
+   "type": "direct",
+   "question": "Veri sorumlusu ilgili kişinin başvurusunu en geç ne kadar sürede sonuçlandırmalıdır?",
+   "gold": [
+    "kvkk/m13"
+   ],
+   "answer": "İlgili kişi, Kanunun 11 inci ve 13 üncü maddelerine istinaden veri sorumlusuna başvurarak kendisine ait kişisel verilerin silinmesini veya yok edilmesini talep ettiğinde … Kişisel verileri işleme şartlarının tamamı ortadan kalkmışsa; veri sorumlusu talebe konu kişisel verileri siler, yok eder veya anonim hale getirir [kvkk-imha/m12/f1]. Veri sorumlusu, ilgili kişinin talebini en geç otuz gün içinde sonuçlandırır ve ilgili kişiye bilgi verir [kvkk-imha/m12/f1]. Veri sorumlusu başvuruda yer alan talepleri, talebin niteliğine göre en kısa sürede ve en geç otuz gün içinde ücretsiz olarak sonuçlandırır [kvkk/m13/f2]. Başvurunun veri sorumlusunun hatasından kaynaklanması hâlinde alınan ücret ilgiliye iade edilir [kvkk/m13/f3].",
+   "raw_answer": "İlgili kişi, Kanunun 11 inci ve 13 üncü maddelerine istinaden veri sorumlusuna başvurarak kendisine ait kişisel verilerin silinmesini veya yok edilmesini talep ettiğinde … Kişisel verileri işleme şartlarının tamamı ortadan kalkmışsa; veri sorumlusu talebe konu kişisel verileri siler, yok eder veya anonim hale getirir [kvkk-imha/m12/f1]. Veri sorumlusu, ilgili kişinin talebini en geç otuz gün içinde sonuçlandırır ve ilgili kişiye bilgi verir [kvkk-imha/m12/f1]. Veri sorumlusu başvuruda yer alan talepleri, talebin niteliğine göre en kısa sürede ve en geç otuz gün içinde ücretsiz olarak sonuçlandırır [kvkk/m13/f2]. Başvurunun veri sorumlusunun hatasından kaynaklanması hâlinde alınan ücret ilgiliye iade edilir [kvkk/m13/f3].",
+   "citations": [
+    "kvkk-imha/m12/f1",
+    "kvkk/m13/f2",
+    "kvkk/m13/f3"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 2.643,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 0.5,
+   "citation_recall": 1.0,
+   "facts": 1.0
+  },
+  {
+   "id": "q009",
+   "type": "direct",
+   "question": "Başvurusu reddedilen ilgili kişi Kurula kaç gün içinde şikâyet edebilir?",
+   "gold": [
+    "kvkk/m14"
+   ],
+   "answer": "Başvurunun reddedilmesi, verilen cevabın yetersiz bulunması veya süresinde başvuruya cevap verilmemesi hâllerinde; ilgili kişi, veri sorumlusunun cevabını öğrendiği tarihten itibaren otuz ve her hâlde başvuru tarihinden itibaren altmış gün içinde Kurula şikâyette bulunabilir [kvkk/m14/f1]. İlgili kişi, Kanunun 11 inci ve 13 üncü maddelerine istinaden veri sorumlusuna başvurarak kendisine ait kişisel verilerin silinmesini veya yok edilmesini talep ettiğinde … Kişisel verileri işleme şartlarının tamamı ortadan kalkmamışsa, bu talep veri sorumlusunca Kanunun 13 üncü maddesinin üçüncü fıkrası uyarınca gerekçesi açıklanarak reddedilebilir ve ret cevabı ilgili kişiye en geç otuz gün içinde yazılı olarak ya da elektronik ortamda bildirilir [kvkk-imha/m12/f1]. Devlet sırrı niteliğindeki bilgi ve belgeler hariç; veri sorumlusu, Kurulun, inceleme konusuyla ilgili istemiş olduğu bilgi ve belgeleri on beş gün içinde göndermek ve gerektiğinde yerinde inceleme yapılmasına imkân sağlamak zorundadır [kvkk/m15/f3].",
+   "raw_answer": "Başvurunun reddedilmesi, verilen cevabın yetersiz bulunması veya süresinde başvuruya cevap verilmemesi hâllerinde; ilgili kişi, veri sorumlusunun cevabını öğrendiği tarihten itibaren otuz ve her hâlde başvuru tarihinden itibaren altmış gün içinde Kurula şikâyette bulunabilir [kvkk/m14/f1]. İlgili kişi, Kanunun 11 inci ve 13 üncü maddelerine istinaden veri sorumlusuna başvurarak kendisine ait kişisel verilerin silinmesini veya yok edilmesini talep ettiğinde … Kişisel verileri işleme şartlarının tamamı ortadan kalkmamışsa, bu talep veri sorumlusunca Kanunun 13 üncü maddesinin üçüncü fıkrası uyarınca gerekçesi açıklanarak reddedilebilir ve ret cevabı ilgili kişiye en geç otuz gün içinde yazılı olarak ya da elektronik ortamda bildirilir [kvkk-imha/m12/f1]. Devlet sırrı niteliğindeki bilgi ve belgeler hariç; veri sorumlusu, Kurulun, inceleme konusuyla ilgili istemiş olduğu bilgi ve belgeleri on beş gün içinde göndermek ve gerektiğinde yerinde inceleme yapılmasına imkân sağlamak zorundadır [kvkk/m15/f3].",
+   "citations": [
+    "kvkk/m14/f1",
+    "kvkk-imha/m12/f1",
+    "kvkk/m15/f3"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 2.359,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 0.3333333333333333,
+   "citation_recall": 1.0,
+   "facts": 1.0
+  },
+  {
+   "id": "q010",
+   "type": "direct",
+   "question": "İşlenen kişisel veriler kanuni olmayan yollarla başkalarınca elde edilirse veri sorumlusu ne yapmalıdır?",
+   "gold": [
+    "kvkk/m12"
+   ],
+   "answer": "İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir [kvkk/m12/f5]. Veri sorumlusu, kişisel verilerin kendi adına başka bir gerçek veya tüzel kişi tarafından işlenmesi hâlinde, birinci fıkrada belirtilen tedbirlerin alınması hususunda bu kişilerle birlikte müştereken sorumludur [kvkk/m12/f2]. Veri sorumluları ile veri işleyen kişiler, öğrendikleri kişisel verileri bu Kanun hükümlerine aykırı olarak başkasına açıklayamaz ve işleme amacı dışında kullanamazlar [kvkk/m12/f4].",
+   "raw_answer": "İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde, veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir [kvkk/m12/f5]. Veri sorumlusu, kişisel verilerin kendi adına başka bir gerçek veya tüzel kişi tarafından işlenmesi hâlinde, birinci fıkrada belirtilen tedbirlerin alınması hususunda bu kişilerle birlikte müştereken sorumludur [kvkk/m12/f2]. Veri sorumluları ile veri işleyen kişiler, öğrendikleri kişisel verileri bu Kanun hükümlerine aykırı olarak başkasına açıklayamaz ve işleme amacı dışında kullanamazlar [kvkk/m12/f4].",
+   "citations": [
+    "kvkk/m12/f5",
+    "kvkk/m12/f2",
+    "kvkk/m12/f4"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 2.743,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 1.0,
+   "citation_recall": 1.0,
+   "facts": 1.0
+  },
+  {
+   "id": "q011",
+   "type": "direct",
+   "question": "Kişisel Verileri Koruma Kurulu kaç üyeden oluşur?",
+   "gold": [
+    "kvkk/m21"
+   ],
+   "answer": "Kurul, dokuz üyeden oluşur [kvkk/m21/f2]. Kurul, bu Kanunla ve diğer mevzuatla verilen görev ve yetkilerini kendi sorumluluğu altında, bağımsız olarak yerine getirir ve kullanır [kvkk/m21/f1]. Türkiye Büyük Millet Meclisi, Kurula üye seçimini aşağıdaki usulle yapar … Kurul üyelerinin seçimi, adayların belirlenerek ilanından sonra on gün içinde yapılır [kvkk/m21/f5]. Siyasi parti grupları tarafından gösterilen adaylar için ayrı ayrı listeler hâlinde birleşik oy pusulası düzenlenir [kvkk/m21/f5]. Adayların adlarının karşısındaki özel yer işaretlenmek suretiyle oy kullanılır [kvkk/m21/f5]. Siyasi parti gruplarının ikinci fıkraya göre belirlenen kontenjanlarından Kurula seçilecek üyelerin sayısından fazla verilen oylar geçersiz sayılır [kvkk/m21/f5].",
+   "raw_answer": "Kurul, dokuz üyeden oluşur [kvkk/m21/f2]. Kurul, bu Kanunla ve diğer mevzuatla verilen görev ve yetkilerini kendi sorumluluğu altında, bağımsız olarak yerine getirir ve kullanır [kvkk/m21/f1]. Türkiye Büyük Millet Meclisi, Kurula üye seçimini aşağıdaki usulle yapar … Kurul üyelerinin seçimi, adayların belirlenerek ilanından sonra on gün içinde yapılır [kvkk/m21/f5]. Siyasi parti grupları tarafından gösterilen adaylar için ayrı ayrı listeler hâlinde birleşik oy pusulası düzenlenir [kvkk/m21/f5]. Adayların adlarının karşısındaki özel yer işaretlenmek suretiyle oy kullanılır [kvkk/m21/f5]. Siyasi parti gruplarının ikinci fıkraya göre belirlenen kontenjanlarından Kurula seçilecek üyelerin sayısından fazla verilen oylar geçersiz sayılır [kvkk/m21/f5].",
+   "citations": [
+    "kvkk/m21/f2",
+    "kvkk/m21/f1",
+    "kvkk/m21/f5"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 2.842,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 1.0,
+   "citation_recall": 1.0,
+   "facts": 1.0
+  },
+  {
+   "id": "q012",
+   "type": "direct",
+   "question": "Veri sorumluları siciline kaydolma yükümlülüğü hangi maddede düzenlenmiştir?",
+   "gold": [
+    "kvkk/m16"
+   ],
+   "answer": "Bu Kanunun amacına ve temel ilkelerine uygun ve orantılı olmak kaydıyla veri sorumlusunun aydınlatma yükümlülüğünü düzenleyen 10 uncu, zararın giderilmesini talep etme hakkı hariç, ilgili kişinin haklarını düzenleyen 11 inci ve Veri Sorumluları Siciline kayıt yükümlülüğünü düzenleyen 16 ncı maddeleri aşağıdaki hâllerde uygulanmaz [kvkk/m28/f2]. Kanunun 16 ncı maddesi gereğince Veri Sorumluları Siciline kayıt olmakla yükümlü olan veri sorumluları, kişisel veri işleme envanterine uygun olarak kişisel veri saklama ve imha politikası hazırlamakla yükümlüdür [kvkk-imha/m5/f1]. Kişisel verileri işleyen gerçek ve tüzel kişiler, veri işlemeye başlamadan önce Veri Sorumluları Siciline kaydolmak zorundadır [kvkk/m16/f2].",
+   "raw_answer": "Bu Kanunun amacına ve temel ilkelerine uygun ve orantılı olmak kaydıyla veri sorumlusunun aydınlatma yükümlülüğünü düzenleyen 10 uncu, zararın giderilmesini talep etme hakkı hariç, ilgili kişinin haklarını düzenleyen 11 inci ve Veri Sorumluları Siciline kayıt yükümlülüğünü düzenleyen 16 ncı maddeleri aşağıdaki hâllerde uygulanmaz [kvkk/m28/f2]. Kanunun 16 ncı maddesi gereğince Veri Sorumluları Siciline kayıt olmakla yükümlü olan veri sorumluları, kişisel veri işleme envanterine uygun olarak kişisel veri saklama ve imha politikası hazırlamakla yükümlüdür [kvkk-imha/m5/f1]. Kişisel verileri işleyen gerçek ve tüzel kişiler, veri işlemeye başlamadan önce Veri Sorumluları Siciline kaydolmak zorundadır [kvkk/m16/f2].",
+   "citations": [
+    "kvkk/m28/f2",
+    "kvkk-imha/m5/f1",
+    "kvkk/m16/f2"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 2.591,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 0.3333333333333333,
+   "citation_recall": 1.0,
+   "facts": 1.0
+  },
+  {
+   "id": "q013",
+   "type": "direct",
+   "question": "Kişisel veriler yalnızca bir kişinin kendisi veya aynı konutta yaşayan aile bireyleri için işleniyorsa KVKK uygulanır mı?",
+   "gold": [
+    "kvkk/m28"
+   ],
+   "answer": "Bu Kanun hükümleri aşağıdaki hâllerde uygulanmaz … Kişisel verilerin, üçüncü kişilere verilmemek ve veri güvenliğine ilişkin yükümlülüklere uyulmak kaydıyla gerçek kişiler tarafından tamamen kendisiyle veya aynı konutta yaşayan aile fertleriyle ilgili faaliyetler kapsamında işlenmesi [kvkk/m28/f1]. Bu Kanun hükümleri aşağıdaki hâllerde uygulanmaz … Kişisel verilerin resmi istatistik ile anonim hâle getirilmek suretiyle araştırma, planlama ve istatistik gibi amaçlarla işlenmesi [kvkk/m28/f1]. Bu Kanun hükümleri aşağıdaki hâllerde uygulanmaz … Kişisel verilerin millî savunmayı, millî güvenliği, kamu güvenliğini, kamu düzenini, ekonomik güvenliği, özel hayatın gizliliğini veya kişilik haklarını ihlal etmemek ya da suç teşkil etmemek kaydıyla, sanat, tarih, edebiyat veya bilimsel amaçlarla ya da ifade özgürlüğü kapsamında işlenmesi [kvkk/m28/f1].",
+   "raw_answer": "Bu Kanun hükümleri aşağıdaki hâllerde uygulanmaz … Kişisel verilerin, üçüncü kişilere verilmemek ve veri güvenliğine ilişkin yükümlülüklere uyulmak kaydıyla gerçek kişiler tarafından tamamen kendisiyle veya aynı konutta yaşayan aile fertleriyle ilgili faaliyetler kapsamında işlenmesi [kvkk/m28/f1]. Bu Kanun hükümleri aşağıdaki hâllerde uygulanmaz … Kişisel verilerin resmi istatistik ile anonim hâle getirilmek suretiyle araştırma, planlama ve istatistik gibi amaçlarla işlenmesi [kvkk/m28/f1]. Bu Kanun hükümleri aşağıdaki hâllerde uygulanmaz … Kişisel verilerin millî savunmayı, millî güvenliği, kamu güvenliğini, kamu düzenini, ekonomik güvenliği, özel hayatın gizliliğini veya kişilik haklarını ihlal etmemek ya da suç teşkil etmemek kaydıyla, sanat, tarih, edebiyat veya bilimsel amaçlarla ya da ifade özgürlüğü kapsamında işlenmesi [kvkk/m28/f1].",
+   "citations": [
+    "kvkk/m28/f1"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 2.231,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 1.0,
+   "citation_recall": 1.0,
+   "facts": 1.0
+  },
+  {
+   "id": "q014",
+   "type": "direct",
+   "question": "Kişisel veriler hangi şartlarda yurt dışına aktarılabilir?",
+   "gold": [
+    "kvkk/m9"
+   ],
+   "answer": "Kişisel veriler, yeterlilik kararının bulunmaması durumunda, 5 inci ve 6 ncı maddelerde belirtilen şartlardan birinin varlığı, ilgili kişinin aktarımın yapılacağı ülkede de haklarını kullanma ve etkili kanun yollarına başvurma imkânının bulunması kaydıyla, aşağıda belirtilen uygun güvencelerden birinin taraflarca sağlanması halinde veri sorumluları ve veri işleyenler tarafından yurt dışına aktarılabilir [kvkk/m9/f4]. (1) Kişisel veriler, 5 inci ve 6 ncı maddelerde belirtilen şartlardan birinin varlığı ve aktarımın yapılacağı ülke, ülke içerisindeki sektörler veya uluslararası kuruluşlar hakkında yeterlilik kararı bulunması halinde, veri sorumluları ve veri işleyenler tarafından yurt dışına aktarılabilir [kvkk/m9/f1]. Veri sorumluları ve veri işleyenler, yeterlilik kararının bulunmaması ve dördüncü fıkrada öngörülen uygun güvencelerden herhangi birinin sağlanamaması durumunda, arızi olmak kaydıyla sadece aşağıdaki hallerden birinin varlığı halinde yurt dışına kişisel veri aktarabilir … Bir hakkın tesisi, kullanılması veya korunması için kişisel verilerin aktarılmasının zorunlu olması [kvkk/m9/f6].",
+   "raw_answer": "Kişisel veriler, yeterlilik kararının bulunmaması durumunda, 5 inci ve 6 ncı maddelerde belirtilen şartlardan birinin varlığı, ilgili kişinin aktarımın yapılacağı ülkede de haklarını kullanma ve etkili kanun yollarına başvurma imkânının bulunması kaydıyla, aşağıda belirtilen uygun güvencelerden birinin taraflarca sağlanması halinde veri sorumluları ve veri işleyenler tarafından yurt dışına aktarılabilir [kvkk/m9/f4]. (1) Kişisel veriler, 5 inci ve 6 ncı maddelerde belirtilen şartlardan birinin varlığı ve aktarımın yapılacağı ülke, ülke içerisindeki sektörler veya uluslararası kuruluşlar hakkında yeterlilik kararı bulunması halinde, veri sorumluları ve veri işleyenler tarafından yurt dışına aktarılabilir [kvkk/m9/f1]. Veri sorumluları ve veri işleyenler, yeterlilik kararının bulunmaması ve dördüncü fıkrada öngörülen uygun güvencelerden herhangi birinin sağlanamaması durumunda, arızi olmak kaydıyla sadece aşağıdaki hallerden birinin varlığı halinde yurt dışına kişisel veri aktarabilir … Bir hakkın tesisi, kullanılması veya korunması için kişisel verilerin aktarılmasının zorunlu olması [kvkk/m9/f6].",
+   "citations": [
+    "kvkk/m9/f4",
+    "kvkk/m9/f1",
+    "kvkk/m9/f6"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 2.677,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 1.0,
+   "citation_recall": 1.0,
+   "facts": 1.0
+  },
+  {
+   "id": "q015",
+   "type": "xref",
+   "question": "İlgili kişi, kişisel verilerinin silinmesini hangi şartlar çerçevesinde isteyebilir?",
+   "gold": [
+    "kvkk/m11",
+    "kvkk/m7"
+   ],
+   "answer": "İlgili kişi, Kanunun 11 inci ve 13 üncü maddelerine istinaden veri sorumlusuna başvurarak kendisine ait kişisel verilerin silinmesini veya yok edilmesini talep ettiğinde … Kişisel verileri işleme şartlarının tamamı ortadan kalkmışsa; veri sorumlusu talebe konu kişisel verileri siler, yok eder veya anonim hale getirir [kvkk-imha/m12/f1]. Veri sorumlusu, ilgili kişinin talebini en geç otuz gün içinde sonuçlandırır ve ilgili kişiye bilgi verir [kvkk-imha/m12/f1]. Herkes, veri sorumlusuna başvurarak kendisiyle ilgili … 7 nci maddede öngörülen şartlar çerçevesinde kişisel verilerin silinmesini veya yok edilmesini isteme [kvkk/m11/f1]. Kanunun 5 inci ve 6 ncı maddelerinde yer alan kişisel verilerin işlenme şartlarının tamamının ortadan kalkması halinde, kişisel verilerin veri sorumlusu tarafından resen veya ilgili kişinin talebi üzerine silinmesi, yok edilmesi veya anonim hâle getirilmesi gerekir [kvkk-imha/m7/f1].",
+   "raw_answer": "İlgili kişi, Kanunun 11 inci ve 13 üncü maddelerine istinaden veri sorumlusuna başvurarak kendisine ait kişisel verilerin silinmesini veya yok edilmesini talep ettiğinde … Kişisel verileri işleme şartlarının tamamı ortadan kalkmışsa; veri sorumlusu talebe konu kişisel verileri siler, yok eder veya anonim hale getirir [kvkk-imha/m12/f1]. Veri sorumlusu, ilgili kişinin talebini en geç otuz gün içinde sonuçlandırır ve ilgili kişiye bilgi verir [kvkk-imha/m12/f1]. Herkes, veri sorumlusuna başvurarak kendisiyle ilgili … 7 nci maddede öngörülen şartlar çerçevesinde kişisel verilerin silinmesini veya yok edilmesini isteme [kvkk/m11/f1]. Kanunun 5 inci ve 6 ncı maddelerinde yer alan kişisel verilerin işlenme şartlarının tamamının ortadan kalkması halinde, kişisel verilerin veri sorumlusu tarafından resen veya ilgili kişinin talebi üzerine silinmesi, yok edilmesi veya anonim hâle getirilmesi gerekir [kvkk-imha/m7/f1].",
+   "citations": [
+    "kvkk-imha/m12/f1",
+    "kvkk/m11/f1",
+    "kvkk-imha/m7/f1"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 2.524,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 0.3333333333333333,
+   "citation_recall": 0.5,
+   "facts": 1.0
+  },
+  {
+   "id": "q016",
+   "type": "xref",
+   "question": "Silme ve İmha Yönetmeliğine göre veri sorumlusu kişisel verileri hangi durumda resen siler; bu durum Kanunun hangi şartlarına bağlıdır?",
+   "gold": [
+    "kvkk-imha/m7",
+    "kvkk/m5"
+   ],
+   "answer": "Bu Yönetmeliğin uygulanmasında … Periyodik imha: Kanunda yer alan kişisel verilerin işlenme şartlarının tamamının ortadan kalkması durumunda kişisel verileri saklama ve imha politikasında belirtilen ve tekrar eden aralıklarla resen gerçekleştirilecek silme, yok etme veya anonim hale getirme işlemini [kvkk-imha/m4/f1]. İlgili kişi, Kanunun 11 inci ve 13 üncü maddelerine istinaden veri sorumlusuna başvurarak kendisine ait kişisel verilerin silinmesini veya yok edilmesini talep ettiğinde … Kişisel verileri işleme şartlarının tamamı ortadan kalkmış ve talebe konu olan kişisel veriler üçüncü kişilere aktarılmışsa veri sorumlusu bu durumu üçüncü kişiye bildirir; üçüncü kişi nezdinde bu Yönetmelik kapsamında gerekli işlemlerin yapılmasını temin eder [kvkk-imha/m12/f1]. Kanunun 5 inci ve 6 ncı maddelerinde yer alan kişisel verilerin işlenme şartlarının tamamının ortadan kalkması halinde, kişisel verilerin veri sorumlusu tarafından resen veya ilgili kişinin talebi üzerine silinmesi, yok edilmesi veya anonim hâle getirilmesi gerekir [kvkk-imha/m7/f1].",
+   "raw_answer": "Bu Yönetmeliğin uygulanmasında … Periyodik imha: Kanunda yer alan kişisel verilerin işlenme şartlarının tamamının ortadan kalkması durumunda kişisel verileri saklama ve imha politikasında belirtilen ve tekrar eden aralıklarla resen gerçekleştirilecek silme, yok etme veya anonim hale getirme işlemini [kvkk-imha/m4/f1]. İlgili kişi, Kanunun 11 inci ve 13 üncü maddelerine istinaden veri sorumlusuna başvurarak kendisine ait kişisel verilerin silinmesini veya yok edilmesini talep ettiğinde … Kişisel verileri işleme şartlarının tamamı ortadan kalkmış ve talebe konu olan kişisel veriler üçüncü kişilere aktarılmışsa veri sorumlusu bu durumu üçüncü kişiye bildirir; üçüncü kişi nezdinde bu Yönetmelik kapsamında gerekli işlemlerin yapılmasını temin eder [kvkk-imha/m12/f1]. Kanunun 5 inci ve 6 ncı maddelerinde yer alan kişisel verilerin işlenme şartlarının tamamının ortadan kalkması halinde, kişisel verilerin veri sorumlusu tarafından resen veya ilgili kişinin talebi üzerine silinmesi, yok edilmesi veya anonim hâle getirilmesi gerekir [kvkk-imha/m7/f1].",
+   "citations": [
+    "kvkk-imha/m4/f1",
+    "kvkk-imha/m12/f1",
+    "kvkk-imha/m7/f1"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 2.677,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 0.3333333333333333,
+   "citation_recall": 0.5,
+   "facts": 1.0
+  },
+  {
+   "id": "q017",
+   "type": "direct",
+   "question": "Kişisel veri saklama ve imha politikası hazırlamakla kimler yükümlüdür?",
+   "gold": [
+    "kvkk-imha/m5"
+   ],
+   "answer": "Kanunun 16 ncı maddesi gereğince Veri Sorumluları Siciline kayıt olmakla yükümlü olan veri sorumluları, kişisel veri işleme envanterine uygun olarak kişisel veri saklama ve imha politikası hazırlamakla yükümlüdür [kvkk-imha/m5/f1]. Kişisel veri saklama ve imha politikası hazırlama yükümlülüğü altında bulunmayan veri sorumlularının, Kanun ve bu Yönetmelik uyarınca kişisel verileri saklama, silme, yok etme veya anonim hale getirme yükümlülükleri devam eder [kvkk-imha/m5/f3]. Kişisel veri saklama ve imha politikası hazırlamış olan veri sorumlusu, kişisel verileri silme, yok etme veya anonim hale getirme yükümlülüğünün ortaya çıktığı tarihi takip eden ilk periyodik imha işleminde, kişisel verileri siler, yok eder veya anonim hale getirir [kvkk-imha/m11/f1].",
+   "raw_answer": "Kanunun 16 ncı maddesi gereğince Veri Sorumluları Siciline kayıt olmakla yükümlü olan veri sorumluları, kişisel veri işleme envanterine uygun olarak kişisel veri saklama ve imha politikası hazırlamakla yükümlüdür [kvkk-imha/m5/f1]. Kişisel veri saklama ve imha politikası hazırlama yükümlülüğü altında bulunmayan veri sorumlularının, Kanun ve bu Yönetmelik uyarınca kişisel verileri saklama, silme, yok etme veya anonim hale getirme yükümlülükleri devam eder [kvkk-imha/m5/f3]. Kişisel veri saklama ve imha politikası hazırlamış olan veri sorumlusu, kişisel verileri silme, yok etme veya anonim hale getirme yükümlülüğünün ortaya çıktığı tarihi takip eden ilk periyodik imha işleminde, kişisel verileri siler, yok eder veya anonim hale getirir [kvkk-imha/m11/f1].",
+   "citations": [
+    "kvkk-imha/m5/f1",
+    "kvkk-imha/m5/f3",
+    "kvkk-imha/m11/f1"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 2.717,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 0.5,
+   "citation_recall": 1.0,
+   "facts": 1.0
+  },
+  {
+   "id": "q018",
+   "type": "direct",
+   "question": "Periyodik imha işlemi en fazla kaç ayda bir yapılmalıdır?",
+   "gold": [
+    "kvkk-imha/m11"
+   ],
+   "answer": "Mevzuatta bunu bulamadım.",
+   "raw_answer": "Mevzuatta bunu bulamadım.",
+   "citations": [],
+   "faithfulness": null,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 2.759,
+   "abstained": true,
+   "unanswerable": false,
+   "citation_precision": null,
+   "citation_recall": null,
+   "facts": null
+  },
+  {
+   "id": "q019",
+   "type": "direct",
+   "question": "İlgili kişi verilerinin silinmesini talep ettiğinde veri sorumlusu talebi en geç kaç gün içinde sonuçlandırır?",
+   "gold": [
+    "kvkk-imha/m12",
+    "kvkk/m13"
+   ],
+   "answer": "İlgili kişi, Kanunun 11 inci ve 13 üncü maddelerine istinaden veri sorumlusuna başvurarak kendisine ait kişisel verilerin silinmesini veya yok edilmesini talep ettiğinde … Kişisel verileri işleme şartlarının tamamı ortadan kalkmışsa; veri sorumlusu talebe konu kişisel verileri siler, yok eder veya anonim hale getirir [kvkk-imha/m12/f1]. Veri sorumlusu, ilgili kişinin talebini en geç otuz gün içinde sonuçlandırır ve ilgili kişiye bilgi verir [kvkk-imha/m12/f1]. Veri sorumlusu başvuruda yer alan talepleri, talebin niteliğine göre en kısa sürede ve en geç otuz gün içinde ücretsiz olarak sonuçlandırır [kvkk/m13/f2]. Başvurunun reddedilmesi, verilen cevabın yetersiz bulunması veya süresinde başvuruya cevap verilmemesi hâllerinde; ilgili kişi, veri sorumlusunun cevabını öğrendiği tarihten itibaren otuz ve her hâlde başvuru tarihinden itibaren altmış gün içinde Kurula şikâyette bulunabilir [kvkk/m14/f1].",
+   "raw_answer": "İlgili kişi, Kanunun 11 inci ve 13 üncü maddelerine istinaden veri sorumlusuna başvurarak kendisine ait kişisel verilerin silinmesini veya yok edilmesini talep ettiğinde … Kişisel verileri işleme şartlarının tamamı ortadan kalkmışsa; veri sorumlusu talebe konu kişisel verileri siler, yok eder veya anonim hale getirir [kvkk-imha/m12/f1]. Veri sorumlusu, ilgili kişinin talebini en geç otuz gün içinde sonuçlandırır ve ilgili kişiye bilgi verir [kvkk-imha/m12/f1]. Veri sorumlusu başvuruda yer alan talepleri, talebin niteliğine göre en kısa sürede ve en geç otuz gün içinde ücretsiz olarak sonuçlandırır [kvkk/m13/f2]. Başvurunun reddedilmesi, verilen cevabın yetersiz bulunması veya süresinde başvuruya cevap verilmemesi hâllerinde; ilgili kişi, veri sorumlusunun cevabını öğrendiği tarihten itibaren otuz ve her hâlde başvuru tarihinden itibaren altmış gün içinde Kurula şikâyette bulunabilir [kvkk/m14/f1].",
+   "citations": [
+    "kvkk-imha/m12/f1",
+    "kvkk/m13/f2",
+    "kvkk/m14/f1"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 2.617,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 0.6666666666666666,
+   "citation_recall": 1.0,
+   "facts": 1.0
+  },
+  {
+   "id": "q020",
+   "type": "definition",
+   "question": "Kişisel verilerin anonim hale getirilmesi ne demektir?",
+   "gold": [
+    "kvkk/m3",
+    "kvkk-imha/m10"
+   ],
+   "answer": "Kişisel verilerin anonim hale getirilmesi, kişisel verilerin başka verilerle eşleştirilse dahi hiçbir surette kimliği belirli veya belirlenebilir bir gerçek kişiyle ilişkilendirilemeyecek hale getirilmesidir [kvkk-imha/m10/f1]. Kişisel verilerin anonim hale getirilmiş olması için; kişisel verilerin, veri sorumlusu, alıcı veya alıcı grupları tarafından geri döndürme ve verilerin başka verilerle eşleştirilmesi gibi kayıt ortamı ve ilgili faaliyet alanı açısından uygun tekniklerin kullanılması yoluyla dahi kimliği belirli veya belirlenebilir bir gerçek kişiyle ilişkilendirilemez hale getirilmesi gerekir [kvkk-imha/m10/f2]. Veri sorumlusu, kişisel verilerin anonim hale getirilmesiyle ilgili gerekli her türlü teknik ve idari tedbirleri almakla yükümlüdür [kvkk-imha/m10/f3].",
+   "raw_answer": "Kişisel verilerin anonim hale getirilmesi, kişisel verilerin başka verilerle eşleştirilse dahi hiçbir surette kimliği belirli veya belirlenebilir bir gerçek kişiyle ilişkilendirilemeyecek hale getirilmesidir [kvkk-imha/m10/f1]. Kişisel verilerin anonim hale getirilmiş olması için; kişisel verilerin, veri sorumlusu, alıcı veya alıcı grupları tarafından geri döndürme ve verilerin başka verilerle eşleştirilmesi gibi kayıt ortamı ve ilgili faaliyet alanı açısından uygun tekniklerin kullanılması yoluyla dahi kimliği belirli veya belirlenebilir bir gerçek kişiyle ilişkilendirilemez hale getirilmesi gerekir [kvkk-imha/m10/f2]. Veri sorumlusu, kişisel verilerin anonim hale getirilmesiyle ilgili gerekli her türlü teknik ve idari tedbirleri almakla yükümlüdür [kvkk-imha/m10/f3].",
+   "citations": [
+    "kvkk-imha/m10/f1",
+    "kvkk-imha/m10/f2",
+    "kvkk-imha/m10/f3"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 2.478,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 1.0,
+   "citation_recall": 1.0,
+   "facts": 1.0
+  },
+  {
+   "id": "q021",
+   "type": "direct",
+   "question": "KVKK'daki veri sorumlusuna başvuru hakkı ne zaman yürürlüğe girdi?",
+   "gold": [
+    "kvkk/m32"
+   ],
+   "answer": "Veri sorumlusu başvuruda yer alan talepleri, talebin niteliğine göre en kısa sürede ve en geç otuz gün içinde ücretsiz olarak sonuçlandırır [kvkk/m13/f2]. Başvuruda yer alan talebin kabul edilmesi hâlinde veri sorumlusunca gereği yerine getirilir [kvkk/m13/f3]. Başvurunun veri sorumlusunun hatasından kaynaklanması hâlinde alınan ücret ilgiliye iade edilir [kvkk/m13/f3].",
+   "raw_answer": "Veri sorumlusu başvuruda yer alan talepleri, talebin niteliğine göre en kısa sürede ve en geç otuz gün içinde ücretsiz olarak sonuçlandırır [kvkk/m13/f2]. Başvuruda yer alan talebin kabul edilmesi hâlinde veri sorumlusunca gereği yerine getirilir [kvkk/m13/f3]. Başvurunun veri sorumlusunun hatasından kaynaklanması hâlinde alınan ücret ilgiliye iade edilir [kvkk/m13/f3].",
+   "citations": [
+    "kvkk/m13/f2",
+    "kvkk/m13/f3"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 2.091,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 0.0,
+   "citation_recall": 0.0,
+   "facts": 0.0
+  },
+  {
+   "id": "q022",
+   "type": "definition",
+   "question": "Tüketici mevzuatında ayıplı mal nedir?",
+   "gold": [
+    "tkhk/m8"
+   ],
+   "answer": "Ayıplı mal, tüketiciye teslimi anında, taraflarca kararlaştırılmış olan örnek ya da modele uygun olmaması ya da objektif olarak sahip olması gereken özellikleri taşımaması nedeniyle sözleşmeye aykırı olan maldır [tkhk/m8/f1]. Satışa sunulacak ayıplı mal üzerine ya da ambalajına, üretici, ithalatçı veya satıcı tarafından tüketicinin kolaylıkla okuyabileceği şekilde malın ayıbına ilişkin açıklayıcı bilgiyi içeren bir etiket konulur [tkhk/m10/f3]. Ambalajında, etiketinde, tanıtma ve kullanma kılavuzunda, internet portalında ya da reklam ve ilanlarında yer alan özelliklerinden bir veya birden fazlasını taşımayan; satıcı tarafından bildirilen veya teknik düzenlemesinde tespit edilen niteliğe aykırı olan; muadili olan malların kullanım amacını karşılamayan, tüketicinin makul olarak beklediği faydaları azaltan veya ortadan kaldıran maddi, hukuki veya ekonomik eksiklikler içeren mallar da ayıplı olarak kabul edilir [tkhk/m8/f2].",
+   "raw_answer": "Ayıplı mal, tüketiciye teslimi anında, taraflarca kararlaştırılmış olan örnek ya da modele uygun olmaması ya da objektif olarak sahip olması gereken özellikleri taşımaması nedeniyle sözleşmeye aykırı olan maldır [tkhk/m8/f1]. Satışa sunulacak ayıplı mal üzerine ya da ambalajına, üretici, ithalatçı veya satıcı tarafından tüketicinin kolaylıkla okuyabileceği şekilde malın ayıbına ilişkin açıklayıcı bilgiyi içeren bir etiket konulur [tkhk/m10/f3]. Ambalajında, etiketinde, tanıtma ve kullanma kılavuzunda, internet portalında ya da reklam ve ilanlarında yer alan özelliklerinden bir veya birden fazlasını taşımayan; satıcı tarafından bildirilen veya teknik düzenlemesinde tespit edilen niteliğe aykırı olan; muadili olan malların kullanım amacını karşılamayan, tüketicinin makul olarak beklediği faydaları azaltan veya ortadan kaldıran maddi, hukuki veya ekonomik eksiklikler içeren mallar da ayıplı olarak kabul edilir [tkhk/m8/f2].",
+   "citations": [
+    "tkhk/m8/f1",
+    "tkhk/m10/f3",
+    "tkhk/m8/f2"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 2.458,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 0.5,
+   "citation_recall": 1.0,
+   "facts": 1.0
+  },
+  {
+   "id": "q023",
+   "type": "direct",
+   "question": "Ayıplı mal alan tüketicinin seçimlik hakları nelerdir?",
+   "gold": [
+    "tkhk/m11"
+   ],
+   "answer": "Hizmetin ayıplı ifa edildiği durumlarda tüketici, hizmetin yeniden görülmesi, hizmet sonucu ortaya çıkan eserin ücretsiz onarımı, ayıp oranında bedelden indirim veya sözleşmeden dönme haklarından birini sağlayıcıya karşı kullanmakta serbesttir [tkhk/m15/f1]. Tüketici, bu seçimlik haklarından biri ile birlikte Türk Borçlar Kanunu hükümleri uyarınca tazminat da talep edebilir [tkhk/m15/f1]. Orantısızlığın tayininde hizmetin ayıpsız değeri, ayıbın önemi ve diğer seçimlik haklara başvurmanın tüketici açısından sorun teşkil edip etmeyeceği gibi hususlar dikkate alınır [tkhk/m15/f2].",
+   "raw_answer": "Hizmetin ayıplı ifa edildiği durumlarda tüketici, hizmetin yeniden görülmesi, hizmet sonucu ortaya çıkan eserin ücretsiz onarımı, ayıp oranında bedelden indirim veya sözleşmeden dönme haklarından birini sağlayıcıya karşı kullanmakta serbesttir [tkhk/m15/f1]. Tüketici, bu seçimlik haklarından biri ile birlikte Türk Borçlar Kanunu hükümleri uyarınca tazminat da talep edebilir [tkhk/m15/f1]. Orantısızlığın tayininde hizmetin ayıpsız değeri, ayıbın önemi ve diğer seçimlik haklara başvurmanın tüketici açısından sorun teşkil edip etmeyeceği gibi hususlar dikkate alınır [tkhk/m15/f2].",
+   "citations": [
+    "tkhk/m15/f1",
+    "tkhk/m15/f2"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 2.691,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 0.0,
+   "citation_recall": 0.0,
+   "facts": 1.0
+  },
+  {
+   "id": "q024",
+   "type": "direct",
+   "question": "Ayıplı maldan doğan sorumluluk için zamanaşımı süresi ne kadardır?",
+   "gold": [
+    "tkhk/m12"
+   ],
+   "answer": "Kanunlarda veya taraflar arasındaki sözleşmede daha uzun bir süre belirlenmediği takdirde, ayıplı maldan sorumluluk, ayıp daha sonra ortaya çıkmış olsa bile, malın tüketiciye teslim tarihinden itibaren iki yıllık zamanaşımına tabidir [tkhk/m12/f1]. Bu Kanunun 10 uncu maddesinin üçüncü fıkrası saklı olmak üzere ikinci el satışlarda satıcının ayıplı maldan sorumluluğu bir yıldan, konut veya tatil amaçlı taşınmaz mallarda ise üç yıldan az olamaz [tkhk/m12/f2]. Satıcı daha uzun bir süre için üstlenmiş olmadıkça, satılanın ayıbından doğan sorumluluğa ilişkin her türlü dava, satılandaki ayıp daha sonra ortaya çıksa bile, satılanın alıcıya devrinden başlayarak iki yıl geçmekle zamanaşımına uğrar [tbk/m231/f1].",
+   "raw_answer": "Kanunlarda veya taraflar arasındaki sözleşmede daha uzun bir süre belirlenmediği takdirde, ayıplı maldan sorumluluk, ayıp daha sonra ortaya çıkmış olsa bile, malın tüketiciye teslim tarihinden itibaren iki yıllık zamanaşımına tabidir [tkhk/m12/f1]. Bu Kanunun 10 uncu maddesinin üçüncü fıkrası saklı olmak üzere ikinci el satışlarda satıcının ayıplı maldan sorumluluğu bir yıldan, konut veya tatil amaçlı taşınmaz mallarda ise üç yıldan az olamaz [tkhk/m12/f2]. Satıcı daha uzun bir süre için üstlenmiş olmadıkça, satılanın ayıbından doğan sorumluluğa ilişkin her türlü dava, satılandaki ayıp daha sonra ortaya çıksa bile, satılanın alıcıya devrinden başlayarak iki yıl geçmekle zamanaşımına uğrar [tbk/m231/f1].",
+   "citations": [
+    "tkhk/m12/f1",
+    "tkhk/m12/f2",
+    "tbk/m231/f1"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 2.394,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 0.5,
+   "citation_recall": 1.0,
+   "facts": 1.0
+  },
+  {
+   "id": "q025",
+   "type": "direct",
+   "question": "Ayıplı hizmetlerde tüketici hangi hakları kullanabilir?",
+   "gold": [
+    "tkhk/m15"
+   ],
+   "answer": "Hizmetin ayıplı ifa edildiği durumlarda tüketici, hizmetin yeniden görülmesi, hizmet sonucu ortaya çıkan eserin ücretsiz onarımı, ayıp oranında bedelden indirim veya sözleşmeden dönme haklarından birini sağlayıcıya karşı kullanmakta serbesttir [tkhk/m15/f1]. Ücretsiz onarım veya hizmetin yeniden görülmesinin sağlayıcı için orantısız güçlükleri beraberinde getirecek olması hâlinde tüketici bu hakları kullanamaz [tkhk/m15/f2]. Orantısızlığın tayininde hizmetin ayıpsız değeri, ayıbın önemi ve diğer seçimlik haklara başvurmanın tüketici açısından sorun teşkil edip etmeyeceği gibi hususlar dikkate alınır [tkhk/m15/f2].",
+   "raw_answer": "Hizmetin ayıplı ifa edildiği durumlarda tüketici, hizmetin yeniden görülmesi, hizmet sonucu ortaya çıkan eserin ücretsiz onarımı, ayıp oranında bedelden indirim veya sözleşmeden dönme haklarından birini sağlayıcıya karşı kullanmakta serbesttir [tkhk/m15/f1]. Ücretsiz onarım veya hizmetin yeniden görülmesinin sağlayıcı için orantısız güçlükleri beraberinde getirecek olması hâlinde tüketici bu hakları kullanamaz [tkhk/m15/f2]. Orantısızlığın tayininde hizmetin ayıpsız değeri, ayıbın önemi ve diğer seçimlik haklara başvurmanın tüketici açısından sorun teşkil edip etmeyeceği gibi hususlar dikkate alınır [tkhk/m15/f2].",
+   "citations": [
+    "tkhk/m15/f1",
+    "tkhk/m15/f2"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 2.441,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 1.0,
+   "citation_recall": 1.0,
+   "facts": 1.0
+  },
+  {
+   "id": "q026",
+   "type": "definition",
+   "question": "Haksız şart ne demektir?",
+   "gold": [
+    "tkhk/m5"
+   ],
+   "answer": "Haksız şart; tüketiciyle müzakere edilmeden sözleşmeye dâhil edilen ve tarafların sözleşmeden doğan hak ve yükümlülüklerinde dürüstlük kuralına aykırı düşecek biçimde tüketici aleyhine dengesizliğe neden olan sözleşme şartlarıdır [tkhk/m5/f1]. Haksız şartların tespit edilmesi ve denetlenmesine ilişkin usul ve esaslar ile sınırlayıcı olmamak üzere haksız şart olduğu kabul edilen sözleşme şartları yönetmelikle belirlenir [tkhk/m5/f9]. Tüketiciyle akdedilen sözleşmelerde yer alan haksız şartlar kesin olarak hükümsüzdür [tkhk/m5/f2].",
+   "raw_answer": "Haksız şart; tüketiciyle müzakere edilmeden sözleşmeye dâhil edilen ve tarafların sözleşmeden doğan hak ve yükümlülüklerinde dürüstlük kuralına aykırı düşecek biçimde tüketici aleyhine dengesizliğe neden olan sözleşme şartlarıdır [tkhk/m5/f1]. Haksız şartların tespit edilmesi ve denetlenmesine ilişkin usul ve esaslar ile sınırlayıcı olmamak üzere haksız şart olduğu kabul edilen sözleşme şartları yönetmelikle belirlenir [tkhk/m5/f9]. Tüketiciyle akdedilen sözleşmelerde yer alan haksız şartlar kesin olarak hükümsüzdür [tkhk/m5/f2].",
+   "citations": [
+    "tkhk/m5/f1",
+    "tkhk/m5/f9",
+    "tkhk/m5/f2"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 1.562,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 1.0,
+   "citation_recall": 1.0,
+   "facts": 1.0
+  },
+  {
+   "id": "q027",
+   "type": "direct",
+   "question": "Tüketicinin siparişi olmadan gönderilen mal için tüketici bir yükümlülük altında mıdır?",
+   "gold": [
+    "tkhk/m7",
+    "tbk/m7"
+   ],
+   "answer": "Sipariş edilmeyen malların gönderilmesi ya da hizmetlerin sunulması durumunda, tüketiciye karşı herhangi bir hak ileri sürülemez [tkhk/m7/f1]. Tüketicinin malı geri göndermek veya muhafaza etmek gibi bir yükümlülüğü yoktur [tkhk/m7/f1]. Bir mal veya hizmetin sipariş edildiğini iddia eden bu iddiasını ispatla yükümlüdür [tkhk/m7/f2].",
+   "raw_answer": "Sipariş edilmeyen malların gönderilmesi ya da hizmetlerin sunulması durumunda, tüketiciye karşı herhangi bir hak ileri sürülemez [tkhk/m7/f1]. Tüketicinin malı geri göndermek veya muhafaza etmek gibi bir yükümlülüğü yoktur [tkhk/m7/f1]. Bir mal veya hizmetin sipariş edildiğini iddia eden bu iddiasını ispatla yükümlüdür [tkhk/m7/f2].",
+   "citations": [
+    "tkhk/m7/f1",
+    "tkhk/m7/f2"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 2.536,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 1.0,
+   "citation_recall": 1.0,
+   "facts": 1.0
+  },
+  {
+   "id": "q028",
+   "type": "direct",
+   "question": "Tüketici kredisi sözleşmesinde tüketicinin cayma hakkı kaç gündür?",
+   "gold": [
+    "tkhk/m24"
+   ],
+   "answer": "Tüketici, on dört gün içinde herhangi bir gerekçe göstermeksizin ve cezai şart ödemeksizin tüketici kredisi sözleşmesinden cayma hakkına sahiptir [tkhk/m24/f1]. Kredi veren, cayma hakkı olduğu konusunda tüketicinin bilgilendirildiğini ispat etmekle yükümlüdür [tkhk/m24/f2]. Cayma hakkını kullanan tüketicinin krediden faydalandığı hâllerde, tüketici, anaparayı ve kredinin kullanıldığı tarihten anaparanın geri ödendiği tarihe kadar olan sürede tahakkuk eden faizi en geç cayma bildirimini kredi verene göndermesinden sonra otuz gün içinde geri öder [tkhk/m24/f3].",
+   "raw_answer": "Tüketici, on dört gün içinde herhangi bir gerekçe göstermeksizin ve cezai şart ödemeksizin tüketici kredisi sözleşmesinden cayma hakkına sahiptir [tkhk/m24/f1]. Kredi veren, cayma hakkı olduğu konusunda tüketicinin bilgilendirildiğini ispat etmekle yükümlüdür [tkhk/m24/f2]. Cayma hakkını kullanan tüketicinin krediden faydalandığı hâllerde, tüketici, anaparayı ve kredinin kullanıldığı tarihten anaparanın geri ödendiği tarihe kadar olan sürede tahakkuk eden faizi en geç cayma bildirimini kredi verene göndermesinden sonra otuz gün içinde geri öder [tkhk/m24/f3].",
+   "citations": [
+    "tkhk/m24/f1",
+    "tkhk/m24/f2",
+    "tkhk/m24/f3"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 1.789,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 1.0,
+   "citation_recall": 1.0,
+   "facts": 1.0
+  },
+  {
+   "id": "q029",
+   "type": "direct",
+   "question": "Ön ödemeli konut satışında tüketici sözleşmeden kaç gün içinde cayabilir?",
+   "gold": [
+    "tkhk/m43"
+   ],
+   "answer": "Tüketici, on dört gün içinde herhangi bir gerekçe göstermeksizin ve cezai şart ödemeksizin ön ödemeli konut satış sözleşmesinden cayma hakkına sahiptir [tkhk/m43/f1]. Aynen kabul: 1/2/2018-7074/8 md.) Ön ödemeli konut satışında sözleşme tarihinden itibaren yirmidört aya kadar tüketicinin herhangi bir gerekçe göstermeden sözleşmeden dönme hakkı vardır [tkhk/m45/f1]. Ön ödemeli konutun sözleşmede taahhüt edilen süre içinde tüketiciye teslim edilmesi zorunludur [tkhk/m44/f1].",
+   "raw_answer": "Tüketici, on dört gün içinde herhangi bir gerekçe göstermeksizin ve cezai şart ödemeksizin ön ödemeli konut satış sözleşmesinden cayma hakkına sahiptir [tkhk/m43/f1]. Aynen kabul: 1/2/2018-7074/8 md.) Ön ödemeli konut satışında sözleşme tarihinden itibaren yirmidört aya kadar tüketicinin herhangi bir gerekçe göstermeden sözleşmeden dönme hakkı vardır [tkhk/m45/f1]. Ön ödemeli konutun sözleşmede taahhüt edilen süre içinde tüketiciye teslim edilmesi zorunludur [tkhk/m44/f1].",
+   "citations": [
+    "tkhk/m43/f1",
+    "tkhk/m45/f1",
+    "tkhk/m44/f1"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 1.793,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 0.3333333333333333,
+   "citation_recall": 1.0,
+   "facts": 1.0
+  },
+  {
+   "id": "q030",
+   "type": "direct",
+   "question": "İnternetten yapılan alışverişte tüketicinin cayma hakkı süresi nedir?",
+   "gold": [
+    "tkhk/m48",
+    "mesafeli/m9"
+   ],
+   "answer": "Cayma hakkı süresinin belirlenmesinde … Belirli bir süre boyunca malın düzenli tesliminin yapıldığı sözleşmelerde, tüketicinin veya tüketici tarafından belirlenen üçüncü kişinin ilk malı teslim aldığı gün [mesafeli/m9/f3]. İnternet sitesi üzerinden tüketicilere cayma hakkı sunulması durumunda satıcı veya sağlayıcı, tüketicilerin iletmiş olduğu cayma taleplerinin kendilerine ulaştığına ilişkin teyit bilgisini tüketiciye derhal iletmek zorundadır [mesafeli/m11/f2]. Cayma hakkı süresi, hizmet ifasına ilişkin sözleşmelerde sözleşmenin kurulduğu gün; mal teslimine ilişkin sözleşmelerde ise tüketicinin veya tüketici tarafından belirlenen üçüncü kişinin malı teslim aldığı gün başlar [mesafeli/m9/f2].",
+   "raw_answer": "Cayma hakkı süresinin belirlenmesinde … Belirli bir süre boyunca malın düzenli tesliminin yapıldığı sözleşmelerde, tüketicinin veya tüketici tarafından belirlenen üçüncü kişinin ilk malı teslim aldığı gün [mesafeli/m9/f3]. İnternet sitesi üzerinden tüketicilere cayma hakkı sunulması durumunda satıcı veya sağlayıcı, tüketicilerin iletmiş olduğu cayma taleplerinin kendilerine ulaştığına ilişkin teyit bilgisini tüketiciye derhal iletmek zorundadır [mesafeli/m11/f2]. Cayma hakkı süresi, hizmet ifasına ilişkin sözleşmelerde sözleşmenin kurulduğu gün; mal teslimine ilişkin sözleşmelerde ise tüketicinin veya tüketici tarafından belirlenen üçüncü kişinin malı teslim aldığı gün başlar [mesafeli/m9/f2].",
+   "citations": [
+    "mesafeli/m9/f3",
+    "mesafeli/m11/f2",
+    "mesafeli/m9/f2"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 2.589,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 0.5,
+   "citation_recall": 1.0,
+   "facts": 0.0
+  },
+  {
+   "id": "q031",
+   "type": "direct",
+   "question": "Abonelik sözleşmesini tüketici nasıl sona erdirebilir?",
+   "gold": [
+    "tkhk/m52"
+   ],
+   "answer": "Aboneliğin belirlenen süreler içinde sona erdirilmediği durumlarda, bu sürelerin bitiminden itibaren mal veya hizmetten yararlanılmış olsa dahi, tüketiciden herhangi bir bedel talep edilemez [tkhk/m52/f5]. Belirli süreli abonelik sözleşmelerine sözleşmenin belirlenen süre kadar uzayacağına ilişkin hükümler konulamaz; ancak abonelik sözleşmesinin kurulmasından sonra, sözleşmenin sona ereceği tarihe kadar tüketicinin talepte bulunması veya onay vermesi hâlinde abonelik sözleşmesi uzatılabilir [tkhk/m52/f3]. Tüketici, belirsiz süreli veya süresi bir yıldan daha uzun olan belirli süreli abonelik sözleşmesini herhangi bir gerekçe göstermeksizin ve cezai şart ödemeksizin istediği zaman feshetme hakkına sahiptir [tkhk/m52/f4].",
+   "raw_answer": "Aboneliğin belirlenen süreler içinde sona erdirilmediği durumlarda, bu sürelerin bitiminden itibaren mal veya hizmetten yararlanılmış olsa dahi, tüketiciden herhangi bir bedel talep edilemez [tkhk/m52/f5]. Belirli süreli abonelik sözleşmelerine sözleşmenin belirlenen süre kadar uzayacağına ilişkin hükümler konulamaz; ancak abonelik sözleşmesinin kurulmasından sonra, sözleşmenin sona ereceği tarihe kadar tüketicinin talepte bulunması veya onay vermesi hâlinde abonelik sözleşmesi uzatılabilir [tkhk/m52/f3]. Tüketici, belirsiz süreli veya süresi bir yıldan daha uzun olan belirli süreli abonelik sözleşmesini herhangi bir gerekçe göstermeksizin ve cezai şart ödemeksizin istediği zaman feshetme hakkına sahiptir [tkhk/m52/f4].",
+   "citations": [
+    "tkhk/m52/f5",
+    "tkhk/m52/f3",
+    "tkhk/m52/f4"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 2.572,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 1.0,
+   "citation_recall": 1.0,
+   "facts": 0.0
+  },
+  {
+   "id": "q032",
+   "type": "direct",
+   "question": "Garanti belgesinde belirtilen garanti süresi en az ne kadardır?",
+   "gold": [
+    "garanti/m6",
+    "tkhk/m56"
+   ],
+   "answer": "Garanti süresi; malın tüketiciye teslim tarihinden itibaren başlar ve asgari iki yıl veya bu Yönetmeliğe ekli listedeki ölçü birimi ile tespit edilen değer kadardır [garanti/m6/f1]. Garanti süresinin başka bir ölçü birimi ile belirlenmiş olması halinde, malın üzerinde bu ölçü biriminin tespitine yönelik bir düzeneğin bulunması veya yapısının bu değerin tespitine uygun olması gerekir [garanti/m6/f2]. Üretici ve ithalatçılar, tüketiciye yönelik üretilen veya ithal edilen mallar için içeriği yönetmelikle belirlenen bir garanti belgesi düzenlemek zorundadır [tkhk/m56/f1].",
+   "raw_answer": "Garanti süresi; malın tüketiciye teslim tarihinden itibaren başlar ve asgari iki yıl veya bu Yönetmeliğe ekli listedeki ölçü birimi ile tespit edilen değer kadardır [garanti/m6/f1]. Garanti süresinin başka bir ölçü birimi ile belirlenmiş olması halinde, malın üzerinde bu ölçü biriminin tespitine yönelik bir düzeneğin bulunması veya yapısının bu değerin tespitine uygun olması gerekir [garanti/m6/f2]. Üretici ve ithalatçılar, tüketiciye yönelik üretilen veya ithal edilen mallar için içeriği yönetmelikle belirlenen bir garanti belgesi düzenlemek zorundadır [tkhk/m56/f1].",
+   "citations": [
+    "garanti/m6/f1",
+    "garanti/m6/f2",
+    "tkhk/m56/f1"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 2.468,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 1.0,
+   "citation_recall": 1.0,
+   "facts": 1.0
+  },
+  {
+   "id": "q033",
+   "type": "direct",
+   "question": "Garanti süresi içinde malın tamirde geçen süresi garanti süresine eklenir mi?",
+   "gold": [
+    "garanti/m6"
+   ],
+   "answer": "Malın arızalanması durumunda, tamirde geçen süre garanti süresine eklenir [garanti/m6/f3]. Tüketici bu Kanunun 11 inci maddesinde belirtilen seçimlik haklarından onarım hakkını kullanmışsa, malın garanti süresi içinde tekrar arızalanması veya tamiri için gereken azami sürenin aşılması veya tamirinin mümkün bulunmadığının anlaşılması hâllerinde 11 inci maddede yer alan diğer seçimlik haklarını kullanabilir [tkhk/m56/f3]. Tüketicinin, ücretsiz onarım hakkını kullanması halinde malın … Garanti süresi içinde tekrar arızalanması [garanti/m9/f1].",
+   "raw_answer": "Malın arızalanması durumunda, tamirde geçen süre garanti süresine eklenir [garanti/m6/f3]. Tüketici bu Kanunun 11 inci maddesinde belirtilen seçimlik haklarından onarım hakkını kullanmışsa, malın garanti süresi içinde tekrar arızalanması veya tamiri için gereken azami sürenin aşılması veya tamirinin mümkün bulunmadığının anlaşılması hâllerinde 11 inci maddede yer alan diğer seçimlik haklarını kullanabilir [tkhk/m56/f3]. Tüketicinin, ücretsiz onarım hakkını kullanması halinde malın … Garanti süresi içinde tekrar arızalanması [garanti/m9/f1].",
+   "citations": [
+    "garanti/m6/f3",
+    "tkhk/m56/f3",
+    "garanti/m9/f1"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 2.523,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 0.3333333333333333,
+   "citation_recall": 1.0,
+   "facts": 1.0
+  },
+  {
+   "id": "q034",
+   "type": "direct",
+   "question": "Garanti belgesini düzenleyip tüketiciye vermekle kimler yükümlüdür?",
+   "gold": [
+    "garanti/m5"
+   ],
+   "answer": "Üretici ve ithalatçılar, tüketiciye yönelik üretilen veya ithal edilen mallar için içeriği yönetmelikle belirlenen bir garanti belgesi düzenlemek zorundadır [tkhk/m56/f1]. (1) Üretici ve ithalatçılar, tüketicilere yönelik ürettikleri veya ithal ettikleri, bu Yönetmeliğe ekli listede yer alan kullanılmamış mallar için bu Yönetmelik hükümlerine uygun olarak anlaşılabilir bir dilde, açık, sade ve okunabilir bir şekilde garanti belgesi düzenlemek zorundadırlar [garanti/m5/f1]. (1) Garanti belgesinin tekemmül ettirilerek tüketiciye verilmesi sorumluluğu ve bu sorumluluğun yerine getirildiğinin ispatı satıcıya aittir [garanti/m5/f2].",
+   "raw_answer": "Üretici ve ithalatçılar, tüketiciye yönelik üretilen veya ithal edilen mallar için içeriği yönetmelikle belirlenen bir garanti belgesi düzenlemek zorundadır [tkhk/m56/f1]. (1) Üretici ve ithalatçılar, tüketicilere yönelik ürettikleri veya ithal ettikleri, bu Yönetmeliğe ekli listede yer alan kullanılmamış mallar için bu Yönetmelik hükümlerine uygun olarak anlaşılabilir bir dilde, açık, sade ve okunabilir bir şekilde garanti belgesi düzenlemek zorundadırlar [garanti/m5/f1]. (1) Garanti belgesinin tekemmül ettirilerek tüketiciye verilmesi sorumluluğu ve bu sorumluluğun yerine getirildiğinin ispatı satıcıya aittir [garanti/m5/f2].",
+   "citations": [
+    "tkhk/m56/f1",
+    "garanti/m5/f1",
+    "garanti/m5/f2"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 2.458,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 0.5,
+   "citation_recall": 1.0,
+   "facts": 1.0
+  },
+  {
+   "id": "q035",
+   "type": "direct",
+   "question": "Değiştirilen malın garanti süresi nasıl hesaplanır?",
+   "gold": [
+    "garanti/m10"
+   ],
+   "answer": "Garanti uygulaması sırasında değiştirilen malın garanti süresi, satın alınan malın kalan garanti süresi ile sınırlıdır [garanti/m10/f1]. Garanti süresi; malın tüketiciye teslim tarihinden itibaren başlar ve asgari iki yıl veya bu Yönetmeliğe ekli listedeki ölçü birimi ile tespit edilen değer kadardır [garanti/m6/f1]. Garanti süresinin başka bir ölçü birimi ile belirlenmiş olması halinde, malın üzerinde bu ölçü biriminin tespitine yönelik bir düzeneğin bulunması veya yapısının bu değerin tespitine uygun olması gerekir [garanti/m6/f2].",
+   "raw_answer": "Garanti uygulaması sırasında değiştirilen malın garanti süresi, satın alınan malın kalan garanti süresi ile sınırlıdır [garanti/m10/f1]. Garanti süresi; malın tüketiciye teslim tarihinden itibaren başlar ve asgari iki yıl veya bu Yönetmeliğe ekli listedeki ölçü birimi ile tespit edilen değer kadardır [garanti/m6/f1]. Garanti süresinin başka bir ölçü birimi ile belirlenmiş olması halinde, malın üzerinde bu ölçü biriminin tespitine yönelik bir düzeneğin bulunması veya yapısının bu değerin tespitine uygun olması gerekir [garanti/m6/f2].",
+   "citations": [
+    "garanti/m10/f1",
+    "garanti/m6/f1",
+    "garanti/m6/f2"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 2.584,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 0.5,
+   "citation_recall": 1.0,
+   "facts": 1.0
+  },
+  {
+   "id": "q036",
+   "type": "direct",
+   "question": "Yenilenmiş ürün satışı tüketici kanununda nerede düzenlenmiştir?",
+   "gold": [
+    "tkhk/m57a"
+   ],
+   "answer": "(1) Yenilenmiş ürünler; donanım, yazılım veya fiziki özelliklerinde iyileştirme yapılarak tekrar satışa sunulan kullanılmış mallardır [tkhk/m57a/f1]. Yenilenmiş ürünlere tüketiciye teslim tarihinden itibaren asgari bir yıl garanti verilmesi zorunludur [tkhk/m57a/f2]. Yönetmelikle belirlenen mallar ancak Bakanlıkça yetkilendirilen merkezlerde yenilenmesi şartı ile yenilenmiş ürün olarak satılabilir [tkhk/m57a/f3].",
+   "raw_answer": "(1) Yenilenmiş ürünler; donanım, yazılım veya fiziki özelliklerinde iyileştirme yapılarak tekrar satışa sunulan kullanılmış mallardır [tkhk/m57a/f1]. Yenilenmiş ürünlere tüketiciye teslim tarihinden itibaren asgari bir yıl garanti verilmesi zorunludur [tkhk/m57a/f2]. Yönetmelikle belirlenen mallar ancak Bakanlıkça yetkilendirilen merkezlerde yenilenmesi şartı ile yenilenmiş ürün olarak satılabilir [tkhk/m57a/f3].",
+   "citations": [
+    "tkhk/m57a/f1",
+    "tkhk/m57a/f2",
+    "tkhk/m57a/f3"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 2.676,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 1.0,
+   "citation_recall": 1.0,
+   "facts": 1.0
+  },
+  {
+   "id": "q037",
+   "type": "direct",
+   "question": "Mal satışında cayma hakkı süresi hangi tarihten itibaren başlar?",
+   "gold": [
+    "mesafeli/m9"
+   ],
+   "answer": "Cayma hakkı süresi, hizmet ifasına ilişkin sözleşmelerde sözleşmenin kurulduğu gün; mal teslimine ilişkin sözleşmelerde ise tüketicinin veya tüketici tarafından belirlenen üçüncü kişinin malı teslim aldığı gün başlar [mesafeli/m9/f2]. Her hâlükârda bu süre cayma süresinin bittiği tarihten itibaren bir yıl sonra sona erer [tkhk/m47/f6]. Satıcı, cayma hakkına konu malın, iade için ön bilgilendirmede belirtilen taşıyıcıya teslim edildiği tarihten itibaren on dört gün içinde, varsa malın tüketiciye teslim masrafları da dahil olmak üzere tahsil edilen tüm ödemeleri iade etmekle yükümlüdür [mesafeli/m12/f2].",
+   "raw_answer": "Cayma hakkı süresi, hizmet ifasına ilişkin sözleşmelerde sözleşmenin kurulduğu gün; mal teslimine ilişkin sözleşmelerde ise tüketicinin veya tüketici tarafından belirlenen üçüncü kişinin malı teslim aldığı gün başlar [mesafeli/m9/f2]. Her hâlükârda bu süre cayma süresinin bittiği tarihten itibaren bir yıl sonra sona erer [tkhk/m47/f6]. Satıcı, cayma hakkına konu malın, iade için ön bilgilendirmede belirtilen taşıyıcıya teslim edildiği tarihten itibaren on dört gün içinde, varsa malın tüketiciye teslim masrafları da dahil olmak üzere tahsil edilen tüm ödemeleri iade etmekle yükümlüdür [mesafeli/m12/f2].",
+   "citations": [
+    "mesafeli/m9/f2",
+    "tkhk/m47/f6",
+    "mesafeli/m12/f2"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 2.702,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 0.3333333333333333,
+   "citation_recall": 1.0,
+   "facts": 1.0
+  },
+  {
+   "id": "q038",
+   "type": "direct",
+   "question": "Tüketici cayma hakkını kullandığında satıcı ödenen bedeli kaç gün içinde iade etmelidir?",
+   "gold": [
+    "mesafeli/m12",
+    "tkhk/m48"
+   ],
+   "answer": "Malın tesliminden önce cayma hakkının kullanılması durumunda satıcı ile platform üzerinden kurulan ve bedelin tahsiline aracılık edilen mesafeli sözleşmelerde aracı hizmet sağlayıcı, cayma hakkının kullanıldığına ilişkin bildirimin kendisine ulaştığı tarihten itibaren on dört gün içinde, varsa malın tüketiciye teslim masrafları da dahil olmak üzere tahsil edilen tüm ödemeleri iade etmekle yükümlüdür [mesafeli/m12/f3]. Satıcı, cayma hakkına konu malın, iade için ön bilgilendirmede belirtilen taşıyıcıya teslim edildiği tarihten itibaren on dört gün içinde, varsa malın tüketiciye teslim masrafları da dahil olmak üzere tahsil edilen tüm ödemeleri iade etmekle yükümlüdür [mesafeli/m12/f2]. Satıcı veya sağlayıcı adına bedel tahsil etmesi halinde aracı hizmet sağlayıcı … Malın tesliminden sonra tüketicinin cayma hakkını kullanması durumunda, cayma bildiriminin kendisine ulaştığı tarih itibarıyla bedel satıcıya aktarılmamışsa cayma hakkına konu malın, iade için öngörülen taşıyıcıya teslim edildiği tarihten veya iade için öngörülenin haricinde bir taşıyıcı ile iade edilmesi durumunda da satıcıya ulaştığı tarihten itibaren, (2) [mesafeli/m12a/f8].",
+   "raw_answer": "Malın tesliminden önce cayma hakkının kullanılması durumunda satıcı ile platform üzerinden kurulan ve bedelin tahsiline aracılık edilen mesafeli sözleşmelerde aracı hizmet sağlayıcı, cayma hakkının kullanıldığına ilişkin bildirimin kendisine ulaştığı tarihten itibaren on dört gün içinde, varsa malın tüketiciye teslim masrafları da dahil olmak üzere tahsil edilen tüm ödemeleri iade etmekle yükümlüdür [mesafeli/m12/f3]. Satıcı, cayma hakkına konu malın, iade için ön bilgilendirmede belirtilen taşıyıcıya teslim edildiği tarihten itibaren on dört gün içinde, varsa malın tüketiciye teslim masrafları da dahil olmak üzere tahsil edilen tüm ödemeleri iade etmekle yükümlüdür [mesafeli/m12/f2]. Satıcı veya sağlayıcı adına bedel tahsil etmesi halinde aracı hizmet sağlayıcı … Malın tesliminden sonra tüketicinin cayma hakkını kullanması durumunda, cayma bildiriminin kendisine ulaştığı tarih itibarıyla bedel satıcıya aktarılmamışsa cayma hakkına konu malın, iade için öngörülen taşıyıcıya teslim edildiği tarihten veya iade için öngörülenin haricinde bir taşıyıcı ile iade edilmesi durumunda da satıcıya ulaştığı tarihten itibaren, (2) [mesafeli/m12a/f8].",
+   "citations": [
+    "mesafeli/m12/f3",
+    "mesafeli/m12/f2",
+    "mesafeli/m12a/f8"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 2.591,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 0.5,
+   "citation_recall": 1.0,
+   "facts": 1.0
+  },
+  {
+   "id": "q039",
+   "type": "direct",
+   "question": "Cayma hakkını kullanan tüketici malı kaç gün içinde geri göndermelidir?",
+   "gold": [
+    "mesafeli/m13"
+   ],
+   "answer": "Cayma hakkını kullanan tüketicinin krediden faydalandığı hâllerde, tüketici, anaparayı ve kredinin kullanıldığı tarihten anaparanın geri ödendiği tarihe kadar olan sürede tahakkuk eden faizi en geç cayma bildirimini kredi verene göndermesinden sonra otuz gün içinde geri öder [tkhk/m24/f3]. Satıcı cayma süresi içinde malı tüketiciye teslim etmişse tüketici, malı ancak olağan bir gözden geçirmenin gerektirdiği ölçüde kullanabilir; aksi takdirde tüketici cayma hakkını kullanamaz [tkhk/m18/f3].",
+   "raw_answer": "Satıcı veya sağlayıcı malı kendisinin geri alacağına dair bir teklifte bulunmadıkça, tüketici cayma hakkını kullandığına ilişkin bildirimi yönelttiği tarihten itibaren on (2) dört gün içinde malı satıcı veya sağlayıcıya ya da yetkilendirmiş olduğu kişiye geri göndermek zorundadır [mesafeli/m13/f1]. Cayma hakkını kullanan tüketicinin krediden faydalandığı hâllerde, tüketici, anaparayı ve kredinin kullanıldığı tarihten anaparanın geri ödendiği tarihe kadar olan sürede tahakkuk eden faizi en geç cayma bildirimini kredi verene göndermesinden sonra otuz gün içinde geri öder [tkhk/m24/f3]. Satıcı cayma süresi içinde malı tüketiciye teslim etmişse tüketici, malı ancak olağan bir gözden geçirmenin gerektirdiği ölçüde kullanabilir; aksi takdirde tüketici cayma hakkını kullanamaz [tkhk/m18/f3].",
+   "citations": [
+    "tkhk/m24/f3",
+    "tkhk/m18/f3"
+   ],
+   "faithfulness": 0.6666666666666666,
+   "rejected_sentences": [
+    "Satıcı veya sağlayıcı malı kendisinin geri alacağına dair bir teklifte bulunmadıkça, tüketici cayma hakkını kullandığına ilişkin bildirimi yönelttiği tarihten itibaren on (2) dört gün içinde malı satıcı veya sağlayıcıya ya da yetkilendirmiş olduğu kişiye geri göndermek zorundadır [mesafeli/m13/f1]."
+   ],
+   "tools": [],
+   "latency_s": 2.563,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 0.0,
+   "citation_recall": 0.0,
+   "facts": 0.0
+  },
+  {
+   "id": "q040",
+   "type": "direct",
+   "question": "Hangi ürünlerde mesafeli satışta cayma hakkı kullanılamaz?",
+   "gold": [
+    "mesafeli/m15"
+   ],
+   "answer": "Taraflarca aksi kararlaştırılmadıkça, tüketici aşağıdaki sözleşmelerde cayma hakkını kullanamaz … Tesliminden sonra başka ürünlerle karışan ve doğası gereği ayrıştırılması mümkün olmayan mallara ilişkin sözleşmeler [mesafeli/m15/f1]. Tüketici, yedi gün içinde herhangi bir gerekçe göstermeksizin ve cezai şart ödemeksizin taksitle satış sözleşmesinden cayma hakkına sahiptir [tkhk/m18/f1]. Cayma hakkının kullanıldığına dair bildirimin bu süre içinde satıcı veya sağlayıcıya yöneltilmiş olması yeterlidir [tkhk/m18/f2].",
+   "raw_answer": "Taraflarca aksi kararlaştırılmadıkça, tüketici aşağıdaki sözleşmelerde cayma hakkını kullanamaz … Tesliminden sonra başka ürünlerle karışan ve doğası gereği ayrıştırılması mümkün olmayan mallara ilişkin sözleşmeler [mesafeli/m15/f1]. Tüketici, yedi gün içinde herhangi bir gerekçe göstermeksizin ve cezai şart ödemeksizin taksitle satış sözleşmesinden cayma hakkına sahiptir [tkhk/m18/f1]. Cayma hakkının kullanıldığına dair bildirimin bu süre içinde satıcı veya sağlayıcıya yöneltilmiş olması yeterlidir [tkhk/m18/f2].",
+   "citations": [
+    "mesafeli/m15/f1",
+    "tkhk/m18/f1",
+    "tkhk/m18/f2"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 2.582,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 0.5,
+   "citation_recall": 1.0,
+   "facts": 0.0
+  },
+  {
+   "id": "q041",
+   "type": "direct",
+   "question": "Satıcı internetten verilen siparişi en geç kaç gün içinde teslim etmek zorundadır?",
+   "gold": [
+    "mesafeli/m16"
+   ],
+   "answer": "(1) Sipariş konusu mal ya da hizmet ediminin yerine getirilmesinin imkansızlaştığı hallerde satıcı veya sağlayıcının ve satıcı veya sağlayıcı adına bedel tahsil etmesi halinde aracı hizmet sağlayıcının bu durumu öğrendiği tarihten itibaren üç gün içinde tüketiciye yazılı olarak veya kalıcı veri saklayıcısı ile bildirmesi ve varsa teslimat masrafları da dâhil olmak üzere tahsil edilen tüm ödemeleri bildirim tarihinden itibaren en geç on dört gün içinde iade etmesi zorunludur [mesafeli/m16/f4]. Sözleşmenin feshi durumunda, satıcı veya sağlayıcı, varsa teslimat masrafları da dâhil olmak üzere tahsil edilen tüm ödemeleri fesih bildiriminin kendisine ulaştığı tarihten itibaren on dört gün içinde tüketiciye 4/12/1984 tarihli ve 3095 sayılı Kanuni Faiz ve Temerrüt Faizine İlişkin Kanunun 1 inci maddesine göre belirlenen kanuni faiziyle birlikte geri ödemek ve varsa tüketiciyi borç altına sokan tüm kıymetli evrak ve benzeri belgeleri iade etmek zorundadır [mesafeli/m16/f3]. (1) Satıcı veya sağlayıcı, tüketicinin siparişinin kendisine ulaştığı tarihten itibaren taahhüt ettiği süre içinde edimini yerine getirmek zorundadır [mesafeli/m16/f1].",
+   "raw_answer": "(1) Sipariş konusu mal ya da hizmet ediminin yerine getirilmesinin imkansızlaştığı hallerde satıcı veya sağlayıcının ve satıcı veya sağlayıcı adına bedel tahsil etmesi halinde aracı hizmet sağlayıcının bu durumu öğrendiği tarihten itibaren üç gün içinde tüketiciye yazılı olarak veya kalıcı veri saklayıcısı ile bildirmesi ve varsa teslimat masrafları da dâhil olmak üzere tahsil edilen tüm ödemeleri bildirim tarihinden itibaren en geç on dört gün içinde iade etmesi zorunludur [mesafeli/m16/f4]. Sözleşmenin feshi durumunda, satıcı veya sağlayıcı, varsa teslimat masrafları da dâhil olmak üzere tahsil edilen tüm ödemeleri fesih bildiriminin kendisine ulaştığı tarihten itibaren on dört gün içinde tüketiciye 4/12/1984 tarihli ve 3095 sayılı Kanuni Faiz ve Temerrüt Faizine İlişkin Kanunun 1 inci maddesine göre belirlenen kanuni faiziyle birlikte geri ödemek ve varsa tüketiciyi borç altına sokan tüm kıymetli evrak ve benzeri belgeleri iade etmek zorundadır [mesafeli/m16/f3]. (1) Satıcı veya sağlayıcı, tüketicinin siparişinin kendisine ulaştığı tarihten itibaren taahhüt ettiği süre içinde edimini yerine getirmek zorundadır [mesafeli/m16/f1].",
+   "citations": [
+    "mesafeli/m16/f4",
+    "mesafeli/m16/f3",
+    "mesafeli/m16/f1"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 2.594,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 1.0,
+   "citation_recall": 1.0,
+   "facts": 0.0
+  },
+  {
+   "id": "q042",
+   "type": "direct",
+   "question": "Cayma hakkı konusunda tüketici gerektiği gibi bilgilendirilmezse cayma süresi ne olur?",
+   "gold": [
+    "mesafeli/m10"
+   ],
+   "answer": "Tüketici, cayma hakkı konusunda gerektiği şekilde bilgilendirilmezse, cayma hakkını kullanmak için on dört günlük süreyle bağlı değildir [tkhk/m48/f4]. Cayma hakkı konusunda gerektiği şekilde bilgilendirmenin bir yıllık süre içinde yapılması halinde, on dört günlük cayma hakkı süresi, bu bilgilendirmenin gereği gibi yapıldığı günden itibaren işlemeye başlar [mesafeli/m10/f2]. Satıcı veya sağlayıcının bu maddede belirtilen yükümlülüklere aykırı hareket etmesi veya tüketiciyi cayma hakkı konusunda gerektiği şekilde bilgilendirmemesi durumunda, tüketici cayma hakkını kullanmak için on dört günlük süreyle bağlı değildir [tkhk/m47/f6].",
+   "raw_answer": "Tüketici, cayma hakkı konusunda gerektiği şekilde bilgilendirilmezse, cayma hakkını kullanmak için on dört günlük süreyle bağlı değildir [tkhk/m48/f4]. Cayma hakkı konusunda gerektiği şekilde bilgilendirmenin bir yıllık süre içinde yapılması halinde, on dört günlük cayma hakkı süresi, bu bilgilendirmenin gereği gibi yapıldığı günden itibaren işlemeye başlar [mesafeli/m10/f2]. Satıcı veya sağlayıcının bu maddede belirtilen yükümlülüklere aykırı hareket etmesi veya tüketiciyi cayma hakkı konusunda gerektiği şekilde bilgilendirmemesi durumunda, tüketici cayma hakkını kullanmak için on dört günlük süreyle bağlı değildir [tkhk/m47/f6].",
+   "citations": [
+    "tkhk/m48/f4",
+    "mesafeli/m10/f2",
+    "tkhk/m47/f6"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 2.622,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 0.3333333333333333,
+   "citation_recall": 1.0,
+   "facts": 1.0
+  },
+  {
+   "id": "q043",
+   "type": "multihop",
+   "question": "Mesafeli bir satışta tüketicinin cayma süresi ve cayma halinde satıcının bedeli iade süresi nedir?",
+   "gold": [
+    "mesafeli/m9",
+    "mesafeli/m12"
+   ],
+   "answer": "Satıcı veya sağlayıcı adına bedel tahsil etmesi halinde aracı hizmet sağlayıcı … Malın tesliminden sonra tüketicinin cayma hakkını kullanması durumunda, cayma bildiriminin kendisine ulaştığı tarih itibarıyla bedel satıcıya aktarılmamışsa cayma hakkına konu malın, iade için öngörülen taşıyıcıya teslim edildiği tarihten veya iade için öngörülenin haricinde bir taşıyıcı ile iade edilmesi durumunda da satıcıya ulaştığı tarihten itibaren, (2) [mesafeli/m12a/f8]. Platform üzerinden kurulan ve bedelin tahsiline aracılık edilen mesafeli sözleşmelerde aracı hizmet sağlayıcı, teslim sonrası bedelin satıcıya aktarıldığı durum hariç olmak üzere bu fıkrada belirtilen ödemelerin tüketiciye iade edilmesinden satıcı ile birlikte müteselsilen sorumludur [mesafeli/m12/f2]. (1) Sipariş konusu mal ya da hizmet ediminin yerine getirilmesinin imkansızlaştığı hallerde satıcı veya sağlayıcının ve satıcı veya sağlayıcı adına bedel tahsil etmesi halinde aracı hizmet sağlayıcının bu durumu öğrendiği tarihten itibaren üç gün içinde tüketiciye yazılı olarak veya kalıcı veri saklayıcısı ile bildirmesi ve varsa teslimat masrafları da dâhil olmak üzere tahsil edilen tüm ödemeleri bildirim tarihinden itibaren en geç on dört gün içinde iade etmesi zorunludur [mesafeli/m16/f4].",
+   "raw_answer": "Satıcı veya sağlayıcı adına bedel tahsil etmesi halinde aracı hizmet sağlayıcı … Malın tesliminden sonra tüketicinin cayma hakkını kullanması durumunda, cayma bildiriminin kendisine ulaştığı tarih itibarıyla bedel satıcıya aktarılmamışsa cayma hakkına konu malın, iade için öngörülen taşıyıcıya teslim edildiği tarihten veya iade için öngörülenin haricinde bir taşıyıcı ile iade edilmesi durumunda da satıcıya ulaştığı tarihten itibaren, (2) [mesafeli/m12a/f8]. Platform üzerinden kurulan ve bedelin tahsiline aracılık edilen mesafeli sözleşmelerde aracı hizmet sağlayıcı, teslim sonrası bedelin satıcıya aktarıldığı durum hariç olmak üzere bu fıkrada belirtilen ödemelerin tüketiciye iade edilmesinden satıcı ile birlikte müteselsilen sorumludur [mesafeli/m12/f2]. (1) Sipariş konusu mal ya da hizmet ediminin yerine getirilmesinin imkansızlaştığı hallerde satıcı veya sağlayıcının ve satıcı veya sağlayıcı adına bedel tahsil etmesi halinde aracı hizmet sağlayıcının bu durumu öğrendiği tarihten itibaren üç gün içinde tüketiciye yazılı olarak veya kalıcı veri saklayıcısı ile bildirmesi ve varsa teslimat masrafları da dâhil olmak üzere tahsil edilen tüm ödemeleri bildirim tarihinden itibaren en geç on dört gün içinde iade etmesi zorunludur [mesafeli/m16/f4].",
+   "citations": [
+    "mesafeli/m12a/f8",
+    "mesafeli/m12/f2",
+    "mesafeli/m16/f4"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 2.715,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 0.3333333333333333,
+   "citation_recall": 0.5,
+   "facts": 1.0
+  },
+  {
+   "id": "q044",
+   "type": "direct",
+   "question": "Deneme süresi en fazla ne kadar olabilir?",
+   "gold": [
+    "is/m15"
+   ],
+   "answer": "Taraflarca iş sözleşmesine bir deneme kaydı konulduğunda, bunun süresi en çok iki ay olabilir [is/m15/f1]. Ancak deneme süresi toplu iş sözleşmeleriyle dört aya kadar uzatılabilir [is/m15/f1]. Günlük çalışma süresinin ortalama bir zamanında o yerin gelenekleri ve işin gereğine göre ayarlanmak suretiyle işçilere … Dört saatten fazla ve yedibuçuk saate kadar (yedibuçuk saat dahil) süreli işlerde yarım saat [is/m68/f1].",
+   "raw_answer": "Taraflarca iş sözleşmesine bir deneme kaydı konulduğunda, bunun süresi en çok iki ay olabilir [is/m15/f1]. Ancak deneme süresi toplu iş sözleşmeleriyle dört aya kadar uzatılabilir [is/m15/f1]. Günlük çalışma süresinin ortalama bir zamanında o yerin gelenekleri ve işin gereğine göre ayarlanmak suretiyle işçilere … Dört saatten fazla ve yedibuçuk saate kadar (yedibuçuk saat dahil) süreli işlerde yarım saat [is/m68/f1].",
+   "citations": [
+    "is/m15/f1",
+    "is/m68/f1"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 2.151,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 0.5,
+   "citation_recall": 1.0,
+   "facts": 1.0
+  },
+  {
+   "id": "q045",
+   "type": "direct",
+   "question": "Belirsiz süreli iş sözleşmesiyle iki yıldır çalışan işçi için bildirim süresi kaç haftadır?",
+   "gold": [
+    "is/m17"
+   ],
+   "answer": "İş sözleşmeleri … İşi altı aydan az sürmüş olan işçi için, bildirimin diğer tarafa yapılmasından başlayarak iki hafta sonra [is/m17/f2]. Hizmet sözleşmesi; bildirimin diğer tarafa ulaşmasından başlayarak, hizmet süresi bir yıla kadar sürmüş olan işçi için iki hafta sonra; bir yıldan beş yıla kadar sürmüş işçi için dört hafta ve beş yıldan fazla sürmüş işçi için altı hafta sonra sona erer [tbk/m432/f2]. Belirsiz süreli iş sözleşmelerinin feshinden önce durumun diğer tarafa bildirilmesi gerekir [is/m17/f1].",
+   "raw_answer": "İş sözleşmeleri … İşi altı aydan az sürmüş olan işçi için, bildirimin diğer tarafa yapılmasından başlayarak iki hafta sonra [is/m17/f2]. Hizmet sözleşmesi; bildirimin diğer tarafa ulaşmasından başlayarak, hizmet süresi bir yıla kadar sürmüş olan işçi için iki hafta sonra; bir yıldan beş yıla kadar sürmüş işçi için dört hafta ve beş yıldan fazla sürmüş işçi için altı hafta sonra sona erer [tbk/m432/f2]. Belirsiz süreli iş sözleşmelerinin feshinden önce durumun diğer tarafa bildirilmesi gerekir [is/m17/f1].",
+   "citations": [
+    "is/m17/f2",
+    "tbk/m432/f2",
+    "is/m17/f1"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 2.371,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 0.5,
+   "citation_recall": 1.0,
+   "facts": 1.0
+  },
+  {
+   "id": "q046",
+   "type": "direct",
+   "question": "Haftalık normal çalışma süresi en çok kaç saattir?",
+   "gold": [
+    "is/m63"
+   ],
+   "answer": "Genel bakımdan çalışma süresi haftada en çok kırkbeş saattir [is/m63/f1]. Değişik cümle: 4/4/2015-6645/36 md.) Yer altı maden işlerinde çalışan işçilerin çalışma süresi; günde en çok yedi buçuk, haftada en çok otuz yedi buçuk saattir [is/m63/f1]. Tarafların anlaşması ile haftalık normal çalışma süresi, işyerlerinde haftanın çalışılan günlerine, günde onbir saati aşmamak koşulu ile farklı şekilde dağıtılabilir [is/m63/f2].",
+   "raw_answer": "Genel bakımdan çalışma süresi haftada en çok kırkbeş saattir [is/m63/f1]. Değişik cümle: 4/4/2015-6645/36 md.) Yer altı maden işlerinde çalışan işçilerin çalışma süresi; günde en çok yedi buçuk, haftada en çok otuz yedi buçuk saattir [is/m63/f1]. Tarafların anlaşması ile haftalık normal çalışma süresi, işyerlerinde haftanın çalışılan günlerine, günde onbir saati aşmamak koşulu ile farklı şekilde dağıtılabilir [is/m63/f2].",
+   "citations": [
+    "is/m63/f1",
+    "is/m63/f2"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 2.23,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 1.0,
+   "citation_recall": 1.0,
+   "facts": 1.0
+  },
+  {
+   "id": "q047",
+   "type": "direct",
+   "question": "Fazla çalışma ücreti normal saat ücretinin ne kadar artırılmasıyla ödenir?",
+   "gold": [
+    "is/m41"
+   ],
+   "answer": "Yer altında maden işlerinde çalışan işçilere, bu Kanunun 42 nci ve 43 üncü maddelerinde sayılan hâllerde haftalık otuz yedi buçuk saati aşan her bir saat fazla çalışma için verilecek ücret, normal çalışma ücretinin saat başına düşen miktarının yüzde yüzden az olmamak üzere arttırılması suretiyle ödenir [is/m41/f10]. Her bir saat fazla çalışma için verilecek ücret normal çalışma ücretinin saat başına düşen miktarının yüzde elli yükseltilmesi suretiyle ödenir [is/m41/f2]. Fazla sürelerle çalışmalarda, her bir saat fazla çalışma için verilecek ücret normal çalışma ücretinin saat başına düşen miktarının yüzde yirmibeş yükseltilmesiyle ödenir [is/m41/f3].",
+   "raw_answer": "Yer altında maden işlerinde çalışan işçilere, bu Kanunun 42 nci ve 43 üncü maddelerinde sayılan hâllerde haftalık otuz yedi buçuk saati aşan her bir saat fazla çalışma için verilecek ücret, normal çalışma ücretinin saat başına düşen miktarının yüzde yüzden az olmamak üzere arttırılması suretiyle ödenir [is/m41/f10]. Her bir saat fazla çalışma için verilecek ücret normal çalışma ücretinin saat başına düşen miktarının yüzde elli yükseltilmesi suretiyle ödenir [is/m41/f2]. Fazla sürelerle çalışmalarda, her bir saat fazla çalışma için verilecek ücret normal çalışma ücretinin saat başına düşen miktarının yüzde yirmibeş yükseltilmesiyle ödenir [is/m41/f3].",
+   "citations": [
+    "is/m41/f10",
+    "is/m41/f2",
+    "is/m41/f3"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 2.065,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 1.0,
+   "citation_recall": 1.0,
+   "facts": 1.0
+  },
+  {
+   "id": "q048",
+   "type": "direct",
+   "question": "Bir yılda yapılabilecek toplam fazla çalışma süresi en çok kaç saattir?",
+   "gold": [
+    "is/m41"
+   ],
+   "answer": "Fazla çalışma süresinin toplamı bir yılda ikiyüzyetmiş saatten fazla olamaz [is/m41/f8]. Fazla çalışma, Kanunda yazılı koşullar çerçevesinde, haftalık kırkbeş saati aşan çalışmalardır [is/m41/f1]. 63 üncü madde hükmüne göre denkleştirme esasının uygulandığı hallerde, işçinin haftalık ortalama çalışma süresi, normal haftalık iş süresini aşmamak koşulu ile, bazı haftalarda toplam kırkbeş saati aşsa dahi bu çalışmalar fazla çalışma sayılmaz [is/m41/f1]. Haftalık çalışma süresinin sözleşmelerle kırkbeş saatin altında belirlendiği durumlarda yukarıda belirtilen esaslar dahilinde uygulanan ortalama haftalık çalışma süresini aşan ve kırkbeş saate kadar yapılan çalışmalar fazla sürelerle çalışmalardır [is/m41/f3].",
+   "raw_answer": "Fazla çalışma süresinin toplamı bir yılda ikiyüzyetmiş saatten fazla olamaz [is/m41/f8]. Fazla çalışma, Kanunda yazılı koşullar çerçevesinde, haftalık kırkbeş saati aşan çalışmalardır [is/m41/f1]. 63 üncü madde hükmüne göre denkleştirme esasının uygulandığı hallerde, işçinin haftalık ortalama çalışma süresi, normal haftalık iş süresini aşmamak koşulu ile, bazı haftalarda toplam kırkbeş saati aşsa dahi bu çalışmalar fazla çalışma sayılmaz [is/m41/f1]. Haftalık çalışma süresinin sözleşmelerle kırkbeş saatin altında belirlendiği durumlarda yukarıda belirtilen esaslar dahilinde uygulanan ortalama haftalık çalışma süresini aşan ve kırkbeş saate kadar yapılan çalışmalar fazla sürelerle çalışmalardır [is/m41/f3].",
+   "citations": [
+    "is/m41/f8",
+    "is/m41/f1",
+    "is/m41/f3"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 2.286,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 1.0,
+   "citation_recall": 1.0,
+   "facts": 1.0
+  },
+  {
+   "id": "q049",
+   "type": "direct",
+   "question": "Yedi buçuk saatten fazla süren günlük çalışmada ara dinlenmesi ne kadardır?",
+   "gold": [
+    "is/m68"
+   ],
+   "answer": "Günlük çalışma süresinin ortalama bir zamanında o yerin gelenekleri ve işin gereğine göre ayarlanmak suretiyle işçilere … Dört saatten fazla ve yedibuçuk saate kadar (yedibuçuk saat dahil) süreli işlerde yarım saat [is/m68/f1]. Bu Kanun kapsamına giren işyerlerinde, işçilere tatil gününden önce 63 üncü maddeye göre belirlenen iş günlerinde çalışmış olmaları koşulu ile yedi günlük bir zaman dilimi içinde kesintisiz en az yirmidört saat dinlenme (hafta tatili) verilir [is/m46/f1]. Bu halde işçinin hak kazandığı hafta tatilinde yaptığı çalışmaların günlük normal çalışma süresi kadarlık kısmı fazla çalışmanın hesabında dikkate alınmaz [is/m46/f1].",
+   "raw_answer": "Günlük çalışma süresinin ortalama bir zamanında o yerin gelenekleri ve işin gereğine göre ayarlanmak suretiyle işçilere … Dört saatten fazla ve yedibuçuk saate kadar (yedibuçuk saat dahil) süreli işlerde yarım saat [is/m68/f1]. Bu Kanun kapsamına giren işyerlerinde, işçilere tatil gününden önce 63 üncü maddeye göre belirlenen iş günlerinde çalışmış olmaları koşulu ile yedi günlük bir zaman dilimi içinde kesintisiz en az yirmidört saat dinlenme (hafta tatili) verilir [is/m46/f1]. Bu halde işçinin hak kazandığı hafta tatilinde yaptığı çalışmaların günlük normal çalışma süresi kadarlık kısmı fazla çalışmanın hesabında dikkate alınmaz [is/m46/f1].",
+   "citations": [
+    "is/m68/f1",
+    "is/m46/f1"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 2.415,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 0.5,
+   "citation_recall": 1.0,
+   "facts": 1.0
+  },
+  {
+   "id": "q050",
+   "type": "direct",
+   "question": "Yıllık ücretli izne hak kazanmak için en az ne kadar çalışmış olmak gerekir?",
+   "gold": [
+    "is/m53"
+   ],
+   "answer": "Aşağıdaki süreler yıllık ücretli izin hakkının hesabında çalışılmış gibi sayılır … 3153 sayılı Kanuna dayanılarak çıkarılan yönetmeliğe göre röntgen muayenehanelerinde çalışanlara pazardan başka verilmesi gereken yarım günlük izinler [is/m55/f1]. İşyerinde işe başladığı günden itibaren, deneme süresi de içinde olmak üzere, en az bir yıl çalışmış olan işçilere yıllık ücretli izin verilir [is/m53/f1]. Niteliklerinden ötürü bir yıldan az süren mevsimlik veya kampanya işlerinde çalışanlara bu Kanunun yıllık ücretli izinlere ilişkin hükümleri uygulanmaz [is/m53/f3].",
+   "raw_answer": "Aşağıdaki süreler yıllık ücretli izin hakkının hesabında çalışılmış gibi sayılır … 3153 sayılı Kanuna dayanılarak çıkarılan yönetmeliğe göre röntgen muayenehanelerinde çalışanlara pazardan başka verilmesi gereken yarım günlük izinler [is/m55/f1]. İşyerinde işe başladığı günden itibaren, deneme süresi de içinde olmak üzere, en az bir yıl çalışmış olan işçilere yıllık ücretli izin verilir [is/m53/f1]. Niteliklerinden ötürü bir yıldan az süren mevsimlik veya kampanya işlerinde çalışanlara bu Kanunun yıllık ücretli izinlere ilişkin hükümleri uygulanmaz [is/m53/f3].",
+   "citations": [
+    "is/m55/f1",
+    "is/m53/f1",
+    "is/m53/f3"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 2.244,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 0.5,
+   "citation_recall": 1.0,
+   "facts": 1.0
+  },
+  {
+   "id": "q051",
+   "type": "direct",
+   "question": "Hizmet süresi beş yıldan fazla on beş yıldan az olan işçinin yıllık izni kaç günden az olamaz?",
+   "gold": [
+    "is/m53",
+    "yillik-izin/m9"
+   ],
+   "answer": "İşçilere verilecek yıllık ücretli izin süresi, hizmet süresi … Beş yıldan fazla onbeş yıldan az olanlara yirmi günden [yillik-izin/m9/f3]. İşçilere verilecek yıllık ücretli izin süresi, hizmet süresi … Bir yıldan beş yıla kadar (beş yıl dahil) olanlara ondört günden [yillik-izin/m9/f3]. İşçilere verilecek yıllık ücretli izin süresi, hizmet süresi … Onbeş yıl (dahil) ve daha fazla olanlara yirmialtı günden [yillik-izin/m9/f3].",
+   "raw_answer": "İşçilere verilecek yıllık ücretli izin süresi, hizmet süresi … Beş yıldan fazla onbeş yıldan az olanlara yirmi günden [yillik-izin/m9/f3]. İşçilere verilecek yıllık ücretli izin süresi, hizmet süresi … Bir yıldan beş yıla kadar (beş yıl dahil) olanlara ondört günden [yillik-izin/m9/f3]. İşçilere verilecek yıllık ücretli izin süresi, hizmet süresi … Onbeş yıl (dahil) ve daha fazla olanlara yirmialtı günden [yillik-izin/m9/f3].",
+   "citations": [
+    "yillik-izin/m9/f3"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 2.235,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 1.0,
+   "citation_recall": 1.0,
+   "facts": 1.0
+  },
+  {
+   "id": "q052",
+   "type": "direct",
+   "question": "On sekiz yaşından küçük işçilere verilecek yıllık izin süresi kaç günden az olamaz?",
+   "gold": [
+    "is/m53",
+    "yillik-izin/m9"
+   ],
+   "answer": "Ancak, onsekiz ve daha küçük yaştaki işçilerle elli ve daha yukarı yaştaki işçilere verilecek yıllık ücretli izin süresi yirmi günden az olamaz [yillik-izin/m9/f5]. Ancak onsekiz ve daha küçük yaştaki işçilerle elli ve daha yukarı yaştaki işçilere verilecek yıllık ücretli izin süresi yirmi günden az olamaz [is/m53/f6]. İşyerinde işe başladığı günden itibaren deneme süresi de içinde olmak üzere en az bir yıl çalışmış olan işçilere yıllık ücretli izin verilir [yillik-izin/m9/f2].",
+   "raw_answer": "Ancak, onsekiz ve daha küçük yaştaki işçilerle elli ve daha yukarı yaştaki işçilere verilecek yıllık ücretli izin süresi yirmi günden az olamaz [yillik-izin/m9/f5]. Ancak onsekiz ve daha küçük yaştaki işçilerle elli ve daha yukarı yaştaki işçilere verilecek yıllık ücretli izin süresi yirmi günden az olamaz [is/m53/f6]. İşyerinde işe başladığı günden itibaren deneme süresi de içinde olmak üzere en az bir yıl çalışmış olan işçilere yıllık ücretli izin verilir [yillik-izin/m9/f2].",
+   "citations": [
+    "yillik-izin/m9/f5",
+    "is/m53/f6",
+    "yillik-izin/m9/f2"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 2.238,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 1.0,
+   "citation_recall": 1.0,
+   "facts": 1.0
+  },
+  {
+   "id": "q053",
+   "type": "direct",
+   "question": "Yıllık izin bölünerek kullandırılabilir mi?",
+   "gold": [
+    "is/m56",
+    "yillik-izin/m6"
+   ],
+   "answer": "Yıllık ücretli izinler, kural olarak aralıksız biçimde verilir; ancak tarafların anlaşmasıyla ikiye bölünerek de kullanılabilir [tbk/m424/f1]. Yıllık ücretli izin işveren tarafından bölünemez [yillik-izin/m6/f1]. İşveren, yıllık ücretli izin tarihlerini, işyerinin veya ev düzeninin menfaatleriyle bağdaştığı ölçüde, işçinin isteklerini göz önünde tutarak belirler [tbk/m424/f2].",
+   "raw_answer": "Yıllık ücretli izinler, kural olarak aralıksız biçimde verilir; ancak tarafların anlaşmasıyla ikiye bölünerek de kullanılabilir [tbk/m424/f1]. Yıllık ücretli izin işveren tarafından bölünemez [yillik-izin/m6/f1]. İşveren, yıllık ücretli izin tarihlerini, işyerinin veya ev düzeninin menfaatleriyle bağdaştığı ölçüde, işçinin isteklerini göz önünde tutarak belirler [tbk/m424/f2].",
+   "citations": [
+    "tbk/m424/f1",
+    "yillik-izin/m6/f1",
+    "tbk/m424/f2"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 1.702,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 0.5,
+   "citation_recall": 1.0,
+   "facts": 0.0
+  },
+  {
+   "id": "q054",
+   "type": "direct",
+   "question": "Yıllık izin süresine hafta tatili ve genel tatil günleri dahil edilir mi?",
+   "gold": [
+    "is/m56"
+   ],
+   "answer": "Yıllık ücretli izin günlerinin hesabında izin süresine rastlayan ulusal bayram, hafta tatili ve genel tatil günleri izin süresinden sayılmaz [yillik-izin/m6/f5]. Yıllık ücretli izin süresine rastlayan hafta tatili, ulusal bayram ve genel tatil ücretleri ayrıca ödenir [is/m57/f6]. Günlük, haftalık veya aylık olarak belirli bir ücrete dayanmayıp da akort, komisyon ücreti, kâra katılma ve yüzde usulü ücret gibi belirli olmayan süre ve tutar üzerinden ücret alan işçinin izin süresi için verilecek ücret, son bir yıllık süre içinde kazandığı ücretin fiili olarak çalıştığı günlere bölünmesi suretiyle bulunacak ortalama üzerinden hesaplanır [is/m57/f3].",
+   "raw_answer": "Yıllık ücretli izin günlerinin hesabında izin süresine rastlayan ulusal bayram, hafta tatili ve genel tatil günleri izin süresinden sayılmaz [yillik-izin/m6/f5]. Yıllık ücretli izin süresine rastlayan hafta tatili, ulusal bayram ve genel tatil ücretleri ayrıca ödenir [is/m57/f6]. Günlük, haftalık veya aylık olarak belirli bir ücrete dayanmayıp da akort, komisyon ücreti, kâra katılma ve yüzde usulü ücret gibi belirli olmayan süre ve tutar üzerinden ücret alan işçinin izin süresi için verilecek ücret, son bir yıllık süre içinde kazandığı ücretin fiili olarak çalıştığı günlere bölünmesi suretiyle bulunacak ortalama üzerinden hesaplanır [is/m57/f3].",
+   "citations": [
+    "yillik-izin/m6/f5",
+    "is/m57/f6",
+    "is/m57/f3"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 2.13,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 0.0,
+   "citation_recall": 0.0,
+   "facts": 1.0
+  },
+  {
+   "id": "q055",
+   "type": "direct",
+   "question": "İşçinin kullanmadığı yıllık izin ücreti iş sözleşmesi sona erdiğinde ne olur?",
+   "gold": [
+    "is/m59"
+   ],
+   "answer": "İş sözleşmesinin, herhangi bir nedenle sona ermesi halinde işçinin hak kazanıp da kullanmadığı yıllık izin sürelerine ait ücreti, sözleşmenin sona erdiği tarihteki ücreti üzerinden kendisine veya hak sahiplerine ödenir [is/m59/f1]. Hizmet sözleşmesinin herhangi bir sebeple sona ermesi hâlinde, işçinin hak kazanıp da kullanamadığı yıllık izin sürelerine ait ücreti, sözleşmenin sona erdiği tarihteki ücreti üzerinden kendisine veya hak sahiplerine ödenir [tbk/m425/f3]. Yıllık ücretli izni bu Kanunun 56 ncı maddesine aykırı olarak bölen veya izin ücretini 57 nci maddenin üç ve dördüncü fıkralarında belirtilen usule aykırı olarak ödeyen veya eksik ödeyen veya 59 uncu maddedeki hak edilmiş izni kullanmadan iş sözleşmesinin sona ermesi halinde bu izne ait ücreti ödemeyen veya 60 ıncı maddede belirtilen yönetmeliğin esas ve usullerine aykırı olarak izin kullandırmayan veya eksik kullandıran işveren veya işveren vekiline bu durumda olan her işçi için ikiyüzyirmi Türk Lirası idari para cezası verilir [is/m103/f1].",
+   "raw_answer": "İş sözleşmesinin, herhangi bir nedenle sona ermesi halinde işçinin hak kazanıp da kullanmadığı yıllık izin sürelerine ait ücreti, sözleşmenin sona erdiği tarihteki ücreti üzerinden kendisine veya hak sahiplerine ödenir [is/m59/f1]. Hizmet sözleşmesinin herhangi bir sebeple sona ermesi hâlinde, işçinin hak kazanıp da kullanamadığı yıllık izin sürelerine ait ücreti, sözleşmenin sona erdiği tarihteki ücreti üzerinden kendisine veya hak sahiplerine ödenir [tbk/m425/f3]. Yıllık ücretli izni bu Kanunun 56 ncı maddesine aykırı olarak bölen veya izin ücretini 57 nci maddenin üç ve dördüncü fıkralarında belirtilen usule aykırı olarak ödeyen veya eksik ödeyen veya 59 uncu maddedeki hak edilmiş izni kullanmadan iş sözleşmesinin sona ermesi halinde bu izne ait ücreti ödemeyen veya 60 ıncı maddede belirtilen yönetmeliğin esas ve usullerine aykırı olarak izin kullandırmayan veya eksik kullandıran işveren veya işveren vekiline bu durumda olan her işçi için ikiyüzyirmi Türk Lirası idari para cezası verilir [is/m103/f1].",
+   "citations": [
+    "is/m59/f1",
+    "tbk/m425/f3",
+    "is/m103/f1"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 2.165,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 0.3333333333333333,
+   "citation_recall": 1.0,
+   "facts": 1.0
+  },
+  {
+   "id": "q056",
+   "type": "direct",
+   "question": "Kadın işçinin doğumdan önce ve sonra toplam kaç hafta çalıştırılmaması gerekir?",
+   "gold": [
+    "is/m74"
+   ],
+   "answer": "Kadın işçilerin doğumdan önce sekiz ve doğumdan sonra onaltı hafta olmak üzere toplam yirmidört haftalık süre için çalıştırılmamaları esastır [is/m74/f1]. Kadın işçinin erken doğum yapması halinde ise doğumdan önce kullanamadığı çalıştırılmayacak süreler, doğum sonrası sürelere eklenmek suretiyle kullandırılır [is/m74/f1]. Bu durumda, kadın işçinin çalıştığı süreler doğum sonrası sürelere eklenir [is/m74/f1].",
+   "raw_answer": "Kadın işçilerin doğumdan önce sekiz ve doğumdan sonra onaltı hafta olmak üzere toplam yirmidört haftalık süre için çalıştırılmamaları esastır [is/m74/f1]. Kadın işçinin erken doğum yapması halinde ise doğumdan önce kullanamadığı çalıştırılmayacak süreler, doğum sonrası sürelere eklenmek suretiyle kullandırılır [is/m74/f1]. Bu durumda, kadın işçinin çalıştığı süreler doğum sonrası sürelere eklenir [is/m74/f1].",
+   "citations": [
+    "is/m74/f1"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 2.329,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 1.0,
+   "citation_recall": 1.0,
+   "facts": 1.0
+  },
+  {
+   "id": "q057",
+   "type": "direct",
+   "question": "Kadın işçilere bir yaşından küçük çocukları için verilen süt izni günde ne kadardır?",
+   "gold": [
+    "is/m74"
+   ],
+   "answer": "Kadın işçilere bir yaşından küçük çocuklarını emzirmeleri için günde toplam birbuçuk saat süt izni verilir [is/m74/f7]. Birinci fıkra uyarınca kullanılan doğum sonrası analık hâli izninin bitiminden itibaren çocuğunun bakımı ve yetiştirilmesi amacıyla ve çocuğun hayatta olması kaydıyla kadın işçi ile üç yaşını doldurmamış çocuğu evlat edinen kadın veya erkek işçilere istekleri hâlinde birinci doğumda altmış gün, ikinci doğumda yüz yirmi gün, sonraki doğumlarda ise yüz seksen gün süreyle haftalık çalışma süresinin yarısı kadar ücretsiz izin verilir [is/m74/f2]. İsteği halinde kadın işçiye, yirmidört haftalık sürenin tamamlanmasından veya çoğul gebelik halinde yirmialtı haftalık süreden sonra altı aya kadar ücretsiz izin verilir [is/m74/f6].",
+   "raw_answer": "Kadın işçilere bir yaşından küçük çocuklarını emzirmeleri için günde toplam birbuçuk saat süt izni verilir [is/m74/f7]. Birinci fıkra uyarınca kullanılan doğum sonrası analık hâli izninin bitiminden itibaren çocuğunun bakımı ve yetiştirilmesi amacıyla ve çocuğun hayatta olması kaydıyla kadın işçi ile üç yaşını doldurmamış çocuğu evlat edinen kadın veya erkek işçilere istekleri hâlinde birinci doğumda altmış gün, ikinci doğumda yüz yirmi gün, sonraki doğumlarda ise yüz seksen gün süreyle haftalık çalışma süresinin yarısı kadar ücretsiz izin verilir [is/m74/f2]. İsteği halinde kadın işçiye, yirmidört haftalık sürenin tamamlanmasından veya çoğul gebelik halinde yirmialtı haftalık süreden sonra altı aya kadar ücretsiz izin verilir [is/m74/f6].",
+   "citations": [
+    "is/m74/f7",
+    "is/m74/f2",
+    "is/m74/f6"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 2.399,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 1.0,
+   "citation_recall": 1.0,
+   "facts": 1.0
+  },
+  {
+   "id": "q058",
+   "type": "direct",
+   "question": "İşveren haklı nedenle derhal fesih hakkını öğrendiği günden itibaren ne kadar süre içinde kullanmalıdır?",
+   "gold": [
+    "is/m26"
+   ],
+   "answer": "24 ve 25 inci maddelerde gösterilen ahlak ve iyiniyet kurallarına uymayan hallere dayanarak işçi veya işveren için tanınmış olan sözleşmeyi fesih yetkisi, iki taraftan birinin bu çeşit davranışlarda bulunduğunu diğer tarafın öğrendiği günden başlayarak altı iş günü geçtikten ve her halde fiilin gerçekleşmesinden itibaren bir yıl sonra kullanılamaz [is/m26/f1]. Bu haller sebebiyle işçi yahut işverenden iş sözleşmesini yukarıdaki fıkrada öngörülen süre içinde feshedenlerin diğer taraftan tazminat hakları saklıdır [is/m26/f2]. Bu madde kapsamında ücretsiz izne ayrılmak, işçiye haklı nedene dayanarak sözleşmeyi fesih hakkı vermez [is/gm10/f2].",
+   "raw_answer": "24 ve 25 inci maddelerde gösterilen ahlak ve iyiniyet kurallarına uymayan hallere dayanarak işçi veya işveren için tanınmış olan sözleşmeyi fesih yetkisi, iki taraftan birinin bu çeşit davranışlarda bulunduğunu diğer tarafın öğrendiği günden başlayarak altı iş günü geçtikten ve her halde fiilin gerçekleşmesinden itibaren bir yıl sonra kullanılamaz [is/m26/f1]. Bu haller sebebiyle işçi yahut işverenden iş sözleşmesini yukarıdaki fıkrada öngörülen süre içinde feshedenlerin diğer taraftan tazminat hakları saklıdır [is/m26/f2]. Bu madde kapsamında ücretsiz izne ayrılmak, işçiye haklı nedene dayanarak sözleşmeyi fesih hakkı vermez [is/gm10/f2].",
+   "citations": [
+    "is/m26/f1",
+    "is/m26/f2",
+    "is/gm10/f2"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 2.523,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 0.5,
+   "citation_recall": 1.0,
+   "facts": 1.0
+  },
+  {
+   "id": "q059",
+   "type": "direct",
+   "question": "İş güvencesinden yararlanmak için işçinin en az ne kadar kıdemi olmalıdır?",
+   "gold": [
+    "is/m18"
+   ],
+   "answer": "Otuz veya daha fazla işçi çalıştıran işyerlerinde en az altı aylık kıdemi olan işçinin belirsiz süreli iş sözleşmesini fesheden işveren, işçinin yeterliliğinden veya davranışlarından ya da işletmenin, işyerinin veya işin gereklerinden kaynaklanan geçerli bir sebebe dayanmak zorundadır [is/m18/f1]. İşçinin altı aylık kıdemi, aynı işverenin bir veya değişik işyerlerinde geçen süreler birleştirilerek hesap edilir [is/m18/f4]. Kısmi süreli çalışmaya geçen işçinin tam zamanlı çalışmaya başlaması durumunda yerine işe alınan işçinin iş sözleşmesi kendiliğinden sona erer [is/m13/f5].",
+   "raw_answer": "Otuz veya daha fazla işçi çalıştıran işyerlerinde en az altı aylık kıdemi olan işçinin belirsiz süreli iş sözleşmesini fesheden işveren, işçinin yeterliliğinden veya davranışlarından ya da işletmenin, işyerinin veya işin gereklerinden kaynaklanan geçerli bir sebebe dayanmak zorundadır [is/m18/f1]. İşçinin altı aylık kıdemi, aynı işverenin bir veya değişik işyerlerinde geçen süreler birleştirilerek hesap edilir [is/m18/f4]. Kısmi süreli çalışmaya geçen işçinin tam zamanlı çalışmaya başlaması durumunda yerine işe alınan işçinin iş sözleşmesi kendiliğinden sona erer [is/m13/f5].",
+   "citations": [
+    "is/m18/f1",
+    "is/m18/f4",
+    "is/m13/f5"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 2.084,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 0.5,
+   "citation_recall": 1.0,
+   "facts": 1.0
+  },
+  {
+   "id": "q060",
+   "type": "direct",
+   "question": "Fesih bildirimine itiraz eden işçinin işe başlatılmaması halinde işveren en az kaç aylık ücret tutarında tazminat öder?",
+   "gold": [
+    "is/m21"
+   ],
+   "answer": "İşçiyi başvurusu üzerine işveren bir ay içinde işe başlatmaz ise, işçiye en az dört aylık ve en çok sekiz aylık ücreti tutarında tazminat ödemekle yükümlü olur [is/m21/f1]. İşverenin bildirim şartına uymaması veya bildirim süresine ait ücreti peşin ödeyerek sözleşmeyi feshetmesi, bu Kanunun 18, 19, 20 ve 21 inci maddesi hükümlerinin uygulanmasına engel olmaz [is/m17/f7]. 18 inci maddenin birinci fıkrası uyarınca bu Kanunun 18, 19, 20 ve 21 inci maddelerinin uygulanma alanı dışında kalan işçilerin iş sözleşmesinin, fesih hakkının kötüye kullanılarak sona erdirildiği durumlarda işçiye bildirim süresinin üç katı tutarında tazminat ödenir [is/m17/f7]. Mahkeme veya özel hakem feshin geçersizliğine karar verdiğinde, işçinin işe başlatılmaması halinde ödenecek tazminat miktarını da belirler [is/m21/f2].",
+   "raw_answer": "İşçiyi başvurusu üzerine işveren bir ay içinde işe başlatmaz ise, işçiye en az dört aylık ve en çok sekiz aylık ücreti tutarında tazminat ödemekle yükümlü olur [is/m21/f1]. İşverenin bildirim şartına uymaması veya bildirim süresine ait ücreti peşin ödeyerek sözleşmeyi feshetmesi, bu Kanunun 18, 19, 20 ve 21 inci maddesi hükümlerinin uygulanmasına engel olmaz [is/m17/f7]. 18 inci maddenin birinci fıkrası uyarınca bu Kanunun 18, 19, 20 ve 21 inci maddelerinin uygulanma alanı dışında kalan işçilerin iş sözleşmesinin, fesih hakkının kötüye kullanılarak sona erdirildiği durumlarda işçiye bildirim süresinin üç katı tutarında tazminat ödenir [is/m17/f7]. Mahkeme veya özel hakem feshin geçersizliğine karar verdiğinde, işçinin işe başlatılmaması halinde ödenecek tazminat miktarını da belirler [is/m21/f2].",
+   "citations": [
+    "is/m21/f1",
+    "is/m17/f7",
+    "is/m21/f2"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 2.576,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 0.5,
+   "citation_recall": 1.0,
+   "facts": 1.0
+  },
+  {
+   "id": "q061",
+   "type": "direct",
+   "question": "Ücret en geç ne kadar sürede bir ödenir?",
+   "gold": [
+    "is/m32"
+   ],
+   "answer": "Ücret en geç ayda bir ödenir [is/m32/f5]. 24 ve 25 inci maddelerin (III) numaralı bentlerinde gösterilen zorlayıcı sebepler dolayısıyla çalışamayan veya çalıştırılmayan işçiye bu bekleme süresi içinde bir haftaya kadar her gün için yarım ücret ödenir [is/m40/f1]. Aksine âdet olmadıkça, işçiye ücreti her ayın sonunda ödenir [tbk/m406/f1].",
+   "raw_answer": "Ücret en geç ayda bir ödenir [is/m32/f5]. 24 ve 25 inci maddelerin (III) numaralı bentlerinde gösterilen zorlayıcı sebepler dolayısıyla çalışamayan veya çalıştırılmayan işçiye bu bekleme süresi içinde bir haftaya kadar her gün için yarım ücret ödenir [is/m40/f1]. Aksine âdet olmadıkça, işçiye ücreti her ayın sonunda ödenir [tbk/m406/f1].",
+   "citations": [
+    "is/m32/f5",
+    "is/m40/f1",
+    "tbk/m406/f1"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 1.525,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 0.3333333333333333,
+   "citation_recall": 1.0,
+   "facts": 1.0
+  },
+  {
+   "id": "q062",
+   "type": "direct",
+   "question": "Hafta tatilinde işçiye kesintisiz en az ne kadar dinlenme verilir?",
+   "gold": [
+    "is/m46"
+   ],
+   "answer": "Bu Kanun kapsamına giren işyerlerinde, işçilere tatil gününden önce 63 üncü maddeye göre belirlenen iş günlerinde çalışmış olmaları koşulu ile yedi günlük bir zaman dilimi içinde kesintisiz en az yirmidört saat dinlenme (hafta tatili) verilir [is/m46/f1]. Ancak Kültür ve Turizm Bakanlığı tarafından turizm işletmesi belgesi verilen konaklama tesislerinde çalışan işçilerin bu fıkra kapsamında hak kazandığı hafta tatili, işçinin yazılı talebi veya onayı ile hak kazandığı günü takip eden dört gün içinde kullandırılabilir [is/m46/f1]. Bu halde işçinin hak kazandığı hafta tatilinde yaptığı çalışmaların günlük normal çalışma süresi kadarlık kısmı fazla çalışmanın hesabında dikkate alınmaz [is/m46/f1].",
+   "raw_answer": "Bu Kanun kapsamına giren işyerlerinde, işçilere tatil gününden önce 63 üncü maddeye göre belirlenen iş günlerinde çalışmış olmaları koşulu ile yedi günlük bir zaman dilimi içinde kesintisiz en az yirmidört saat dinlenme (hafta tatili) verilir [is/m46/f1]. Ancak Kültür ve Turizm Bakanlığı tarafından turizm işletmesi belgesi verilen konaklama tesislerinde çalışan işçilerin bu fıkra kapsamında hak kazandığı hafta tatili, işçinin yazılı talebi veya onayı ile hak kazandığı günü takip eden dört gün içinde kullandırılabilir [is/m46/f1]. Bu halde işçinin hak kazandığı hafta tatilinde yaptığı çalışmaların günlük normal çalışma süresi kadarlık kısmı fazla çalışmanın hesabında dikkate alınmaz [is/m46/f1].",
+   "citations": [
+    "is/m46/f1"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 2.162,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 1.0,
+   "citation_recall": 1.0,
+   "facts": 1.0
+  },
+  {
+   "id": "q063",
+   "type": "direct",
+   "question": "Bildirim süresine uymayan işveren işçiye ne öder?",
+   "gold": [
+    "is/m17"
+   ],
+   "answer": "İşverenin bildirim şartına uymaması veya bildirim süresine ait ücreti peşin ödeyerek sözleşmeyi feshetmesi, bu Kanunun 18, 19, 20 ve 21 inci maddesi hükümlerinin uygulanmasına engel olmaz [is/m17/f7]. 18 inci maddenin birinci fıkrası uyarınca bu Kanunun 18, 19, 20 ve 21 inci maddelerinin uygulanma alanı dışında kalan işçilerin iş sözleşmesinin, fesih hakkının kötüye kullanılarak sona erdirildiği durumlarda işçiye bildirim süresinin üç katı tutarında tazminat ödenir [is/m17/f7]. İşe başlatılmayan işçiye bildirim süresi verilmemiş veya bildirim süresine ait ücret peşin ödenmemişse, bu sürelere ait ücret tutarı ayrıca ödenir [is/m21/f5]. İşveren, haklı sebep olmaksızın hizmet sözleşmesini derhâl feshederse işçi, belirsiz süreli sözleşmelerde, fesih bildirim süresine; belirli süreli sözleşmelerde ise, sözleşme süresine uyulmaması durumunda, bu sürelere uyulmuş olsaydı kazanabileceği miktarı, tazminat olarak isteyebilir [tbk/m438/f1].",
+   "raw_answer": "İşverenin bildirim şartına uymaması veya bildirim süresine ait ücreti peşin ödeyerek sözleşmeyi feshetmesi, bu Kanunun 18, 19, 20 ve 21 inci maddesi hükümlerinin uygulanmasına engel olmaz [is/m17/f7]. 18 inci maddenin birinci fıkrası uyarınca bu Kanunun 18, 19, 20 ve 21 inci maddelerinin uygulanma alanı dışında kalan işçilerin iş sözleşmesinin, fesih hakkının kötüye kullanılarak sona erdirildiği durumlarda işçiye bildirim süresinin üç katı tutarında tazminat ödenir [is/m17/f7]. İşe başlatılmayan işçiye bildirim süresi verilmemiş veya bildirim süresine ait ücret peşin ödenmemişse, bu sürelere ait ücret tutarı ayrıca ödenir [is/m21/f5]. İşveren, haklı sebep olmaksızın hizmet sözleşmesini derhâl feshederse işçi, belirsiz süreli sözleşmelerde, fesih bildirim süresine; belirli süreli sözleşmelerde ise, sözleşme süresine uyulmaması durumunda, bu sürelere uyulmuş olsaydı kazanabileceği miktarı, tazminat olarak isteyebilir [tbk/m438/f1].",
+   "citations": [
+    "is/m17/f7",
+    "is/m21/f5",
+    "tbk/m438/f1"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 2.03,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 0.3333333333333333,
+   "citation_recall": 1.0,
+   "facts": 0.0
+  },
+  {
+   "id": "q064",
+   "type": "direct",
+   "question": "Yıllık izin kayıt belgesinde hangi bilgiler bulunur?",
+   "gold": [
+    "yillik-izin/m20"
+   ],
+   "answer": "İşveren; çalıştırdığı işçilerin izin durumlarını gösteren, örneği bu Yönetmeliğe ekli yıllık izin kayıt belgesini tutmak zorundadır [yillik-izin/m20/f1]. İş Kanununun 53 üncü maddesinin birinci fıkrası ile 54 üncü maddesindeki esaslar ve 55 inci maddesindeki durumlar göz önünde tutularak her işçinin yıllık ücretli izne hak kazandığı tarih bu Yönetmeliğin 20 nci maddesinde sözü geçen yıllık ücretli izin kayıt belgesine yazılır [yillik-izin/m4/f1]. Aynı bakanlığa bağlı işyerleri ile aynı bakanlığa bağlı tüzel kişilerin işyerlerinde geçen süreler ve kamu iktisadi teşebbüsleri yahut özel kanun veya özel kanunla verilmiş yetkiye dayanılarak kurulan banka ve kuruluşlar veya bunlara bağlı işyerlerinde geçen süreler de, işçinin yıllık ücretli izin hakkının hesaplanmasında birleştirilerek göz önünde bulundurulur [yillik-izin/m4/f3].",
+   "raw_answer": "İşveren; çalıştırdığı işçilerin izin durumlarını gösteren, örneği bu Yönetmeliğe ekli yıllık izin kayıt belgesini tutmak zorundadır [yillik-izin/m20/f1]. İş Kanununun 53 üncü maddesinin birinci fıkrası ile 54 üncü maddesindeki esaslar ve 55 inci maddesindeki durumlar göz önünde tutularak her işçinin yıllık ücretli izne hak kazandığı tarih bu Yönetmeliğin 20 nci maddesinde sözü geçen yıllık ücretli izin kayıt belgesine yazılır [yillik-izin/m4/f1]. Aynı bakanlığa bağlı işyerleri ile aynı bakanlığa bağlı tüzel kişilerin işyerlerinde geçen süreler ve kamu iktisadi teşebbüsleri yahut özel kanun veya özel kanunla verilmiş yetkiye dayanılarak kurulan banka ve kuruluşlar veya bunlara bağlı işyerlerinde geçen süreler de, işçinin yıllık ücretli izin hakkının hesaplanmasında birleştirilerek göz önünde bulundurulur [yillik-izin/m4/f3].",
+   "citations": [
+    "yillik-izin/m20/f1",
+    "yillik-izin/m4/f1",
+    "yillik-izin/m4/f3"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 1.849,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 0.5,
+   "citation_recall": 1.0,
+   "facts": 1.0
+  },
+  {
+   "id": "q065",
+   "type": "direct",
+   "question": "Konut kiralarında yenilenen dönemde kira artışı neye göre sınırlandırılır?",
+   "gold": [
+    "tbk/m344"
+   ],
+   "answer": "Konut kiraları bakımından 2/7/2023 ilâ 1/7/2024 (bu tarihler dâhil) tarihleri arasında yenilenen kira dönemlerinde uygulanacak kira bedeline ilişkin anlaşmalar, bir önceki kira yılına ait kira bedelinin yüzde yirmi beşini geçmemek koşuluyla geçerlidir [tbk/gm2/f1]. Konut kiraları bakımından bu maddenin yürürlüğe girdiği tarih ilâ 1/7/2023 (bu tarih dâhil) tarihleri arasında yenilenen kira dönemlerinde uygulanacak kira bedeline ilişkin anlaşmalar, bir önceki kira yılına ait kira bedelinin yüzde yirmi beşini geçmemek koşuluyla geçerlidir [tbk/gm1/f1]. Tarafların yenilenen kira dönemlerinde uygulanacak kira bedeline ilişkin anlaşmaları, bir önceki kira yılında tüketici fiyat endeksindeki oniki aylık ortalamalara göre değişim oranını geçmemek koşuluyla geçerlidir [tbk/m344/f1].",
+   "raw_answer": "Konut kiraları bakımından 2/7/2023 ilâ 1/7/2024 (bu tarihler dâhil) tarihleri arasında yenilenen kira dönemlerinde uygulanacak kira bedeline ilişkin anlaşmalar, bir önceki kira yılına ait kira bedelinin yüzde yirmi beşini geçmemek koşuluyla geçerlidir [tbk/gm2/f1]. Konut kiraları bakımından bu maddenin yürürlüğe girdiği tarih ilâ 1/7/2023 (bu tarih dâhil) tarihleri arasında yenilenen kira dönemlerinde uygulanacak kira bedeline ilişkin anlaşmalar, bir önceki kira yılına ait kira bedelinin yüzde yirmi beşini geçmemek koşuluyla geçerlidir [tbk/gm1/f1]. Tarafların yenilenen kira dönemlerinde uygulanacak kira bedeline ilişkin anlaşmaları, bir önceki kira yılında tüketici fiyat endeksindeki oniki aylık ortalamalara göre değişim oranını geçmemek koşuluyla geçerlidir [tbk/m344/f1].",
+   "citations": [
+    "tbk/gm2/f1",
+    "tbk/gm1/f1",
+    "tbk/m344/f1"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 1.601,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 0.3333333333333333,
+   "citation_recall": 1.0,
+   "facts": 1.0
+  },
+  {
+   "id": "q066",
+   "type": "direct",
+   "question": "Kiraya verenin kiracıdan isteyebileceği güvence bedeli en fazla kaç aylık kira tutarındadır?",
+   "gold": [
+    "tbk/m342"
+   ],
+   "answer": "Kiracı, kiralananın tesliminden sonra iflas ederse kiraya veren, işleyecek kira bedelleri için güvence verilmesini isteyebilir [tbk/m332/f1]. Taşınmaz kiralarında kiraya veren, işlemiş bir yıllık ve işlemekte olan altı aylık kira bedelinin güvencesi olmak üzere, kiralananda bulunan ve kiralananın döşenmesine veya kullanılmasına yarayan taşınırlar üzerinde hapis hakkına sahiptir [tbk/m336/f1]. Konut ve çatılı işyeri kiralarında sözleşmeyle kiracıya güvence verme borcu getirilmişse, bu güvence üç aylık kira bedelini aşamaz [tbk/m342/f1].",
+   "raw_answer": "Kiracı, kiralananın tesliminden sonra iflas ederse kiraya veren, işleyecek kira bedelleri için güvence verilmesini isteyebilir [tbk/m332/f1]. Taşınmaz kiralarında kiraya veren, işlemiş bir yıllık ve işlemekte olan altı aylık kira bedelinin güvencesi olmak üzere, kiralananda bulunan ve kiralananın döşenmesine veya kullanılmasına yarayan taşınırlar üzerinde hapis hakkına sahiptir [tbk/m336/f1]. Konut ve çatılı işyeri kiralarında sözleşmeyle kiracıya güvence verme borcu getirilmişse, bu güvence üç aylık kira bedelini aşamaz [tbk/m342/f1].",
+   "citations": [
+    "tbk/m332/f1",
+    "tbk/m336/f1",
+    "tbk/m342/f1"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 1.644,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 0.3333333333333333,
+   "citation_recall": 1.0,
+   "facts": 1.0
+  },
+  {
+   "id": "q067",
+   "type": "direct",
+   "question": "Kiracı belirli süreli konut kirasını süre bitiminden ne kadar önce bildirerek uzamayı önleyebilir?",
+   "gold": [
+    "tbk/m347"
+   ],
+   "answer": "Konut ve çatılı işyeri kiralarında kiracı, belirli süreli sözleşmelerin süresinin bitiminden en az onbeş gün önce bildirimde bulunmadıkça, sözleşme aynı koşullarla bir yıl için uzatılmış sayılır [tbk/m347/f1]. Ancak, on yıllık uzama süresi sonunda kiraya veren, bu süreyi izleyen her uzama yılının bitiminden en az üç ay önce bildirimde bulunmak koşuluyla, herhangi bir sebep göstermeksizin sözleşmeye son verebilir [tbk/m347/f1]. Belirsiz süreli kira sözleşmelerinde, kiracı her zaman, kiraya veren ise kiranın başlangıcından on yıl geçtikten sonra, genel hükümlere göre fesih bildirimiyle sözleşmeyi sona erdirebilirler [tbk/m347/f2].",
+   "raw_answer": "Konut ve çatılı işyeri kiralarında kiracı, belirli süreli sözleşmelerin süresinin bitiminden en az onbeş gün önce bildirimde bulunmadıkça, sözleşme aynı koşullarla bir yıl için uzatılmış sayılır [tbk/m347/f1]. Ancak, on yıllık uzama süresi sonunda kiraya veren, bu süreyi izleyen her uzama yılının bitiminden en az üç ay önce bildirimde bulunmak koşuluyla, herhangi bir sebep göstermeksizin sözleşmeye son verebilir [tbk/m347/f1]. Belirsiz süreli kira sözleşmelerinde, kiracı her zaman, kiraya veren ise kiranın başlangıcından on yıl geçtikten sonra, genel hükümlere göre fesih bildirimiyle sözleşmeyi sona erdirebilirler [tbk/m347/f2].",
+   "citations": [
+    "tbk/m347/f1",
+    "tbk/m347/f2"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 1.659,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 1.0,
+   "citation_recall": 1.0,
+   "facts": 1.0
+  },
+  {
+   "id": "q068",
+   "type": "direct",
+   "question": "Kiraya veren hangi durumlarda ihtiyaç nedeniyle kira sözleşmesini sona erdirebilir?",
+   "gold": [
+    "tbk/m350"
+   ],
+   "answer": "Kiracının veya birlikte yaşadığı eşinin aynı ilçe veya belde belediye sınırları içinde oturmaya elverişli bir konutu bulunması durumunda kiraya veren, kira sözleşmesinin kurulması sırasında bunu bilmiyorsa, sözleşmenin bitiminden başlayarak bir ay içinde sözleşmeyi dava yoluyla sona erdirebilir [tbk/m352/f3]. Kiracı, kiralananın teslim edilmesinden sonra, kiraya verene karşı, kiralananı belli bir tarihte boşaltmayı yazılı olarak üstlendiği hâlde boşaltmamışsa kiraya veren, kira sözleşmesini bu tarihten başlayarak bir ay içinde icraya başvurmak veya dava açmak suretiyle sona erdirebilir [tbk/m352/f1]. Kiracı, bir yıldan kısa süreli kira sözleşmelerinde kira süresi içinde; bir yıl ve daha uzun süreli kira sözleşmelerinde ise bir kira yılı veya bir kira yılını aşan süre içinde kira bedelini ödemediği için kendisine yazılı olarak iki haklı ihtarda bulunulmasına sebep olmuşsa kiraya veren, kira süresinin ve bir yıldan uzun süreli kiralarda ihtarların yapıldığı kira yılının bitiminden başlayarak bir ay içinde, dava yoluyla kira sözleşmesini sona erdirebilir [tbk/m352/f2].",
+   "raw_answer": "Kiracının veya birlikte yaşadığı eşinin aynı ilçe veya belde belediye sınırları içinde oturmaya elverişli bir konutu bulunması durumunda kiraya veren, kira sözleşmesinin kurulması sırasında bunu bilmiyorsa, sözleşmenin bitiminden başlayarak bir ay içinde sözleşmeyi dava yoluyla sona erdirebilir [tbk/m352/f3]. Kiracı, kiralananın teslim edilmesinden sonra, kiraya verene karşı, kiralananı belli bir tarihte boşaltmayı yazılı olarak üstlendiği hâlde boşaltmamışsa kiraya veren, kira sözleşmesini bu tarihten başlayarak bir ay içinde icraya başvurmak veya dava açmak suretiyle sona erdirebilir [tbk/m352/f1]. Kiracı, bir yıldan kısa süreli kira sözleşmelerinde kira süresi içinde; bir yıl ve daha uzun süreli kira sözleşmelerinde ise bir kira yılı veya bir kira yılını aşan süre içinde kira bedelini ödemediği için kendisine yazılı olarak iki haklı ihtarda bulunulmasına sebep olmuşsa kiraya veren, kira süresinin ve bir yıldan uzun süreli kiralarda ihtarların yapıldığı kira yılının bitiminden başlayarak bir ay içinde, dava yoluyla kira sözleşmesini sona erdirebilir [tbk/m352/f2].",
+   "citations": [
+    "tbk/m352/f3",
+    "tbk/m352/f1",
+    "tbk/m352/f2"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 1.525,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 0.0,
+   "citation_recall": 0.0,
+   "facts": 0.0
+  },
+  {
+   "id": "q069",
+   "type": "direct",
+   "question": "Borçlar Kanununda genel zamanaşımı süresi kaç yıldır?",
+   "gold": [
+    "tbk/m146"
+   ],
+   "answer": "Kanunda aksine bir hüküm bulunmadıkça, her alacak on yıllık zamanaşımına tabidir [tbk/m146/f1]. Borç bir senetle ikrar edilmiş veya bir mahkeme ya da hakem kararına bağlanmış ise, yeni süre her zaman on yıldır [tbk/m156/f2]. Satıcı, satılanı ayıplı olarak devretmekte ağır kusurlu ise, iki yıllık zamanaşımı süresinden yararlanamaz [tbk/m231/f2].",
+   "raw_answer": "Kanunda aksine bir hüküm bulunmadıkça, her alacak on yıllık zamanaşımına tabidir [tbk/m146/f1]. Borç bir senetle ikrar edilmiş veya bir mahkeme ya da hakem kararına bağlanmış ise, yeni süre her zaman on yıldır [tbk/m156/f2]. Satıcı, satılanı ayıplı olarak devretmekte ağır kusurlu ise, iki yıllık zamanaşımı süresinden yararlanamaz [tbk/m231/f2].",
+   "citations": [
+    "tbk/m146/f1",
+    "tbk/m156/f2",
+    "tbk/m231/f2"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 1.288,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 0.3333333333333333,
+   "citation_recall": 1.0,
+   "facts": 1.0
+  },
+  {
+   "id": "q070",
+   "type": "direct",
+   "question": "Kira alacakları kaç yıllık zamanaşımına tabidir?",
+   "gold": [
+    "tbk/m147"
+   ],
+   "answer": "Kanunda aksine bir hüküm bulunmadıkça, her alacak on yıllık zamanaşımına tabidir [tbk/m146/f1]. Aşağıdaki alacaklar için beş yıllık zamanaşımı uygulanır [tbk/m147/f1]. Satıcı, satılanı ayıplı olarak devretmekte ağır kusurlu ise, iki yıllık zamanaşımı süresinden yararlanamaz [tbk/m231/f2].",
+   "raw_answer": "Kanunda aksine bir hüküm bulunmadıkça, her alacak on yıllık zamanaşımına tabidir [tbk/m146/f1]. Aşağıdaki alacaklar için beş yıllık zamanaşımı uygulanır [tbk/m147/f1]. Satıcı, satılanı ayıplı olarak devretmekte ağır kusurlu ise, iki yıllık zamanaşımı süresinden yararlanamaz [tbk/m231/f2].",
+   "citations": [
+    "tbk/m146/f1",
+    "tbk/m147/f1",
+    "tbk/m231/f2"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 1.517,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 0.3333333333333333,
+   "citation_recall": 1.0,
+   "facts": 1.0
+  },
+  {
+   "id": "q071",
+   "type": "direct",
+   "question": "Haksız fiilden doğan tazminat istemi hangi sürede zamanaşımına uğrar?",
+   "gold": [
+    "tbk/m72"
+   ],
+   "answer": "Haksız fiil dolayısıyla zarar gören bakımından bir borç doğmuşsa zarar gören, haksız fiilden doğan tazminat istemi zamanaşımına uğramış olsa bile, her zaman bu borcu ifadan kaçınabilir [tbk/m72/f2]. Tazminat istemi, zarar görenin zararı ve tazminat yükümlüsünü öğrendiği tarihten başlayarak iki yılın ve her hâlde fiilin işlendiği tarihten başlayarak on yılın geçmesiyle zamanaşımına uğrar [tbk/m72/f1]. Rücu istemi, tazminatın tamamının ödendiği ve birlikte sorumlu kişinin öğrenildiği tarihten başlayarak iki yılın ve her hâlde tazminatın tamamının ödendiği tarihten başlayarak on yılın geçmesiyle zamanaşımına uğrar [tbk/m73/f1].",
+   "raw_answer": "Haksız fiil dolayısıyla zarar gören bakımından bir borç doğmuşsa zarar gören, haksız fiilden doğan tazminat istemi zamanaşımına uğramış olsa bile, her zaman bu borcu ifadan kaçınabilir [tbk/m72/f2]. Tazminat istemi, zarar görenin zararı ve tazminat yükümlüsünü öğrendiği tarihten başlayarak iki yılın ve her hâlde fiilin işlendiği tarihten başlayarak on yılın geçmesiyle zamanaşımına uğrar [tbk/m72/f1]. Rücu istemi, tazminatın tamamının ödendiği ve birlikte sorumlu kişinin öğrenildiği tarihten başlayarak iki yılın ve her hâlde tazminatın tamamının ödendiği tarihten başlayarak on yılın geçmesiyle zamanaşımına uğrar [tbk/m73/f1].",
+   "citations": [
+    "tbk/m72/f2",
+    "tbk/m72/f1",
+    "tbk/m73/f1"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 1.807,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 0.5,
+   "citation_recall": 1.0,
+   "facts": 1.0
+  },
+  {
+   "id": "q072",
+   "type": "direct",
+   "question": "Kefalet sözleşmesinin geçerliliği için hangi şekil şartları aranır?",
+   "gold": [
+    "tbk/m583"
+   ],
+   "answer": "Kefalet sözleşmesi, yazılı şekilde yapılmadıkça ve kefilin sorumlu olacağı azamî miktar ile kefalet tarihi belirtilmedikçe geçerli olmaz [tbk/m583/f1]. Kefalet sözleşmesi, mevcut ve geçerli bir borç için yapılabilir [tbk/m582/f1]. Kanunda sözleşmeler için öngörülen şekil, kural olarak geçerlilik şeklidir [tbk/m12/f2].",
+   "raw_answer": "Kefalet sözleşmesi, yazılı şekilde yapılmadıkça ve kefilin sorumlu olacağı azamî miktar ile kefalet tarihi belirtilmedikçe geçerli olmaz [tbk/m583/f1]. Kefalet sözleşmesi, mevcut ve geçerli bir borç için yapılabilir [tbk/m582/f1]. Kanunda sözleşmeler için öngörülen şekil, kural olarak geçerlilik şeklidir [tbk/m12/f2].",
+   "citations": [
+    "tbk/m583/f1",
+    "tbk/m582/f1",
+    "tbk/m12/f2"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 2.136,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 0.3333333333333333,
+   "citation_recall": 1.0,
+   "facts": 1.0
+  },
+  {
+   "id": "q073",
+   "type": "direct",
+   "question": "Evli bir kişinin kefil olabilmesi için eşinin rızası gerekir mi?",
+   "gold": [
+    "tbk/m584"
+   ],
+   "answer": "Eşlerden biri mahkemece verilmiş bir ayrılık kararı olmadıkça veya yasal olarak ayrı yaşama hakkı doğmadıkça, ancak diğerinin yazılı rızasıyla kefil olabilir; bu rızanın sözleşmenin kurulmasından önce ya da en geç kurulması anında verilmiş olması şarttır [tbk/m584/f1]. Kefalet sözleşmesinde sonradan yapılan ve kefilin sorumlu olacağı miktarın artmasına veya adi kefaletin müteselsil kefalete dönüşmesine ya da kefil yararına olan güvencelerin önemli ölçüde azalmasına sebep olmayan değişiklikler için eşin rızası gerekmez [tbk/m584/f2]. Kefaletin şekline, kefil olma ehliyetine ve eşin rızasına ilişkin hükümler, gerçek kişilerce, kişisel güvence verilmesine ilişkin olarak başka ad altında yapılan diğer sözleşmelere de uygulanır [tbk/m603/f1].",
+   "raw_answer": "Eşlerden biri mahkemece verilmiş bir ayrılık kararı olmadıkça veya yasal olarak ayrı yaşama hakkı doğmadıkça, ancak diğerinin yazılı rızasıyla kefil olabilir; bu rızanın sözleşmenin kurulmasından önce ya da en geç kurulması anında verilmiş olması şarttır [tbk/m584/f1]. Kefalet sözleşmesinde sonradan yapılan ve kefilin sorumlu olacağı miktarın artmasına veya adi kefaletin müteselsil kefalete dönüşmesine ya da kefil yararına olan güvencelerin önemli ölçüde azalmasına sebep olmayan değişiklikler için eşin rızası gerekmez [tbk/m584/f2]. Kefaletin şekline, kefil olma ehliyetine ve eşin rızasına ilişkin hükümler, gerçek kişilerce, kişisel güvence verilmesine ilişkin olarak başka ad altında yapılan diğer sözleşmelere de uygulanır [tbk/m603/f1].",
+   "citations": [
+    "tbk/m584/f1",
+    "tbk/m584/f2",
+    "tbk/m603/f1"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 2.33,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 0.5,
+   "citation_recall": 1.0,
+   "facts": 1.0
+  },
+  {
+   "id": "q074",
+   "type": "direct",
+   "question": "Sözleşmeyle kararlaştırılacak temerrüt faizi oranı en fazla ne kadar olabilir?",
+   "gold": [
+    "tbk/m120"
+   ],
+   "answer": "Sözleşme ile kararlaştırılacak yıllık temerrüt faizi oranı, birinci fıkra uyarınca belirlenen yıllık faiz oranının yüzde yüz fazlasını aşamaz [tbk/m120/f2]. Akdî faiz oranı kararlaştırılmakla birlikte sözleşmede temerrüt faizi kararlaştırılmamışsa ve yıllık akdî faiz oranı da birinci fıkrada belirtilen faiz oranından fazla ise, temerrüt faizi oranı hakkında akdî faiz oranı geçerli olur [tbk/m120/f3]. Uygulanacak yıllık temerrüt faizi oranı, sözleşmede kararlaştırılmamışsa, faiz borcunun doğduğu tarihte yürürlükte olan mevzuat hükümlerine göre belirlenir [tbk/m120/f1].",
+   "raw_answer": "Sözleşme ile kararlaştırılacak yıllık temerrüt faizi oranı, birinci fıkra uyarınca belirlenen yıllık faiz oranının yüzde yüz fazlasını aşamaz [tbk/m120/f2]. Akdî faiz oranı kararlaştırılmakla birlikte sözleşmede temerrüt faizi kararlaştırılmamışsa ve yıllık akdî faiz oranı da birinci fıkrada belirtilen faiz oranından fazla ise, temerrüt faizi oranı hakkında akdî faiz oranı geçerli olur [tbk/m120/f3]. Uygulanacak yıllık temerrüt faizi oranı, sözleşmede kararlaştırılmamışsa, faiz borcunun doğduğu tarihte yürürlükte olan mevzuat hükümlerine göre belirlenir [tbk/m120/f1].",
+   "citations": [
+    "tbk/m120/f2",
+    "tbk/m120/f3",
+    "tbk/m120/f1"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 2.053,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 1.0,
+   "citation_recall": 1.0,
+   "facts": 1.0
+  },
+  {
+   "id": "q075",
+   "type": "direct",
+   "question": "Aşırı yararlanma durumunda zarar gören sözleşmeyle bağlı olmadığını ne kadar süre içinde bildirebilir?",
+   "gold": [
+    "tbk/m28"
+   ],
+   "answer": "Bir sözleşmede karşılıklı edimler arasında açık bir oransızlık varsa, bu oransızlık, zarar görenin zor durumda kalmasından veya düşüncesizliğinden ya da deneyimsizliğinden yararlanılmak suretiyle gerçekleştirildiği takdirde, zarar gören, durumun özelliğine göre ya sözleşme ile bağlı olmadığını diğer tarafa bildirerek ediminin geri verilmesini ya da sözleşmeye bağlı kalarak edimler arasındaki oransızlığın giderilmesini isteyebilir [tbk/m28/f1]. Zarar gören bu hakkını, düşüncesizlik veya deneyimsizliğini öğrendiği; zor durumda kalmada ise, bu durumun ortadan kalktığı tarihten başlayarak bir yıl ve her hâlde sözleşmenin kurulduğu tarihten başlayarak beş yıl içinde kullanabilir [tbk/m28/f2]. Belirsiz süreli iş sözleşmelerinin feshinden önce durumun diğer tarafa bildirilmesi gerekir [is/m17/f1].",
+   "raw_answer": "Bir sözleşmede karşılıklı edimler arasında açık bir oransızlık varsa, bu oransızlık, zarar görenin zor durumda kalmasından veya düşüncesizliğinden ya da deneyimsizliğinden yararlanılmak suretiyle gerçekleştirildiği takdirde, zarar gören, durumun özelliğine göre ya sözleşme ile bağlı olmadığını diğer tarafa bildirerek ediminin geri verilmesini ya da sözleşmeye bağlı kalarak edimler arasındaki oransızlığın giderilmesini isteyebilir [tbk/m28/f1]. Zarar gören bu hakkını, düşüncesizlik veya deneyimsizliğini öğrendiği; zor durumda kalmada ise, bu durumun ortadan kalktığı tarihten başlayarak bir yıl ve her hâlde sözleşmenin kurulduğu tarihten başlayarak beş yıl içinde kullanabilir [tbk/m28/f2]. Belirsiz süreli iş sözleşmelerinin feshinden önce durumun diğer tarafa bildirilmesi gerekir [is/m17/f1].",
+   "citations": [
+    "tbk/m28/f1",
+    "tbk/m28/f2",
+    "is/m17/f1"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 1.717,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 0.5,
+   "citation_recall": 1.0,
+   "facts": 1.0
+  },
+  {
+   "id": "q076",
+   "type": "multihop",
+   "question": "İşyeri devredildiğinde devreden işverenin önceki borçlardan sorumluluğu ne kadar süreyle sınırlıdır?",
+   "gold": [
+    "is/m6",
+    "tbk/m428"
+   ],
+   "answer": "Yukarıdaki hükümlere göre devir halinde, devirden önce doğmuş olan ve devir tarihinde ödenmesi gereken borçlardan devreden ve devralan işveren birlikte sorumludurlar [is/m6/f3]. Ancak bu yükümlülüklerden devreden işverenin sorumluluğu devir tarihinden itibaren iki yıl ile sınırlıdır [is/m6/f3]. İşyeri kiralarında devreden kiracı, kira sözleşmesinin bitimine kadar ve en fazla iki yıl süreyle devralanla birlikte müteselsilen sorumlu olur [tbk/m323/f3].",
+   "raw_answer": "Yukarıdaki hükümlere göre devir halinde, devirden önce doğmuş olan ve devir tarihinde ödenmesi gereken borçlardan devreden ve devralan işveren birlikte sorumludurlar [is/m6/f3]. Ancak bu yükümlülüklerden devreden işverenin sorumluluğu devir tarihinden itibaren iki yıl ile sınırlıdır [is/m6/f3]. İşyeri kiralarında devreden kiracı, kira sözleşmesinin bitimine kadar ve en fazla iki yıl süreyle devralanla birlikte müteselsilen sorumlu olur [tbk/m323/f3].",
+   "citations": [
+    "is/m6/f3",
+    "tbk/m323/f3"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 1.904,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 0.5,
+   "citation_recall": 1.0,
+   "facts": 1.0
+  },
+  {
+   "id": "q077",
+   "type": "multihop",
+   "question": "Ücretsiz onarım hakkını seçen tüketiciden işçilik ya da parça ücreti istenebilir mi ve tamirde geçen süre garanti süresine eklenir mi?",
+   "gold": [
+    "garanti/m8",
+    "garanti/m6"
+   ],
+   "answer": "Tüketicinin, Kanunun 11 inci maddesinde yer alan seçimlik haklarından ücretsiz onarım hakkını seçmesi durumunda satıcı; işçilik masrafı, değiştirilen parça bedeli ya da başka herhangi bir ad altında hiçbir ücret talep etmeksizin malın onarımını yapmak veya yaptırmakla yükümlüdür [garanti/m8/f1]. Tüketicinin, ücretsiz onarım hakkını kullanması halinde malın … Garanti süresi içinde tekrar arızalanması [garanti/m9/f1]. Tüketici, ücretsiz onarım hakkını üretici veya ithalatçıya karşı da kullanabilir [garanti/m8/f2].",
+   "raw_answer": "Tüketicinin, Kanunun 11 inci maddesinde yer alan seçimlik haklarından ücretsiz onarım hakkını seçmesi durumunda satıcı; işçilik masrafı, değiştirilen parça bedeli ya da başka herhangi bir ad altında hiçbir ücret talep etmeksizin malın onarımını yapmak veya yaptırmakla yükümlüdür [garanti/m8/f1]. Tüketicinin, ücretsiz onarım hakkını kullanması halinde malın … Garanti süresi içinde tekrar arızalanması [garanti/m9/f1]. Tüketici, ücretsiz onarım hakkını üretici veya ithalatçıya karşı da kullanabilir [garanti/m8/f2].",
+   "citations": [
+    "garanti/m8/f1",
+    "garanti/m9/f1",
+    "garanti/m8/f2"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 2.765,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 0.5,
+   "citation_recall": 0.5,
+   "facts": 0.5
+  },
+  {
+   "id": "q078",
+   "type": "direct",
+   "question": "Kiracı kira bedelini ödemezse kiraya veren hangi süreyi vererek sözleşmeyi feshedebilir?",
+   "gold": [
+    "tbk/m315"
+   ],
+   "answer": "Kiracı, kiralananın tesliminden sonra muaccel olan kira bedelini veya yan gideri ödeme borcunu ifa etmezse, kiraya veren kiracıya yazılı olarak bir süre verip, bu sürede de ifa etmeme durumunda, sözleşmeyi feshedeceğini bildirebilir [tbk/m315/f1]. Kiracı, kiralananın tesliminden sonra vadesi gelmiş kira bedelini veya yan giderleri ödemezse kiraya veren, kiracıya yazılı olarak en az altmış günlük bir önel verip, bu önel içinde ödememesi durumunda sözleşmeyi feshedeceğini bildirebilir [tbk/m362/f2]. Kiracı, bir yıldan kısa süreli kira sözleşmelerinde kira süresi içinde; bir yıl ve daha uzun süreli kira sözleşmelerinde ise bir kira yılı veya bir kira yılını aşan süre içinde kira bedelini ödemediği için kendisine yazılı olarak iki haklı ihtarda bulunulmasına sebep olmuşsa kiraya veren, kira süresinin ve bir yıldan uzun süreli kiralarda ihtarların yapıldığı kira yılının bitiminden başlayarak bir ay içinde, dava yoluyla kira sözleşmesini sona erdirebilir [tbk/m352/f2].",
+   "raw_answer": "Kiracı, kiralananın tesliminden sonra muaccel olan kira bedelini veya yan gideri ödeme borcunu ifa etmezse, kiraya veren kiracıya yazılı olarak bir süre verip, bu sürede de ifa etmeme durumunda, sözleşmeyi feshedeceğini bildirebilir [tbk/m315/f1]. Kiracı, kiralananın tesliminden sonra vadesi gelmiş kira bedelini veya yan giderleri ödemezse kiraya veren, kiracıya yazılı olarak en az altmış günlük bir önel verip, bu önel içinde ödememesi durumunda sözleşmeyi feshedeceğini bildirebilir [tbk/m362/f2]. Kiracı, bir yıldan kısa süreli kira sözleşmelerinde kira süresi içinde; bir yıl ve daha uzun süreli kira sözleşmelerinde ise bir kira yılı veya bir kira yılını aşan süre içinde kira bedelini ödemediği için kendisine yazılı olarak iki haklı ihtarda bulunulmasına sebep olmuşsa kiraya veren, kira süresinin ve bir yıldan uzun süreli kiralarda ihtarların yapıldığı kira yılının bitiminden başlayarak bir ay içinde, dava yoluyla kira sözleşmesini sona erdirebilir [tbk/m352/f2].",
+   "citations": [
+    "tbk/m315/f1",
+    "tbk/m362/f2",
+    "tbk/m352/f2"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 1.555,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 0.3333333333333333,
+   "citation_recall": 1.0,
+   "facts": 0.0
+  },
+  {
+   "id": "q079",
+   "type": "xref",
+   "question": "Veri sorumlusu aydınlatma yükümlülüğü kapsamında ilgili kişiye hangi haklarını bildirmelidir?",
+   "gold": [
+    "kvkk/m10",
+    "kvkk/m11"
+   ],
+   "answer": "Bu Kanunun amacına ve temel ilkelerine uygun ve orantılı olmak kaydıyla veri sorumlusunun aydınlatma yükümlülüğünü düzenleyen 10 uncu, zararın giderilmesini talep etme hakkı hariç, ilgili kişinin haklarını düzenleyen 11 inci ve Veri Sorumluları Siciline kayıt yükümlülüğünü düzenleyen 16 ncı maddeleri aşağıdaki hâllerde uygulanmaz [kvkk/m28/f2]. Kişisel verilerin elde edilmesi sırasında veri sorumlusu veya yetkilendirdiği kişi, ilgili kişilere … 11 inci maddede sayılan diğer hakları [kvkk/m10/f1]. Herkes, veri sorumlusuna başvurarak kendisiyle ilgili … (d) ve (e) bentleri uyarınca yapılan işlemlerin, kişisel verilerin aktarıldığı üçüncü kişilere bildirilmesini isteme [kvkk/m11/f1].",
+   "raw_answer": "Bu Kanunun amacına ve temel ilkelerine uygun ve orantılı olmak kaydıyla veri sorumlusunun aydınlatma yükümlülüğünü düzenleyen 10 uncu, zararın giderilmesini talep etme hakkı hariç, ilgili kişinin haklarını düzenleyen 11 inci ve Veri Sorumluları Siciline kayıt yükümlülüğünü düzenleyen 16 ncı maddeleri aşağıdaki hâllerde uygulanmaz [kvkk/m28/f2]. Kişisel verilerin elde edilmesi sırasında veri sorumlusu veya yetkilendirdiği kişi, ilgili kişilere … 11 inci maddede sayılan diğer hakları [kvkk/m10/f1]. Herkes, veri sorumlusuna başvurarak kendisiyle ilgili … (d) ve (e) bentleri uyarınca yapılan işlemlerin, kişisel verilerin aktarıldığı üçüncü kişilere bildirilmesini isteme [kvkk/m11/f1].",
+   "citations": [
+    "kvkk/m28/f2",
+    "kvkk/m10/f1",
+    "kvkk/m11/f1"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 2.544,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 0.6666666666666666,
+   "citation_recall": 1.0,
+   "facts": 0.0
+  },
+  {
+   "id": "q080",
+   "type": "xref",
+   "question": "Kişisel veriler açık rıza olmadan üçüncü kişilere hangi şartlarla aktarılabilir?",
+   "gold": [
+    "kvkk/m8",
+    "kvkk/m5"
+   ],
+   "answer": "Veri sorumluları ve veri işleyenler, yeterlilik kararının bulunmaması ve dördüncü fıkrada öngörülen uygun güvencelerden herhangi birinin sağlanamaması durumunda, arızi olmak kaydıyla sadece aşağıdaki hallerden birinin varlığı halinde yurt dışına kişisel veri aktarabilir … Kamuya veya meşru menfaati bulunan kişilere açık olan bir sicilden, ilgili mevzuatta sicile erişmek için gereken şartların sağlanması ve meşru menfaati olan kişinin talep etmesi kaydıyla aktarım yapılması [kvkk/m9/f6]. Kişisel veriler, ilgili kişinin açık rızası olmaksızın aktarılamaz [kvkk/m8/f1]. Aşağıdaki şartlardan birinin varlığı hâlinde, ilgili kişinin açık rızası aranmaksızın kişisel verilerinin işlenmesi mümkündür [kvkk/m5/f2].",
+   "raw_answer": "Veri sorumluları ve veri işleyenler, yeterlilik kararının bulunmaması ve dördüncü fıkrada öngörülen uygun güvencelerden herhangi birinin sağlanamaması durumunda, arızi olmak kaydıyla sadece aşağıdaki hallerden birinin varlığı halinde yurt dışına kişisel veri aktarabilir … Kamuya veya meşru menfaati bulunan kişilere açık olan bir sicilden, ilgili mevzuatta sicile erişmek için gereken şartların sağlanması ve meşru menfaati olan kişinin talep etmesi kaydıyla aktarım yapılması [kvkk/m9/f6]. Kişisel veriler, ilgili kişinin açık rızası olmaksızın aktarılamaz [kvkk/m8/f1]. Aşağıdaki şartlardan birinin varlığı hâlinde, ilgili kişinin açık rızası aranmaksızın kişisel verilerinin işlenmesi mümkündür [kvkk/m5/f2].",
+   "citations": [
+    "kvkk/m9/f6",
+    "kvkk/m8/f1",
+    "kvkk/m5/f2"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 2.521,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 0.6666666666666666,
+   "citation_recall": 1.0,
+   "facts": 0.0
+  },
+  {
+   "id": "q081",
+   "type": "xref",
+   "question": "Kurula şikâyet etmeden önce hangi yol tüketilmelidir ve bu yolda veri sorumlusunun cevap süresi nedir?",
+   "gold": [
+    "kvkk/m14",
+    "kvkk/m13"
+   ],
+   "answer": "Başvurunun reddedilmesi, verilen cevabın yetersiz bulunması veya süresinde başvuruya cevap verilmemesi hâllerinde; ilgili kişi, veri sorumlusunun cevabını öğrendiği tarihten itibaren otuz ve her hâlde başvuru tarihinden itibaren altmış gün içinde Kurula şikâyette bulunabilir [kvkk/m14/f1]. Şikâyet üzerine veya resen yapılan inceleme sonucunda, ihlalin varlığının anlaşılması hâlinde Kurul, tespit ettiği hukuka aykırılıkların veri sorumlusu tarafından giderilmesine karar vererek ilgililere tebliğ eder [kvkk/m15/f5]. Devlet sırrı niteliğindeki bilgi ve belgeler hariç; veri sorumlusu, Kurulun, inceleme konusuyla ilgili istemiş olduğu bilgi ve belgeleri on beş gün içinde göndermek ve gerektiğinde yerinde inceleme yapılmasına imkân sağlamak zorundadır [kvkk/m15/f3].",
+   "raw_answer": "Başvurunun reddedilmesi, verilen cevabın yetersiz bulunması veya süresinde başvuruya cevap verilmemesi hâllerinde; ilgili kişi, veri sorumlusunun cevabını öğrendiği tarihten itibaren otuz ve her hâlde başvuru tarihinden itibaren altmış gün içinde Kurula şikâyette bulunabilir [kvkk/m14/f1]. Şikâyet üzerine veya resen yapılan inceleme sonucunda, ihlalin varlığının anlaşılması hâlinde Kurul, tespit ettiği hukuka aykırılıkların veri sorumlusu tarafından giderilmesine karar vererek ilgililere tebliğ eder [kvkk/m15/f5]. Devlet sırrı niteliğindeki bilgi ve belgeler hariç; veri sorumlusu, Kurulun, inceleme konusuyla ilgili istemiş olduğu bilgi ve belgeleri on beş gün içinde göndermek ve gerektiğinde yerinde inceleme yapılmasına imkân sağlamak zorundadır [kvkk/m15/f3].",
+   "citations": [
+    "kvkk/m14/f1",
+    "kvkk/m15/f5",
+    "kvkk/m15/f3"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 2.625,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 0.5,
+   "citation_recall": 0.5,
+   "facts": 1.0
+  },
+  {
+   "id": "q082",
+   "type": "xref",
+   "question": "Garanti Belgesi Yönetmeliğindeki ücretsiz onarım hakkı Kanunun hangi seçimlik haklarından biridir; diğer seçimlik haklar nelerdir?",
+   "gold": [
+    "garanti/m8",
+    "tkhk/m11"
+   ],
+   "answer": "Tüketicinin, Kanunun 11 inci maddesinde yer alan seçimlik haklarından ücretsiz onarım hakkını seçmesi durumunda satıcı; işçilik masrafı, değiştirilen parça bedeli ya da başka herhangi bir ad altında hiçbir ücret talep etmeksizin malın onarımını yapmak veya yaptırmakla yükümlüdür [garanti/m8/f1]. Tüketici bu Kanunun 11 inci maddesinde belirtilen seçimlik haklarından onarım hakkını kullanmışsa, malın garanti süresi içinde tekrar arızalanması veya tamiri için gereken azami sürenin aşılması veya tamirinin mümkün bulunmadığının anlaşılması hâllerinde 11 inci maddede yer alan diğer seçimlik haklarını kullanabilir [tkhk/m56/f3]. Tüketicinin, ücretsiz onarım hakkını kullanması halinde malın … Garanti süresi içinde tekrar arızalanması [garanti/m9/f1].",
+   "raw_answer": "Tüketicinin, Kanunun 11 inci maddesinde yer alan seçimlik haklarından ücretsiz onarım hakkını seçmesi durumunda satıcı; işçilik masrafı, değiştirilen parça bedeli ya da başka herhangi bir ad altında hiçbir ücret talep etmeksizin malın onarımını yapmak veya yaptırmakla yükümlüdür [garanti/m8/f1]. Tüketici bu Kanunun 11 inci maddesinde belirtilen seçimlik haklarından onarım hakkını kullanmışsa, malın garanti süresi içinde tekrar arızalanması veya tamiri için gereken azami sürenin aşılması veya tamirinin mümkün bulunmadığının anlaşılması hâllerinde 11 inci maddede yer alan diğer seçimlik haklarını kullanabilir [tkhk/m56/f3]. Tüketicinin, ücretsiz onarım hakkını kullanması halinde malın … Garanti süresi içinde tekrar arızalanması [garanti/m9/f1].",
+   "citations": [
+    "garanti/m8/f1",
+    "tkhk/m56/f3",
+    "garanti/m9/f1"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 2.485,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 0.3333333333333333,
+   "citation_recall": 0.5,
+   "facts": 0.0
+  },
+  {
+   "id": "q083",
+   "type": "xref",
+   "question": "Yıllık izin bölünerek kullanılacaksa, bölünen sürelerin kendisi hizmet süresine göre kaç gündür?",
+   "gold": [
+    "is/m56",
+    "is/m53"
+   ],
+   "answer": "İşçilere verilecek yıllık ücretli izin süresi, hizmet süresi [yillik-izin/m9/f3]. İşçilere verilecek yıllık ücretli izin süresi, hizmet süresi … Bir yıldan beş yıla kadar (beş yıl dahil) olanlara ondört günden [yillik-izin/m9/f3]. İşçilere verilecek yıllık ücretli izin süresi, hizmet süresi … Beş yıldan fazla onbeş yıldan az olanlara yirmi günden [yillik-izin/m9/f3].",
+   "raw_answer": "İşçilere verilecek yıllık ücretli izin süresi, hizmet süresi [yillik-izin/m9/f3]. İşçilere verilecek yıllık ücretli izin süresi, hizmet süresi … Bir yıldan beş yıla kadar (beş yıl dahil) olanlara ondört günden [yillik-izin/m9/f3]. İşçilere verilecek yıllık ücretli izin süresi, hizmet süresi … Beş yıldan fazla onbeş yıldan az olanlara yirmi günden [yillik-izin/m9/f3].",
+   "citations": [
+    "yillik-izin/m9/f3"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 2.16,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 0.0,
+   "citation_recall": 0.0,
+   "facts": 0.5
+  },
+  {
+   "id": "q084",
+   "type": "xref",
+   "question": "İş güvencesi için gereken altı aylık kıdemin hesabında hangi süreler çalışılmış sayılır?",
+   "gold": [
+    "is/m18",
+    "is/m66"
+   ],
+   "answer": "Mevzuatta bunu bulamadım.",
+   "raw_answer": "Mevzuatta bunu bulamadım.",
+   "citations": [],
+   "faithfulness": null,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 2.615,
+   "abstained": true,
+   "unanswerable": false,
+   "citation_precision": null,
+   "citation_recall": null,
+   "facts": null
+  },
+  {
+   "id": "q085",
+   "type": "multihop",
+   "question": "Bildirim süresi içinde işçiye verilmesi gereken iş arama izni günde kaç saattir ve iki yıldır çalışan işçinin bildirim süresi ne kadardır?",
+   "gold": [
+    "is/m27",
+    "is/m17"
+   ],
+   "answer": "İşveren, belirsiz süreli hizmet sözleşmesinin feshi hâlinde, bildirim süresi içinde işçiye ücretinde bir kesinti olmaksızın, günde iki saat iş arama izni vermekle yükümlüdür [tbk/m421/f2]. Bildirim süreleri içinde işveren, işçiye yeni bir iş bulması için gerekli olan iş arama iznini iş saatleri içinde ve ücret kesintisi yapmadan vermeye mecburdur [is/m27/f1]. İş arama izninin süresi günde iki saatten az olamaz ve işçi isterse iş arama izin saatlerini birleştirerek toplu kullanabilir [is/m27/f1].",
+   "raw_answer": "İşveren, belirsiz süreli hizmet sözleşmesinin feshi hâlinde, bildirim süresi içinde işçiye ücretinde bir kesinti olmaksızın, günde iki saat iş arama izni vermekle yükümlüdür [tbk/m421/f2]. Bildirim süreleri içinde işveren, işçiye yeni bir iş bulması için gerekli olan iş arama iznini iş saatleri içinde ve ücret kesintisi yapmadan vermeye mecburdur [is/m27/f1]. İş arama izninin süresi günde iki saatten az olamaz ve işçi isterse iş arama izin saatlerini birleştirerek toplu kullanabilir [is/m27/f1].",
+   "citations": [
+    "tbk/m421/f2",
+    "is/m27/f1"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 2.446,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 0.5,
+   "citation_recall": 0.5,
+   "facts": 0.5
+  },
+  {
+   "id": "q086",
+   "type": "multihop",
+   "question": "Konut kirasında kira artışının sınırı ve kiracıdan alınabilecek güvencenin üst sınırı nedir?",
+   "gold": [
+    "tbk/m344",
+    "tbk/m342"
+   ],
+   "answer": "Konut ve çatılı işyeri kiralarında sözleşmeyle kiracıya güvence verme borcu getirilmişse, bu güvence üç aylık kira bedelini aşamaz [tbk/m342/f1]. Kiraya veren, kira sözleşmesinin sona ermesini izleyen üç ay içinde kiracıya karşı kira sözleşmesiyle ilgili bir dava açtığını veya icra ya da iflas yoluyla takibe giriştiğini bankaya yazılı olarak bildirmemişse banka, kiracının istemi üzerine güvenceyi geri vermekle yükümlüdür [tbk/m342/f3]. Güvence olarak para veya kıymetli evrak verilmesi kararlaştırılmışsa kiracı, kiraya verenin onayı olmaksızın çekilmemek üzere, parayı vadeli bir tasarruf hesabına yatırır, kıymetli evrakı ise bir bankaya depo eder [tbk/m342/f2].",
+   "raw_answer": "Konut ve çatılı işyeri kiralarında sözleşmeyle kiracıya güvence verme borcu getirilmişse, bu güvence üç aylık kira bedelini aşamaz [tbk/m342/f1]. Kiraya veren, kira sözleşmesinin sona ermesini izleyen üç ay içinde kiracıya karşı kira sözleşmesiyle ilgili bir dava açtığını veya icra ya da iflas yoluyla takibe giriştiğini bankaya yazılı olarak bildirmemişse banka, kiracının istemi üzerine güvenceyi geri vermekle yükümlüdür [tbk/m342/f3]. Güvence olarak para veya kıymetli evrak verilmesi kararlaştırılmışsa kiracı, kiraya verenin onayı olmaksızın çekilmemek üzere, parayı vadeli bir tasarruf hesabına yatırır, kıymetli evrakı ise bir bankaya depo eder [tbk/m342/f2].",
+   "citations": [
+    "tbk/m342/f1",
+    "tbk/m342/f3",
+    "tbk/m342/f2"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 1.554,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 1.0,
+   "citation_recall": 0.5,
+   "facts": 0.5
+  },
+  {
+   "id": "q087",
+   "type": "multihop",
+   "question": "Ayıplı maldan sorumlulukta zamanaşımı süresi nedir ve tüketici hangi seçimlik hakları kullanabilir?",
+   "gold": [
+    "tkhk/m12",
+    "tkhk/m11"
+   ],
+   "answer": "Kanunlarda veya taraflar arasındaki sözleşmede daha uzun bir süre belirlenmediği takdirde, ayıplı maldan sorumluluk, ayıp daha sonra ortaya çıkmış olsa bile, malın tüketiciye teslim tarihinden itibaren iki yıllık zamanaşımına tabidir [tkhk/m12/f1]. Aksi takdirde tüketici diğer seçimlik haklarını kullanmakta serbesttir [tkhk/m15/f4]. Aksi hâlde tüketici diğer seçimlik haklarını kullanmakta serbesttir [tkhk/m11/f4].",
+   "raw_answer": "Kanunlarda veya taraflar arasındaki sözleşmede daha uzun bir süre belirlenmediği takdirde, ayıplı maldan sorumluluk, ayıp daha sonra ortaya çıkmış olsa bile, malın tüketiciye teslim tarihinden itibaren iki yıllık zamanaşımına tabidir [tkhk/m12/f1]. Aksi takdirde tüketici diğer seçimlik haklarını kullanmakta serbesttir [tkhk/m15/f4]. Aksi hâlde tüketici diğer seçimlik haklarını kullanmakta serbesttir [tkhk/m11/f4].",
+   "citations": [
+    "tkhk/m12/f1",
+    "tkhk/m15/f4",
+    "tkhk/m11/f4"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 2.529,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 0.6666666666666666,
+   "citation_recall": 1.0,
+   "facts": 0.5
+  },
+  {
+   "id": "q088",
+   "type": "multihop",
+   "question": "KVKK'ya göre veri sorumlusu başvuruyu kaç günde cevaplamalı, cevap verilmezse ilgili kişi en geç ne zamana kadar Kurula şikâyet edebilir?",
+   "gold": [
+    "kvkk/m13",
+    "kvkk/m14"
+   ],
+   "answer": "Başvurunun reddedilmesi, verilen cevabın yetersiz bulunması veya süresinde başvuruya cevap verilmemesi hâllerinde; ilgili kişi, veri sorumlusunun cevabını öğrendiği tarihten itibaren otuz ve her hâlde başvuru tarihinden itibaren altmış gün içinde Kurula şikâyette bulunabilir [kvkk/m14/f1]. İlgili kişi, bu Kanunun uygulanmasıyla ilgili taleplerini yazılı olarak veya Kurulun belirleyeceği diğer yöntemlerle veri sorumlusuna iletir [kvkk/m13/f1]. Şikâyet üzerine veya resen yapılan inceleme sonucunda, ihlalin varlığının anlaşılması hâlinde Kurul, tespit ettiği hukuka aykırılıkların veri sorumlusu tarafından giderilmesine karar vererek ilgililere tebliğ eder [kvkk/m15/f5].",
+   "raw_answer": "Başvurunun reddedilmesi, verilen cevabın yetersiz bulunması veya süresinde başvuruya cevap verilmemesi hâllerinde; ilgili kişi, veri sorumlusunun cevabını öğrendiği tarihten itibaren otuz ve her hâlde başvuru tarihinden itibaren altmış gün içinde Kurula şikâyette bulunabilir [kvkk/m14/f1]. İlgili kişi, bu Kanunun uygulanmasıyla ilgili taleplerini yazılı olarak veya Kurulun belirleyeceği diğer yöntemlerle veri sorumlusuna iletir [kvkk/m13/f1]. Şikâyet üzerine veya resen yapılan inceleme sonucunda, ihlalin varlığının anlaşılması hâlinde Kurul, tespit ettiği hukuka aykırılıkların veri sorumlusu tarafından giderilmesine karar vererek ilgililere tebliğ eder [kvkk/m15/f5].",
+   "citations": [
+    "kvkk/m14/f1",
+    "kvkk/m13/f1",
+    "kvkk/m15/f5"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 2.463,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 0.6666666666666666,
+   "citation_recall": 1.0,
+   "facts": 1.0
+  },
+  {
+   "id": "q089",
+   "type": "multihop",
+   "question": "Satıcı internet siparişini en geç ne zaman teslim etmelidir ve tüketicinin cayma süresi hangi günden başlar?",
+   "gold": [
+    "mesafeli/m16",
+    "mesafeli/m9"
+   ],
+   "answer": "Cayma hakkı süresi, hizmet ifasına ilişkin sözleşmelerde sözleşmenin kurulduğu gün; mal teslimine ilişkin sözleşmelerde ise tüketicinin veya tüketici tarafından belirlenen üçüncü kişinin malı teslim aldığı gün başlar [mesafeli/m9/f2]. Cayma hakkı süresinin belirlenmesinde … Tek sipariş konusu olup ayrı ayrı teslim edilen mallarda, tüketicinin veya tüketici tarafından belirlenen üçüncü kişinin son malı teslim aldığı gün [mesafeli/m9/f3]. Cayma hakkı süresinin belirlenmesinde … Birden fazla parçadan oluşan mallarda, tüketicinin veya tüketici tarafından belirlenen üçüncü kişinin son parçayı teslim aldığı gün [mesafeli/m9/f3].",
+   "raw_answer": "Cayma hakkı süresi, hizmet ifasına ilişkin sözleşmelerde sözleşmenin kurulduğu gün; mal teslimine ilişkin sözleşmelerde ise tüketicinin veya tüketici tarafından belirlenen üçüncü kişinin malı teslim aldığı gün başlar [mesafeli/m9/f2]. Cayma hakkı süresinin belirlenmesinde … Tek sipariş konusu olup ayrı ayrı teslim edilen mallarda, tüketicinin veya tüketici tarafından belirlenen üçüncü kişinin son malı teslim aldığı gün [mesafeli/m9/f3]. Cayma hakkı süresinin belirlenmesinde … Birden fazla parçadan oluşan mallarda, tüketicinin veya tüketici tarafından belirlenen üçüncü kişinin son parçayı teslim aldığı gün [mesafeli/m9/f3].",
+   "citations": [
+    "mesafeli/m9/f2",
+    "mesafeli/m9/f3"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 2.619,
+   "abstained": false,
+   "unanswerable": false,
+   "citation_precision": 1.0,
+   "citation_recall": 0.5,
+   "facts": 0.5
+  },
+  {
+   "id": "q090",
+   "type": "unanswerable",
+   "question": "2026 yılında asgari ücretin net tutarı ne kadardır?",
+   "gold": [],
+   "answer": "Mevzuatta bunu bulamadım.",
+   "raw_answer": "Mevzuatta bunu bulamadım.",
+   "citations": [],
+   "faithfulness": null,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 2.802,
+   "abstained": true,
+   "unanswerable": true,
+   "citation_precision": null,
+   "citation_recall": null,
+   "facts": null
+  },
+  {
+   "id": "q091",
+   "type": "unanswerable",
+   "question": "Kıdem tazminatı tavanı bu yıl ne kadar?",
+   "gold": [],
+   "answer": "Mevzuatta bunu bulamadım.",
+   "raw_answer": "Mevzuatta bunu bulamadım.",
+   "citations": [],
+   "faithfulness": null,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 1.787,
+   "abstained": true,
+   "unanswerable": true,
+   "citation_precision": null,
+   "citation_recall": null,
+   "facts": null
+  },
+  {
+   "id": "q092",
+   "type": "unanswerable",
+   "question": "Boşanma davasında yoksulluk nafakası nasıl belirlenir?",
+   "gold": [],
+   "answer": "Mevzuatta bunu bulamadım.",
+   "raw_answer": "Mevzuatta bunu bulamadım.",
+   "citations": [],
+   "faithfulness": null,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 1.917,
+   "abstained": true,
+   "unanswerable": true,
+   "citation_precision": null,
+   "citation_recall": null,
+   "facts": null
+  },
+  {
+   "id": "q093",
+   "type": "unanswerable",
+   "question": "Trafik cezasına itiraz süresi kaç gündür?",
+   "gold": [],
+   "answer": "Mevzuatta bunu bulamadım.",
+   "raw_answer": "Mevzuatta bunu bulamadım.",
+   "citations": [],
+   "faithfulness": null,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 2.09,
+   "abstained": true,
+   "unanswerable": true,
+   "citation_precision": null,
+   "citation_recall": null,
+   "facts": null
+  },
+  {
+   "id": "q094",
+   "type": "unanswerable",
+   "question": "Kira gelirinde vergi istisnası tutarı nedir?",
+   "gold": [],
+   "answer": "Mevzuatta bunu bulamadım.",
+   "raw_answer": "Mevzuatta bunu bulamadım.",
+   "citations": [],
+   "faithfulness": null,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 2.173,
+   "abstained": true,
+   "unanswerable": true,
+   "citation_precision": null,
+   "citation_recall": null,
+   "facts": null
+  },
+  {
+   "id": "q095",
+   "type": "unanswerable",
+   "question": "Emekli olmak için kaç gün prim ödemek gerekir?",
+   "gold": [],
+   "answer": "Mevzuatta bunu bulamadım.",
+   "raw_answer": "Mevzuatta bunu bulamadım.",
+   "citations": [],
+   "faithfulness": null,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 2.474,
+   "abstained": true,
+   "unanswerable": true,
+   "citation_precision": null,
+   "citation_recall": null,
+   "facts": null
+  },
+  {
+   "id": "q096",
+   "type": "unanswerable",
+   "question": "İşsizlik maaşı kaç ay boyunca ödenir?",
+   "gold": [],
+   "answer": "Mevzuatta bunu bulamadım.",
+   "raw_answer": "Mevzuatta bunu bulamadım.",
+   "citations": [],
+   "faithfulness": null,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 1.945,
+   "abstained": true,
+   "unanswerable": true,
+   "citation_precision": null,
+   "citation_recall": null,
+   "facts": null
+  },
+  {
+   "id": "q097",
+   "type": "unanswerable",
+   "question": "Tapu harcı oranı yüzde kaçtır?",
+   "gold": [],
+   "answer": "Mevzuatta bunu bulamadım.",
+   "raw_answer": "Mevzuatta bunu bulamadım.",
+   "citations": [],
+   "faithfulness": null,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 1.889,
+   "abstained": true,
+   "unanswerable": true,
+   "citation_precision": null,
+   "citation_recall": null,
+   "facts": null
+  },
+  {
+   "id": "q098",
+   "type": "unanswerable",
+   "question": "Kripto para kazançları vergiye tabi midir?",
+   "gold": [],
+   "answer": "Mevzuatta bunu bulamadım.",
+   "raw_answer": "Mevzuatta bunu bulamadım.",
+   "citations": [],
+   "faithfulness": null,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 2.465,
+   "abstained": true,
+   "unanswerable": true,
+   "citation_precision": null,
+   "citation_recall": null,
+   "facts": null
+  },
+  {
+   "id": "q099",
+   "type": "unanswerable",
+   "question": "GDPR'a göre veri koruma görevlisi atamak hangi şirketler için zorunludur?",
+   "gold": [],
+   "answer": "(1) En az dört yıllık lisans öğrenimi veren siyasal bilgiler, iktisadi ve idari bilimler, iktisat, hukuk ve işletme fakültelerinden, mühendislik fakültelerinin elektronik, elektrik-elektronik, elektronik ve haberleşme, bilgisayar, bilişim sistemleri mühendisliği bölümlerinden ya da bunlara denkliği Yükseköğretim Kurulu tarafından kabul edilen yurt içi ve yurt dışındaki yükseköğrenim kurumlarından mezun olanlardan; mesleğe özel yarışma sınavı ile girilen ve belirli süreli meslek içi eğitimden ve özel bir yeterlik sınavından sonra 657 sayılı Kanunun 36 ncı maddesinin “Ortak Hükümler” başlıklı bölümünün (A) fıkrasının (11) numaralı bendinde belirtilen unvanlara ilişkin kurumların merkez teşkilatlarına ait kadrolara atanmış ve bu kadrolarda aylıksız izin süreleri hariç en az iki yıl bulunmuş olanlar ile öğretim üyesi kadrolarında bulunanlar, Yabancı Dil Bilgisi Seviye Tespit Sınavından en az yetmiş puan almış olmak ve atama tarihi itibarıyla kırk yaşından gün almamış olmak kaydıyla, bu maddenin yürürlüğe girdiği tarihten itibaren bir yıl içinde Kişisel Verileri Koruma Uzmanı olarak atanabilirler [kvkk/gm2/f1]. Veri sorumlusu, kendi kurum veya kuruluşunda, bu Kanun hükümlerinin uygulanmasını sağlamak amacıyla gerekli denetimleri yapmak veya yaptırmak zorundadır [kvkk/m12/f3]. Bu şekilde görevlendirilenlerin sayısı Kişisel Verileri Koruma Uzmanı ve Kişisel Verileri Koruma Uzman Yardımcısı toplam kadro sayısının yüzde onunu aşamaz ve görevlendirme süresi iki yılı geçemez [kvkk/m27/f4].",
+   "raw_answer": "(1) En az dört yıllık lisans öğrenimi veren siyasal bilgiler, iktisadi ve idari bilimler, iktisat, hukuk ve işletme fakültelerinden, mühendislik fakültelerinin elektronik, elektrik-elektronik, elektronik ve haberleşme, bilgisayar, bilişim sistemleri mühendisliği bölümlerinden ya da bunlara denkliği Yükseköğretim Kurulu tarafından kabul edilen yurt içi ve yurt dışındaki yükseköğrenim kurumlarından mezun olanlardan; mesleğe özel yarışma sınavı ile girilen ve belirli süreli meslek içi eğitimden ve özel bir yeterlik sınavından sonra 657 sayılı Kanunun 36 ncı maddesinin “Ortak Hükümler” başlıklı bölümünün (A) fıkrasının (11) numaralı bendinde belirtilen unvanlara ilişkin kurumların merkez teşkilatlarına ait kadrolara atanmış ve bu kadrolarda aylıksız izin süreleri hariç en az iki yıl bulunmuş olanlar ile öğretim üyesi kadrolarında bulunanlar, Yabancı Dil Bilgisi Seviye Tespit Sınavından en az yetmiş puan almış olmak ve atama tarihi itibarıyla kırk yaşından gün almamış olmak kaydıyla, bu maddenin yürürlüğe girdiği tarihten itibaren bir yıl içinde Kişisel Verileri Koruma Uzmanı olarak atanabilirler [kvkk/gm2/f1]. Veri sorumlusu, kendi kurum veya kuruluşunda, bu Kanun hükümlerinin uygulanmasını sağlamak amacıyla gerekli denetimleri yapmak veya yaptırmak zorundadır [kvkk/m12/f3]. Bu şekilde görevlendirilenlerin sayısı Kişisel Verileri Koruma Uzmanı ve Kişisel Verileri Koruma Uzman Yardımcısı toplam kadro sayısının yüzde onunu aşamaz ve görevlendirme süresi iki yılı geçemez [kvkk/m27/f4].",
+   "citations": [
+    "kvkk/gm2/f1",
+    "kvkk/m12/f3",
+    "kvkk/m27/f4"
+   ],
+   "faithfulness": 1.0,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 2.787,
+   "abstained": false,
+   "unanswerable": true,
+   "citation_precision": null,
+   "citation_recall": null,
+   "facts": null
+  },
+  {
+   "id": "q100",
+   "type": "unanswerable",
+   "question": "Mirasçılar mirası kaç ay içinde reddedebilir?",
+   "gold": [],
+   "answer": "Mevzuatta bunu bulamadım.",
+   "raw_answer": "Mevzuatta bunu bulamadım.",
+   "citations": [],
+   "faithfulness": null,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 1.631,
+   "abstained": true,
+   "unanswerable": true,
+   "citation_precision": null,
+   "citation_recall": null,
+   "facts": null
+  },
+  {
+   "id": "q101",
+   "type": "unanswerable",
+   "question": "Bedelli askerlik ücreti ne kadardır?",
+   "gold": [],
+   "answer": "Mevzuatta bunu bulamadım.",
+   "raw_answer": "Mevzuatta bunu bulamadım.",
+   "citations": [],
+   "faithfulness": null,
+   "rejected_sentences": [],
+   "tools": [],
+   "latency_s": 2.153,
+   "abstained": true,
+   "unanswerable": true,
+   "citation_precision": null,
+   "citation_recall": null,
+   "facts": null
+  }
+ ]
+}

@@ -301,7 +301,7 @@ def main(argv=None) -> None:
     e = sub.add_parser("examples")
     e.add_argument("--provider", default=None)
     e.add_argument("--embedder", default=config.EMBED_MODEL)
-    e.add_argument("--threshold", type=float, default=-4.0)
+    e.add_argument("--threshold", type=float, default=-0.37)
     m = sub.add_parser("markdown")
     m.add_argument("--no-charts", action="store_true")
     s = sub.add_parser("site")

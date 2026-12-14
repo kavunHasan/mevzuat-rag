@@ -26,7 +26,7 @@ services:
       QDRANT_URL: http://qdrant:6333
       MEVZUAT_EMBED_MODEL: ${MEVZUAT_EMBED_MODEL:-intfloat/multilingual-e5-small}
       MEVZUAT_LLM: ${MEVZUAT_LLM:-auto}
-      MEVZUAT_ABSTAIN_LOGIT: ${MEVZUAT_ABSTAIN_LOGIT:--4.0}
+      MEVZUAT_ABSTAIN_LOGIT: ${MEVZUAT_ABSTAIN_LOGIT:--0.37}
       ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
       OLLAMA_HOST: ${OLLAMA_HOST:-http://host.docker.internal:11434}
       MEVZUAT_TRACE_DIR: /app/data/traces
