@@ -16,6 +16,8 @@ import json
 from dataclasses import asdict, dataclass
 
 from .config import ARTICLES_PATH, CHUNKS_PATH
+from .parse import strip_marker
+from .text import fold
 
 MAX_CHARS = 1500
 TARGET_CHARS = 1100
@@ -29,6 +31,7 @@ class Chunk:
     law: str
     number: str
     title: str
+    context: str  # section and heading path, for the embedding header
     fikra_start: int
     fikra_end: int
     text: str
@@ -42,7 +45,20 @@ class Chunk:
 
     @property
     def embed_text(self) -> str:
-        return f"{self.header}\n{self.text}"
+        ctx = f"\n[{self.context}]" if self.context else ""
+        return f"{self.header}{ctx}\n{self.text}"
+
+
+def article_context(article: dict) -> str:
+    """Enclosing section titles plus the heading path inside the section."""
+    parts = [x for x in article.get("section_path", "").split(" › ") if x]
+    if not parts:
+        section = article.get("section", "").split(" — ", 1)
+        parts = [section[1]] if len(section) == 2 else []
+    path = article.get("path", "")
+    if path and fold(path) != fold(strip_marker(article["title"])):
+        parts.append(path)
+    return " › ".join(parts)
 
 
 def article_label(article: dict) -> str:
@@ -59,6 +75,7 @@ def chunk_article(article: dict) -> list[Chunk]:
         law=article["law"],
         number=article["number"],
         title=article["title"],
+        context=article_context(article),
     )
     if sum(len(f) for f in fik) <= MAX_CHARS or len(fik) == 1:
         return [Chunk(chunk_id=article["id"], fikra_start=1, fikra_end=len(fik), text="\n".join(fik), **base)]

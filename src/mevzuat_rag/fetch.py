@@ -116,7 +116,7 @@ def main(argv: list[str] | None = None) -> None:
         if entry:
             manifest[doc.doc_id] = entry
             print(f"fetched {doc.doc_id}: {entry['bytes']:,} bytes")
-            MANIFEST.write_text(json.dumps(manifest, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+            MANIFEST.write_text(json.dumps(manifest, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
         time.sleep(PAUSE_SECONDS)
 
 

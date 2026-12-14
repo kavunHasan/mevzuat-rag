@@ -29,11 +29,11 @@ from .sources import DOCUMENTS, Document
 from .text import fold
 
 ORDINALS = (
-    "BİRİNCİ|İKİNCİ|ÜÇÜNCÜ|DÖRDÜNCÜ|BEŞİNCİ|ALTINCI|YEDİNCİ|SEKİZİNCİ|DOKUZUNCU|ONUNCU|"
-    "ON BİRİNCİ|ON İKİNCİ|ON ÜÇÜNCÜ|ON DÖRDÜNCÜ|ON BEŞİNCİ|ON ALTINCI|ON YEDİNCİ|ON SEKİZİNCİ|"
-    "ON DOKUZUNCU|YİRMİNCİ|YİRMİ BİRİNCİ|YİRMİ İKİNCİ|YİRMİ ÜÇÜNCÜ"
+    r"BİRİNCİ|İKİNCİ|ÜÇÜNCÜ|DÖRDÜNCÜ|BEŞİNCİ|ALTINCI|YEDİNCİ|SEKİZİNCİ|DOKUZUNCU|ONUNCU|"
+    r"(?:ON|YİRMİ)\s?(?:BİRİNCİ|İKİNCİ|ÜÇÜNCÜ|DÖRDÜNCÜ|BEŞİNCİ|ALTINCI|YEDİNCİ|SEKİZİNCİ|DOKUZUNCU)|YİRMİNCİ"
 )
-SECTION_RE = re.compile(rf"^(?:(?:{ORDINALS})\s+(?:KİTAP|KISIM|BÖLÜM|AYIRIM)|GENEL HÜKÜMLER|ÖZEL HÜKÜMLER)\b")
+SECTION_LEVEL = {"KİTAP": 0, "KISIM": 1, "BÖLÜM": 2, "AYIRIM": 3}
+SECTION_RE = re.compile(rf"^(?:(?:{ORDINALS})\s+(?P<unit>KİTAP|KISIM|BÖLÜM|AYIRIM)|GENEL HÜKÜMLER|ÖZEL HÜKÜMLER)\b")
 MADDE_RE = re.compile(
     r"^(?P<kind>GEÇİCİ\s+MADDE|Geçici\s+Madde|EK\s+MADDE|Ek\s+Madde|MADDE|Madde)\s+"
     r"(?P<num>\d+)\s*(?:/\s*(?P<suf>[A-ZÇĞİÖŞÜ]))?\s*(?:[-–—−]|\.\s*[-–—−]?|(?=\s+[A-ZÇĞİÖŞÜ(]))\s*(?P<rest>.*)$"
@@ -59,6 +59,8 @@ class Article:
     kind: str  # madde | gecici | ek
     title: str
     section: str
+    section_path: str = ""  # titles of the enclosing kısım/bölüm/ayırım
+    path: str = ""  # heading chain inside the section, e.g. "Kira sözleşmesi › Belirlenmesi"
     fikralar: list[str] = field(default_factory=list)
     repealed: bool = False
     amendments: list[str] = field(default_factory=list)
@@ -118,9 +120,26 @@ def paragraphs(html: str) -> list[str]:
 def is_heading_like(p: str) -> bool:
     if len(p) > 140 or MADDE_RE.match(p) or FIKRA_RE.match(p) or BENT_RE.match(p):
         return False
-    if p.endswith((".", ":", ";", ",")) and not re.match(r"^[A-ZÇĞİÖŞÜ0-9]{1,4}\.\s", p):
+    if p.endswith((".", ":", ";", ",")):
         return False
     return not REPEALED_RE.match(p)
+
+
+def heading_level(h: str) -> int:
+    """Outline level of a heading by its marker: A. > I. > 1. > a. > none."""
+    if re.match(r"^[IVX]+\.\s", h):
+        return 2
+    if re.match(r"^[A-ZÇĞİÖŞÜ]\.\s", h):
+        return 1
+    if re.match(r"^\d+\.\s", h):
+        return 3
+    if re.match(r"^[a-zçğıöşü]\.\s", h):
+        return 4
+    return 5
+
+
+def strip_marker(h: str) -> str:
+    return re.sub(r"\s+\d+$", "", re.sub(r"^(?:[IVX]+|[A-Za-zÇĞİÖŞÜçğıöşü]|\d+)\.\s*", "", h)).strip()
 
 
 def article_id(doc_id: str, kind: str, num: str, suf: str | None) -> tuple[str, str, str]:
@@ -145,9 +164,18 @@ def parse_document(doc: Document, html: str, meta: dict | None = None) -> tuple[
 
     articles: list[Article] = []
     seen: set[str] = set()
-    section_parts: list[str] = []
+    sections: list[tuple[int, list[str]]] = []  # (level, [label, title])
     pending_titles: list[str] = []
+    heading_stack: list[tuple[int, str]] = []
     current: Article | None = None
+
+    def push_heading(h: str) -> None:
+        pending_titles.append(h)
+        level = heading_level(h)
+        while heading_stack and heading_stack[-1][0] >= level:
+            heading_stack.pop()
+        heading_stack.append((level, h))
+
     numbered = False  # does the current madde use (1), (2) fıkra numbers?
     expect_section_title = False
 
@@ -157,15 +185,19 @@ def parse_document(doc: Document, html: str, meta: dict | None = None) -> tuple[
     for i, p in enumerate(paras):
         if STOP_RE.search(p) and articles:
             break
-        if SECTION_RE.match(p) and len(p) < 80:
-            section_parts = [p]
+        if (sm := SECTION_RE.match(p)) and len(p) < 80:
+            level = SECTION_LEVEL.get(sm["unit"] or "", 2)
+            while sections and sections[-1][0] >= level:
+                sections.pop()
+            sections.append((level, [p]))
             expect_section_title = True
             pending_titles = []
+            heading_stack.clear()
             continue
         if expect_section_title:
             expect_section_title = False
             if is_heading_like(p) and not MADDE_RE.match(p):
-                section_parts.append(p)
+                sections[-1][1].append(p)
                 continue
         m = MADDE_RE.match(p)
         if m:
@@ -185,7 +217,9 @@ def parse_document(doc: Document, html: str, meta: dict | None = None) -> tuple[
                 number=number,
                 kind=kind,
                 title=title,
-                section=" — ".join(section_parts),
+                section=" — ".join(" — ".join(x) for _, x in sections[-1:]),
+                section_path=" › ".join(x[-1] for _, x in sections if len(x) > 1),
+                path=" › ".join(strip_marker(h) for _, h in heading_stack),
                 source_url=meta.get("source_url", doc.page_url),
                 retrieved_at=meta.get("retrieved_at", ""),
             )
@@ -198,19 +232,25 @@ def parse_document(doc: Document, html: str, meta: dict | None = None) -> tuple[
             continue
         if current is None:
             if is_heading_like(p):
-                pending_titles.append(p)
+                push_heading(p)
             continue
         # A heading-like paragraph followed by a madde (or another heading) is
         # the title of the next madde, not part of the current one.
         if is_heading_like(p):
             nxt = next_text(i)
             if MADDE_RE.match(nxt) or SECTION_RE.match(nxt) or (is_heading_like(nxt) and not BENT_RE.match(nxt)):
-                pending_titles.append(p)
+                push_heading(p)
                 continue
         if FIKRA_RE.match(p):
             numbered = True
             current.fikralar.append(p)
-        elif BENT_RE.match(p) or re.match(r"^\d+\)\s", p) or not current.fikralar:
+        elif (
+            BENT_RE.match(p)
+            or re.match(r"^\d+\)\s", p)
+            or not current.fikralar
+            # "1. Kira bedelleri." items of a list introduced by "...:" (old-style laws)
+            or (re.match(r"^\d+\.\s", p) and re.search(r"(:|\n\d+\.\s.*)$", current.fikralar[-1]))
+        ):
             if current.fikralar:
                 current.fikralar[-1] += "\n" + p
             else:

@@ -42,3 +42,5 @@ target-version = "py311"
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "B", "UP"]
+# long Turkish string literals; the formatter keeps code lines at 120
+ignore = ["E501"]

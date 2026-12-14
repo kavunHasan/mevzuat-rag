@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mevzuat Asistanı – kaynak gösteren soru-cevap</title>
+<meta name="description" content="Türk mevzuatı üzerinde madde atıflı soru-cevap: hibrit arama, Qdrant, yeniden sıralama, atıf doğrulama.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <span class="mark" aria-hidden="true">§</span>
+    <div>
+      <h1>Mevzuat Asistanı</h1>
+      <p class="sub">Her cümlesi bir maddeye dayanan cevaplar</p>
+    </div>
+  </div>
+  <nav class="tabs" role="tablist">
+    <button role="tab" aria-selected="true" data-tab="ask">Sor</button>
+    <button role="tab" aria-selected="false" data-tab="results" id="tab-results" hidden>Ölçümler</button>
+    <button role="tab" aria-selected="false" data-tab="about">Nasıl çalışır</button>
+  </nav>
+  <span id="status" class="status" title="Sistem durumu">bağlanıyor…</span>
+</header>
+
+<main>
+  <section id="panel-ask" class="panel">
+    <form id="ask-form" class="ask" autocomplete="off">
+      <label for="q" class="vh">Sorunuz</label>
+      <textarea id="q" rows="2" maxlength="500" placeholder="Örn. İnternetten aldığım ürünü kaç gün içinde iade edebilirim?"></textarea>
+      <div class="ask-row">
+        <fieldset class="seg" aria-label="Yöntem">
+          <label><input type="radio" name="mode" value="agent" checked> Ajan <small>atıfları takip eder</small></label>
+          <label><input type="radio" name="mode" value="rag"> Tek adım</label>
+        </fieldset>
+        <button type="submit" id="ask-btn" class="primary">Sor</button>
+      </div>
+      <p id="static-note" class="note" hidden>
+        Bu sayfa statik bir demodur: aşağıdaki örnekler önceden çalıştırılıp kaydedildi.
+        Serbest soru sormak için projeyi <code>docker compose up</code> ile çalıştırın.
+      </p>
+      <div id="examples" class="examples" aria-label="Örnek sorular"></div>
+    </form>
+
+    <div class="layout">
+      <article id="answer-card" class="card answer" hidden aria-live="polite">
+        <div class="card-head">
+          <h2>Cevap</h2>
+          <span id="provider" class="pill"></span>
+        </div>
+        <div id="answer" class="answer-text"></div>
+        <div id="verify" class="verify"></div>
+        <details id="steps-box" class="steps" hidden>
+          <summary>Ajanın adımları</summary>
+          <ol id="steps"></ol>
+        </details>
+        <p class="disclaimer">Bu bir hukuki danışmanlık değildir. Cevaplar yalnızca derlemdeki mevzuat metinlerine dayanır; güncel durumu resmî kaynaktan doğrulayın.</p>
+      </article>
+
+      <aside id="passages-card" class="card passages" hidden>
+        <div class="card-head">
+          <h2>Bulunan maddeler</h2>
+          <span class="hint">hibrit arama + yeniden sıralama</span>
+        </div>
+        <ol id="passages"></ol>
+      </aside>
+    </div>
+  </section>
+
+  <section id="panel-results" class="panel" hidden>
+    <div id="results"></div>
+  </section>
+
+  <section id="panel-about" class="panel prose" hidden>
+    <h2>Nasıl çalışır?</h2>
+    <ol>
+      <li><b>Derlem.</b> Kanun ve yönetmelik metinleri mevzuat.gov.tr'den alınır, madde ve fıkralarına ayrılır. Her parçanın kalıcı bir kimliği vardır: <code>kvkk/m5/f2</code> KVKK 5. madde 2. fıkradır.</li>
+      <li><b>Arama.</b> Soru hem kelime tabanlı (BM25, Türkçe'ye uygun normalleştirme) hem anlam tabanlı (Qdrant'ta vektör arama) aranır; iki liste birleştirilir ve çok dilli bir çapraz kodlayıcı ile yeniden sıralanır.</li>
+      <li><b>Ajan.</b> Gerekirse atıf yapılan maddeyi getirir ("7 nci maddede öngörülen şartlar"), kanuni tanımlara bakar, başka bir kanunda yeniden arar.</li>
+      <li><b>Doğrulama.</b> Cevaptaki her cümle bir fıkraya atıf yapmak zorundadır. Atıf yapılan metinde dayanağı olmayan cümleler (ör. metinde geçmeyen bir süre) cevaptan çıkarılır. Dayanak yoksa sistem "Mevzuatta bunu bulamadım" der.</li>
+    </ol>
+    <div id="docs"></div>
+  </section>
+</main>
+
+<div id="drawer" class="drawer" hidden role="dialog" aria-modal="true" aria-labelledby="drawer-title">
+  <div class="drawer-inner">
+    <button class="close" id="drawer-close" aria-label="Kapat">×</button>
+    <p class="eyebrow" id="drawer-law"></p>
+    <h2 id="drawer-title"></h2>
+    <p class="section" id="drawer-section"></p>
+    <div id="drawer-body" class="fikralar"></div>
+    <p class="source" id="drawer-source"></p>
+  </div>
+</div>
+
+<footer class="foot">
+  Kaynak: <a href="https://www.mevzuat.gov.tr" rel="noopener">mevzuat.gov.tr</a>. Resmî mevzuat metinleri FSEK m.31 uyarınca telif korumasının dışındadır.
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
