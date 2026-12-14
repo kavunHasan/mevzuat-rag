@@ -1,0 +1,102 @@
+[
+ {
+  "doc_id": "kvkk",
+  "name": "Kişisel Verilerin Korunması Kanunu",
+  "short": "KVKK (6698)",
+  "kind": "kanun",
+  "accepted": "24/3/2016",
+  "gazette_date": "7/4/2016",
+  "gazette_no": "29677",
+  "articles": 36,
+  "repealed": 0,
+  "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6698&MevzuatTur=1&MevzuatTertip=5",
+  "retrieved_at": "2026-12-14T07:28:26Z",
+  "characters": 43923
+ },
+ {
+  "doc_id": "tkhk",
+  "name": "Tüketicinin Korunması Hakkında Kanun",
+  "short": "TKHK (6502)",
+  "kind": "kanun",
+  "accepted": "7/11/2013",
+  "gazette_date": "28/11/2013",
+  "gazette_no": "28835",
+  "articles": 95,
+  "repealed": 0,
+  "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6502&MevzuatTur=1&MevzuatTertip=5",
+  "retrieved_at": "2026-12-14T07:28:29Z",
+  "characters": 118357
+ },
+ {
+  "doc_id": "is",
+  "name": "İş Kanunu",
+  "short": "İş Kanunu (4857)",
+  "kind": "kanun",
+  "accepted": "22/5/2003",
+  "gazette_date": "10/6/2003",
+  "gazette_no": "25134",
+  "articles": 137,
+  "repealed": 18,
+  "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5",
+  "retrieved_at": "2026-12-14T07:28:32Z",
+  "characters": 122026
+ },
+ {
+  "doc_id": "tbk",
+  "name": "Türk Borçlar Kanunu",
+  "short": "TBK (6098)",
+  "kind": "kanun",
+  "accepted": "11/1/2011",
+  "gazette_date": "4/2/2011",
+  "gazette_no": "27836",
+  "articles": 651,
+  "repealed": 0,
+  "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6098&MevzuatTur=1&MevzuatTertip=5",
+  "retrieved_at": "2026-12-14T07:28:35Z",
+  "characters": 247710
+ },
+ {
+  "doc_id": "kvkk-imha",
+  "name": "Kişisel Verilerin Silinmesi, Yok Edilmesi veya Anonim Hale Getirilmesi Hakkında Yönetmelik",
+  "short": "Silme ve İmha Yönetmeliği",
+  "kind": "yonetmelik",
+  "articles": 15,
+  "repealed": 0,
+  "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=24038&MevzuatTur=7&MevzuatTertip=5",
+  "retrieved_at": "2026-12-14T07:28:39Z",
+  "characters": 9573
+ },
+ {
+  "doc_id": "mesafeli",
+  "name": "Mesafeli Sözleşmeler Yönetmeliği",
+  "short": "Mesafeli Sözleşmeler Yön.",
+  "kind": "yonetmelik",
+  "articles": 25,
+  "repealed": 0,
+  "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=20237&MevzuatTur=7&MevzuatTertip=5",
+  "retrieved_at": "2026-12-14T07:28:42Z",
+  "characters": 31613
+ },
+ {
+  "doc_id": "garanti",
+  "name": "Garanti Belgesi Yönetmeliği",
+  "short": "Garanti Belgesi Yön.",
+  "kind": "yonetmelik",
+  "articles": 14,
+  "repealed": 0,
+  "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=19782&MevzuatTur=7&MevzuatTertip=5",
+  "retrieved_at": "2026-12-14T07:28:45Z",
+  "characters": 8629
+ },
+ {
+  "doc_id": "yillik-izin",
+  "name": "Yıllık Ücretli İzin Yönetmeliği",
+  "short": "Yıllık İzin Yön.",
+  "kind": "yonetmelik",
+  "articles": 23,
+  "repealed": 0,
+  "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5451&MevzuatTur=7&MevzuatTertip=5",
+  "retrieved_at": "2026-12-14T07:28:48Z",
+  "characters": 11747
+ }
+]

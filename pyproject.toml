@@ -1,0 +1,44 @@
+[project]
+name = "mevzuat-rag"
+version = "0.1.0"
+description = "Question answering over Turkish legislation with article-level citations: hybrid retrieval, Qdrant, reranking, a tool-using agent, a fine-tuned embedder and an evaluation gate."
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = [
+  "numpy>=1.26",
+  "requests>=2.31",
+  "beautifulsoup4>=4.12",
+  "qdrant-client>=1.12",
+  "fastapi>=0.115",
+  "uvicorn[standard]>=0.30",
+]
+
+[project.optional-dependencies]
+# Dense retrieval, reranking and fine-tuning. Install CPU torch first:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+ml = ["torch>=2.3", "sentence-transformers>=3.0"]
+llm = ["anthropic>=0.80"]
+report = ["matplotlib>=3.8"]
+dev = ["pytest>=8", "httpx>=0.27", "ruff==0.17.7"]
+
+[project.scripts]
+mevzuat-rag = "mevzuat_rag.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+markers = ["ml: needs torch + sentence-transformers and the model download"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]

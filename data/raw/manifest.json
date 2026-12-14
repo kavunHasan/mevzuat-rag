@@ -1,0 +1,74 @@
+{
+ "kvkk": {
+  "doc_id": "kvkk",
+  "file": "1.5.6698.html.gz",
+  "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6698&MevzuatTur=1&MevzuatTertip=5",
+  "text_url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=1&MevzuatNo=6698&MevzuatTertip=5",
+  "retrieved_at": "2026-12-14T07:28:26Z",
+  "sha256": "83115349f89e9f99529fcbf7390f30ffbd6161d34ffbddfb4168935ad5c23ba6",
+  "bytes": 207245
+ },
+ "tkhk": {
+  "doc_id": "tkhk",
+  "file": "1.5.6502.html.gz",
+  "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6502&MevzuatTur=1&MevzuatTertip=5",
+  "text_url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=1&MevzuatNo=6502&MevzuatTertip=5",
+  "retrieved_at": "2026-12-14T07:28:29Z",
+  "sha256": "88c932de3cc3a9081102d658c059082c984166350e0eaa1cf41be982bdb2f641",
+  "bytes": 408294
+ },
+ "is": {
+  "doc_id": "is",
+  "file": "1.5.4857.html.gz",
+  "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5",
+  "text_url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=1&MevzuatNo=4857&MevzuatTertip=5",
+  "retrieved_at": "2026-12-14T07:28:32Z",
+  "sha256": "10d90c4e593e59e4565dcc5266e11ecd9da42b12ccffe022f52ef79530b96f50",
+  "bytes": 489325
+ },
+ "tbk": {
+  "doc_id": "tbk",
+  "file": "1.5.6098.html.gz",
+  "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6098&MevzuatTur=1&MevzuatTertip=5",
+  "text_url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=1&MevzuatNo=6098&MevzuatTertip=5",
+  "retrieved_at": "2026-12-14T07:28:35Z",
+  "sha256": "258a64c2112a05924f77379a138add4e449af6574e2dceffc716e5439429b79b",
+  "bytes": 792418
+ },
+ "kvkk-imha": {
+  "doc_id": "kvkk-imha",
+  "file": "7.5.24038.html.gz",
+  "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=24038&MevzuatTur=7&MevzuatTertip=5",
+  "text_url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=7&MevzuatNo=24038&MevzuatTertip=5",
+  "retrieved_at": "2026-12-14T07:28:39Z",
+  "sha256": "75f888949932e9b50d7250a34f77b3be1362d46483d6e2ed85b716632cdb77be",
+  "bytes": 35553
+ },
+ "mesafeli": {
+  "doc_id": "mesafeli",
+  "file": "7.5.20237.html.gz",
+  "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=20237&MevzuatTur=7&MevzuatTertip=5",
+  "text_url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=7&MevzuatNo=20237&MevzuatTertip=5",
+  "retrieved_at": "2026-12-14T07:28:42Z",
+  "sha256": "7304421c442933856300b86b3c16ca27812003b33930f4b40256d1e62e0c05a5",
+  "bytes": 63804
+ },
+ "garanti": {
+  "doc_id": "garanti",
+  "file": "7.5.19782.html.gz",
+  "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=19782&MevzuatTur=7&MevzuatTertip=5",
+  "text_url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=7&MevzuatNo=19782&MevzuatTertip=5",
+  "retrieved_at": "2026-12-14T07:28:45Z",
+  "sha256": "161016578340d3d34b7dab568cee859619831b8eb3abc05949b0f69dce48cbcb",
+  "bytes": 463977
+ },
+ "yillik-izin": {
+  "doc_id": "yillik-izin",
+  "file": "7.5.5451.html.gz",
+  "source_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5451&MevzuatTur=7&MevzuatTertip=5",
+  "text_url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatTur=7&MevzuatNo=5451&MevzuatTertip=5",
+  "retrieved_at": "2026-12-14T07:28:48Z",
+  "sha256": "571632ff0ba5b93d6c1ca26a3ac69969159fd53dcf5a4c2b0a44308944898e3e",
+  "bytes": 78010
+ }
+}
