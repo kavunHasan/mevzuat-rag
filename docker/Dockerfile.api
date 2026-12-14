@@ -18,6 +18,8 @@ RUN pip install torch==2.15.0 --index-url https://download.pytorch.org/whl/cpu
 
 COPY pyproject.toml README.md ./
 COPY src ./src
+# The project itself: dependency versions are bounded in pyproject.toml.
+# hadolint ignore=DL3013
 RUN pip install ".[ml,llm]"
 
 ARG EMBED_MODEL=intfloat/multilingual-e5-small
