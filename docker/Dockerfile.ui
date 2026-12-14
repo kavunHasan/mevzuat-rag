@@ -1,0 +1,9 @@
+# UI image: the static web app behind nginx, which also proxies /api to the API
+# container (with buffering off so server-sent events stream through).
+FROM nginx:1.30-alpine
+
+COPY docker/nginx.conf /etc/nginx/conf.d/default.conf
+COPY web /usr/share/nginx/html
+
+EXPOSE 80
+HEALTHCHECK --interval=15s --timeout=3s --retries=5 CMD wget -qO- http://127.0.0.1/ >/dev/null || exit 1

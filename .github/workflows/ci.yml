@@ -1,0 +1,113 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    name: Lint and tests (no models)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -e ".[dev]"
+      - run: ruff check src tests eval
+      - run: ruff format --check src tests eval
+      - name: Eval set is consistent with the corpus
+        run: python -m mevzuat_rag.evaluate check
+      - name: Tests (hashing embedder, lexical reranker, in-memory Qdrant, scripted LLM)
+        run: pytest -q
+      - name: Corpus rebuilds byte-for-byte from the cached raw pages
+        run: |
+          python -m mevzuat_rag.parse
+          python -m mevzuat_rag.chunk
+          git diff --exit-code data/corpus
+
+  eval-gate:
+    name: Retrieval eval gate (real models)
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install (CPU torch)
+        run: |
+          pip install torch==2.15.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -e ".[ml,dev]"
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: hf-${{ hashFiles('src/mevzuat_rag/config.py') }}
+      - name: Retrieval eval (BM25, dense, hybrid, hybrid + rerank)
+        env:
+          QDRANT_PATH: ${{ runner.temp }}/qdrant
+        run: python -m mevzuat_rag.evaluate retrieval --fresh --out ${{ runner.temp }}/retrieval.json
+      - name: Fail if any metric drops below eval/thresholds.json
+        run: python -m mevzuat_rag.evaluate gate --results ${{ runner.temp }}/retrieval.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: retrieval-eval
+          path: ${{ runner.temp }}/retrieval.json
+
+  docker:
+    name: Docker build and compose smoke test
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: hadolint/hadolint-action@v3.1.0
+        with:
+          dockerfile: docker/Dockerfile.api
+      - uses: hadolint/hadolint-action@v3.1.0
+        with:
+          dockerfile: docker/Dockerfile.ui
+      - name: Validate compose file
+        run: docker compose config --quiet
+      - name: Build images
+        run: docker compose build
+      - name: Start qdrant + api + ui
+        run: docker compose up -d
+      - name: Wait for the API to index the corpus and report healthy
+        run: |
+          for i in $(seq 1 90); do
+            if curl -fsS http://localhost:8080/api/health | grep -q '"status":"ok"'; then
+              curl -fsS http://localhost:8080/api/health; echo; exit 0
+            fi
+            sleep 5
+          done
+          docker compose logs api
+          exit 1
+      - name: Smoke test through the nginx proxy
+        run: |
+          set -e
+          curl -fsS "http://localhost:8080/" | grep -q "Mevzuat Asistanı"
+          curl -fsS "http://localhost:8080/api/search?q=kira%20art%C4%B1%C5%9F%C4%B1&k=3" | python3 -c "import sys,json; h=json.load(sys.stdin)['hits']; assert len(h)==3, h; print([x['chunk_id'] for x in h])"
+          curl -fsS -N "http://localhost:8080/api/ask?q=Mesafeli%20sat%C4%B1%C5%9Fta%20cayma%20s%C3%BCresi%20ka%C3%A7%20g%C3%BCnd%C3%BCr%3F&mode=agent" > sse.txt
+          grep -q "^event: retrieval" sse.txt
+          grep -q "^event: final" sse.txt
+          tail -c 600 sse.txt
+          # Qdrant really holds the vectors
+          curl -fsS http://localhost:6333/collections | python3 -c "import sys,json; c=json.load(sys.stdin)['result']['collections']; assert c, c; print(c)"
+      - name: Logs on failure
+        if: failure()
+        run: docker compose logs
+      - name: Stop
+        if: always()
+        run: docker compose down -v

@@ -1935,7 +1935,7 @@
        "mrr": 0.7917
       }
      },
-     "seconds_per_query": 0.023,
+     "seconds_per_query": 0.025,
      "rows": [
       {
        "id": "q001",
@@ -3836,7 +3836,7 @@
        "mrr": 0.7604
       }
      },
-     "seconds_per_query": 0.023,
+     "seconds_per_query": 0.025,
      "rows": [
       {
        "id": "q001",
@@ -5738,7 +5738,7 @@
        "mrr": 0.8542
       }
      },
-     "seconds_per_query": 2.142,
+     "seconds_per_query": 2.176,
      "rows": [
       {
        "id": "q001",

@@ -1,0 +1,53 @@
+# docker compose up --build   ->  UI on http://localhost:8080
+#
+# qdrant: vector database (data in a named volume)
+# api:    FastAPI; indexes the corpus into Qdrant on first start (~1-2 min on CPU)
+# ui:     nginx serving the web app and proxying /api to the API
+#
+# Optional: ANTHROPIC_API_KEY in the shell or an .env file enables Claude;
+# OLLAMA_HOST points at a local Ollama; without either the extractive baseline answers.
+# A fine-tuned embedder in ./models/e5-small-mevzuat is used with
+#   MEVZUAT_EMBED_MODEL=/app/models/e5-small-mevzuat docker compose up
+
+services:
+  qdrant:
+    image: qdrant/qdrant:v1.20.3
+    volumes:
+      - qdrant-data:/qdrant/storage
+    ports:
+      - "127.0.0.1:6333:6333"
+    restart: unless-stopped
+
+  api:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.api
+    environment:
+      QDRANT_URL: http://qdrant:6333
+      MEVZUAT_EMBED_MODEL: ${MEVZUAT_EMBED_MODEL:-intfloat/multilingual-e5-small}
+      MEVZUAT_LLM: ${MEVZUAT_LLM:-auto}
+      MEVZUAT_ABSTAIN_LOGIT: ${MEVZUAT_ABSTAIN_LOGIT:--4.0}
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+      OLLAMA_HOST: ${OLLAMA_HOST:-http://host.docker.internal:11434}
+      MEVZUAT_TRACE_DIR: /app/data/traces
+    volumes:
+      - ./models:/app/models:ro
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    depends_on:
+      - qdrant
+    restart: unless-stopped
+
+  ui:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.ui
+    ports:
+      - "8080:80"
+    depends_on:
+      api:
+        condition: service_healthy
+    restart: unless-stopped
+
+volumes:
+  qdrant-data:

@@ -216,8 +216,8 @@ def train(args) -> None:
     )
 
     def embed(texts: list[str]):
-        feats = model.tokenize(texts)
-        feats = {k: v.to("cpu") for k, v in feats.items()}
+        feats = (getattr(model, "preprocess", None) or model.tokenize)(texts)
+        feats = {k: (v.to("cpu") if hasattr(v, "to") else v) for k, v in feats.items()}
         return F.normalize(model(feats)["sentence_embedding"], dim=-1)
 
     log = []

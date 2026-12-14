@@ -12,3 +12,4 @@ models/
 _site/
 # training checkpoints
 runs/
+data/finetune/

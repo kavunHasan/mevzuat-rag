@@ -34,7 +34,8 @@ function renderAnswerText(text) {
 
 /* ------------------------------------------------------------------ boot */
 async function boot() {
-  try {
+  const staticHost = location.protocol === "file:" || /\.github\.io$/.test(location.hostname);
+  if (!staticHost) try {
     const r = await fetch("api/health", { signal: AbortSignal.timeout(2500) });
     if (r.ok) {
       const h = await r.json();
@@ -234,7 +235,9 @@ async function openArticle(id) {
 function pct(v) { return v == null ? "–" : (100 * v).toFixed(1).replace(".", ","); }
 
 /* grouped horizontal bars: rows = modes, series = embedders (max 3, fixed order) */
-function barChart(rows, series, metric, max = 1) {
+const dec = v => (v == null ? "–" : v.toFixed(2).replace(".", ","));
+
+function barChart(rows, series, metric, max = 1, fmt = pct) {
   const colors = ["var(--series-1)", "var(--series-2)", "var(--series-3)"];
   const bh = 14, gap = 2, groupGap = 14, left = 190, width = 640, right = 56;
   const groupH = series.length * (bh + gap) - gap;
@@ -243,7 +246,7 @@ function barChart(rows, series, metric, max = 1) {
   let svg = `<svg viewBox="0 0 ${width} ${height}" role="img" aria-label="${esc(metric)}">`;
   for (let t = 0; t <= 4; t++) {
     const gx = x((max * t) / 4);
-    svg += `<line class="grid" x1="${gx}" x2="${gx}" y1="0" y2="${height - 20}"/><text x="${gx}" y="${height - 6}" text-anchor="middle">${pct((max * t) / 4)}</text>`;
+    svg += `<line class="grid" x1="${gx}" x2="${gx}" y1="0" y2="${height - 20}"/><text x="${gx}" y="${height - 6}" text-anchor="middle">${fmt((max * t) / 4)}</text>`;
   }
   rows.forEach((row, i) => {
     const y0 = i * (groupH + groupGap);
@@ -253,8 +256,8 @@ function barChart(rows, series, metric, max = 1) {
       if (v == null) return;
       const y = y0 + j * (bh + gap);
       const w = Math.max(2, x(v) - left);
-      svg += `<rect class="bar" x="${left}" y="${y}" width="${w}" height="${bh}" rx="3" fill="${colors[j]}"><title>${esc(row.label)} · ${esc(s)}: ${pct(v)}</title></rect>`;
-      svg += `<text class="val" x="${left + w + 6}" y="${y + bh - 3}">${pct(v)}</text>`;
+      svg += `<rect class="bar" x="${left}" y="${y}" width="${w}" height="${bh}" rx="3" fill="${colors[j]}"><title>${esc(row.label)} · ${esc(s)}: ${fmt(v)}</title></rect>`;
+      svg += `<text class="val" x="${left + w + 6}" y="${y + bh - 3}">${fmt(v)}</text>`;
     });
   });
   svg += "</svg>";
@@ -278,7 +281,7 @@ function renderResults(res) {
       ${barChart(rows("recall@5"), embs.map(embLabel), "recall@5")}</section>`);
     out.push(`<section class="card"><h3>Ortalama karşılıklı sıra (MRR)</h3>
       <p class="lede">Doğru maddenin kaçıncı sırada geldiği: 1,0 = her zaman ilk sırada.</p>
-      ${barChart(rows("mrr"), embs.map(embLabel), "MRR")}</section>`);
+      ${barChart(rows("mrr"), embs.map(embLabel), "MRR", 1, dec)}</section>`);
     const tbl = [];
     embs.forEach(e => modes.forEach(mode => {
       const s = ret.embedders[e].modes[mode]?.summary;

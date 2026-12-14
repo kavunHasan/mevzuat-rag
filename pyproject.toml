@@ -8,7 +8,7 @@ dependencies = [
   "numpy>=1.26",
   "requests>=2.31",
   "beautifulsoup4>=4.12",
-  "qdrant-client>=1.12",
+  "qdrant-client>=1.20,<1.21",  # same minor as the qdrant/qdrant:v1.20.3 server image
   "fastapi>=0.115",
   "uvicorn[standard]>=0.30",
 ]

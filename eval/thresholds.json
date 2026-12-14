@@ -1,0 +1,9 @@
+{
+ "_comment": "CI fails if retrieval drops below these (article level, eval/questions.jsonl). Set ~3 points under the measured values in reports/retrieval.json (2026-12-14) to absorb CPU float differences between machines.",
+ "intfloat/multilingual-e5-small": {
+  "bm25": {"recall@5": 0.85, "mrr": 0.74},
+  "dense": {"recall@5": 0.89, "mrr": 0.81},
+  "hybrid": {"recall@5": 0.87, "mrr": 0.82},
+  "hybrid_rerank": {"recall@5": 0.94, "recall@10": 0.96, "mrr": 0.90}
+ }
+}

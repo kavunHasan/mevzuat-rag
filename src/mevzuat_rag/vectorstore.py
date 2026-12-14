@@ -14,6 +14,7 @@ from __future__ import annotations
 
 import hashlib
 import re
+import time
 import uuid
 import warnings
 from collections.abc import Sequence
@@ -52,6 +53,14 @@ class QdrantStore:
     def connect(cls, collection: str, url: str | None = None, path: str | None = None) -> QdrantStore:
         if url:
             client = QdrantClient(url=url, timeout=60)
+            for attempt in range(30):  # the server container may still be starting
+                try:
+                    client.get_collections()
+                    break
+                except Exception:  # connection refused / not ready
+                    if attempt == 29:
+                        raise
+                    time.sleep(2)
         elif path and path != ":memory:":
             client = QdrantClient(path=path)
         else:
