@@ -2,7 +2,7 @@
 
 Question answering over Turkish legislation where every sentence of the answer cites the article (madde) and paragraph (fıkra) it comes from, a verifier removes sentences the cited text does not support, and the system says "Mevzuatta bunu bulamadım" when the corpus has no answer. Retrieval is hybrid (BM25 + dense vectors in Qdrant, fused and reranked), a tool-using agent follows cross-references between articles, the embedding model is fine-tuned on the corpus, and a CI gate fails the build when retrieval quality drops.
 
-**Demo:** a static version (Turkish UI) with recorded answers and the evaluation results, served from GitHub Pages. The full system runs locally with `docker compose up` (see [Quickstart](#quickstart)).
+**Demo:** [kavunhasan.github.io/mevzuat-rag](https://kavunhasan.github.io/mevzuat-rag/), a static version (Turkish UI) with recorded answers and the evaluation results, served from GitHub Pages. The full system runs locally with `docker compose up` (see [Quickstart](#quickstart)).
 
 ![Answer with clickable citations, verifier badge and retrieved articles](docs/answer.jpg)
 
